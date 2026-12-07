@@ -1,0 +1,763 @@
+# Kapitola komentára 02 — Tretia časť — Priebeh konania (§ 18 – § 52)
+
+#### Tretia časť — PRIEBEH KONANIA
+
+#### Oddiel 1 — Všeobecné ustanovenia
+
+### § 18 — Začatie konania
+
+**Znenie predpisu:**
+
+> (1) Konanie sa začína na návrh účastníka konania alebo na podnet správneho orgánu.
+>
+> (2) Konanie je začaté dňom, keď podanie účastníka konania došlo správnemu orgánu príslušnému vo veci rozhodnúť. Pokiaľ sa konanie začína na podnet správneho orgánu, je konanie začaté dňom, keď tento orgán urobil voči účastníkovi konania prvý úkon.
+>
+> (3) O začatí konania správny orgán upovedomí všetkých známych účastníkov konania; ak mu účastníci konania alebo ich pobyt nie sú známi, alebo pokiaľ to ustanovuje osobitný zákon, upovedomí ich o začatí konania verejnou vyhláškou.
+
+Ustanovenie § 18 otvára tretiu časť zákona a upravuje **začatie konania**. Určuje, kto môže konanie iniciovať, ku ktorému dňu je konanie začaté a ako sa o jeho začatí informujú účastníci.
+
+Odsek 1 rozlišuje dva spôsoby začatia: **na návrh účastníka** (návrhové konanie, napr. žiadosť o povolenie) a **na podnet správneho orgánu** (konanie z úradnej povinnosti, napr. konanie o uložení povinnosti). Ktorý spôsob prichádza do úvahy, určuje hmotnoprávny predpis. Od spôsobu začatia závisia aj dôvody zastavenia konania podľa § 30 ods. 1 písm. a), b) a h).
+
+Odsek 2 určuje **deň začatia konania**. Pri návrhovom konaní je to deň, keď podanie **došlo správnemu orgánu príslušnému vo veci rozhodnúť**. Ak bolo podanie urobené na nepríslušnom orgáne, konanie sa začína až doručením príslušnému orgánu po postúpení podľa § 20. Pri konaní z podnetu orgánu je rozhodujúci deň, keď orgán urobil **prvý úkon voči účastníkovi** (typicky doručenie oznámenia o začatí konania). Deň začatia má význam pre plynutie lehoty na rozhodnutie podľa § 49 ods. 2 a pre dôvod zastavenia podľa § 30 ods. 1 písm. f).
+
+Odsek 3 ukladá upovedomiť o začatí konania **všetkých známych účastníkov**. Ak účastníci alebo ich pobyt nie sú známi alebo ak to ustanovuje osobitný zákon, upovedomenie sa robí **verejnou vyhláškou** spôsobom podľa § 26. Upovedomenie je predpokladom, aby účastníci mohli uplatňovať svoje práva podľa § 3 ods. 2 a § 33.
+
+Príklad: Žiadosť doručená 3. marca na nepríslušný úrad, ktorý ju 10. marca postúpi a príslušnému orgánu dôjde 12. marca, znamená, že konanie sa začalo 12. marca a od tohto dňa plynie lehota podľa § 49 ods. 2.
+
+### § 19 — Podanie
+
+**Znenie predpisu:**
+
+> (1) Podanie možno urobiť písomne v listinnej podobe alebo v elektronickej podobe, alebo ústne do zápisnice. Podanie vo veci samej urobené v elektronickej podobe bez autorizácie podľa osobitného predpisu o elektronickej podobe výkonu verejnej moci treba do troch pracovných dní doplniť v listinnej podobe, v elektronickej podobe autorizované podľa osobitného predpisu o elektronickej podobe výkonu verejnej moci, alebo ústne do zápisnice. Správny orgán na dodatočné doplnenie podania nevyzýva. Ak osobitný predpis ustanovuje povinnosť použiť na podanie určený formulár, podanie možno urobiť len použitím takého formulára.
+>
+> (2) Podanie sa posudzuje podľa jeho obsahu. Z podania musí byť zrejmé, kto ho podáva, akej veci sa týka a čo sa navrhuje. Podanie v elektronickej podobe podľa osobitného predpisu o elektronickej podobe výkonu verejnej moci musí obsahovať identifikátor osoby účastníka konania podľa osobitného predpisu o elektronickej podobe výkonu verejnej moci. Osobitné právne predpisy môžu ustanoviť jeho ďalšie náležitosti.
+>
+> (3) Pokiaľ podanie nemá predpísané náležitosti, správny orgán pomôže účastníkovi konania nedostatky odstrániť, prípadne ho vyzve, aby ich v určenej lehote odstránil; súčasne ho poučí, že inak konanie zastaví.
+>
+> (4) Podanie sa podáva na vecne a miestne príslušnom orgáne (§ 5 až 7).
+>
+> (5) Na žiadosť účastníka konania musí sa prijatie podania potvrdiť.
+
+Ustanovenie § 19 upravuje **formu, obsah a náležitosti podania**, ktorým účastník uplatňuje svoje návrhy, žiadosti a vyjadrenia.
+
+Odsek 1 pripúšťa tri formy podania: **písomne v listinnej podobe**, **v elektronickej podobe** a **ústne do zápisnice** (§ 22). Podanie vo veci samej urobené elektronicky **bez autorizácie** podľa osobitného predpisu o elektronickej podobe výkonu verejnej moci treba **do troch pracovných dní** doplniť listinne, autorizovane elektronicky alebo ústne do zápisnice. Správny orgán na doplnenie **nevyzýva**; ak účastník podanie nedoplní, nevyvoláva podanie účinky. Toto pravidlo sa týka podaní vo veci samej, nie iných procesných podaní. Ak osobitný predpis predpisuje **formulár**, podanie možno urobiť len na ňom.
+
+Odsek 2 ustanovuje zásadu, že podanie sa **posudzuje podľa obsahu**, nie podľa označenia. Nesprávne označené podanie (napr. „sťažnosť" namiesto „odvolanie") orgán posúdi podľa toho, čo sa ním skutočne navrhuje. Minimálne náležitosti sú tri: kto podanie podáva, akej veci sa týka a čo sa navrhuje. Elektronické podanie musí obsahovať identifikátor osoby podľa osobitného predpisu. Ďalšie náležitosti môžu ustanoviť osobitné predpisy.
+
+Odsek 3 je konkretizáciou poučovacej povinnosti (§ 3 ods. 2). Ak podanie nemá predpísané náležitosti, orgán pomôže nedostatky odstrániť alebo vyzve účastníka na ich odstránenie v určenej lehote s **poučením, že inak konanie zastaví**. Počas lehoty je konanie prerušené (§ 29 ods. 1) a pri jej márnom uplynutí sa konanie zastaví podľa § 30 ods. 1 písm. d). Bez riadneho poučenia nemožno konanie z tohto dôvodu zastaviť.
+
+Odsek 4 viaže podanie na **vecne a miestne príslušný orgán** (§ 5 až § 7); na tento orgán odkazuje aj § 27 ods. 3 pri zachovaní lehoty. Podľa odseku 5 musí orgán **potvrdiť prijatie** podania, ak o to účastník požiada.
+
+Príklad: Účastník pošle e-mailom bez autorizácie žiadosť o povolenie. Ak ju do troch pracovných dní nedoplní niektorou z predpísaných foriem, správny orgán na ňu neprihliada ako na podanie vo veci samej a nie je povinný ho na doplnenie vyzývať.
+
+### § 20 — Postúpenie
+
+**Znenie predpisu:**
+
+> Ak správny orgán nie je príslušný na rozhodnutie, je povinný podanie bez meškania postúpiť príslušnému správnemu orgánu a upovedomiť o tom účastníka konania. Ak je nebezpečenstvo z omeškania, správny orgán urobí nevyhnutné úkony, najmä na odvrátenie hroziacej škody.
+
+Ustanovenie § 20 upravuje povinnosť **postúpiť podanie** príslušnému orgánu. Je výrazom zásady, že účastník nemá znášať následky toho, že sa obrátil na nesprávny orgán.
+
+Ak správny orgán zistí, že nie je príslušný na rozhodnutie (vecne podľa § 5 alebo § 6, miestne podľa § 7), je povinný podanie **bez meškania postúpiť** príslušnému orgánu a **upovedomiť** o tom účastníka. Postúpenie nie je rozhodnutím a nevyžaduje súhlas účastníka; tým sa líši od postúpenia veci podľa § 8. Pre začatie konania je rozhodujúci deň, keď podanie dôjde príslušnému orgánu (§ 18 ods. 2); pre zachovanie lehoty však platí osobitné pravidlo § 27 ods. 3, ktoré odkazuje na príslušný orgán podľa § 19 ods. 4.
+
+Druhá veta rieši **nebezpečenstvo z omeškania**. Ak hrozí škoda, nepríslušný orgán urobí nevyhnutné úkony na jej odvrátenie, hoci vo veci rozhodnúť nemôže. Rozsah týchto úkonov je obmedzený na to, čo neznesie odklad. Ak vec nemožno postúpiť žiadnemu príslušnému orgánu, konanie sa zastaví podľa § 30 ods. 1 písm. e).
+
+Príklad: Obec dostane žiadosť, o ktorej má rozhodovať iný orgán štátnej správy. Obec ju bez meškania postúpi a žiadateľovi oznámi, kam bola postúpená.
+
+### § 21 — Ústne pojednávanie
+
+**Znenie predpisu:**
+
+> (1) Správny orgán nariadi ústne pojednávanie, ak to vyžaduje povaha veci, najmä ak sa tým prispeje k jej objasneniu, alebo ak to ustanovuje osobitný zákon. Ak sa má pri ústnom pojednávaní uskutočniť ohliadka, uskutočňuje sa ústne pojednávanie spravidla na mieste ohliadky.
+>
+> (2) Na ústne pojednávanie správny orgán prizve všetkých účastníkov konania a požiada ich, aby pri ústnom pojednávaní uplatnili svoje pripomienky a námety. Osobitné zákony ustanovia, v ktorých prípadoch sa na neskôr uplatnené pripomienky a námietky neprihliada; na túto skutočnosť musia byť účastníci konania výslovne upozornení.
+>
+> (3) Ústne pojednávanie je neverejné, pokiaľ osobitný zákon alebo správny orgán neustanovia inak.
+
+Ustanovenie § 21 upravuje **ústne pojednávanie** ako formu procesného úkonu, pri ktorom sa správny orgán stretáva s účastníkmi a ďalšími osobami.
+
+Odsek 1 vychádza z toho, že ústne pojednávanie **nie je obligatórne**. Orgán ho nariadi, ak to vyžaduje povaha veci, najmä ak to prispeje k jej objasneniu, alebo ak to ustanovuje osobitný zákon. Ak sa má pri pojednávaní vykonať ohliadka (§ 38), pojednávanie sa spravidla uskutoční na mieste ohliadky, čo umožňuje spojiť oba úkony.
+
+Odsek 2 ukladá prizvať **všetkých účastníkov** a požiadať ich, aby uplatnili pripomienky a námety. Druhá veta pripúšťa, aby osobitné zákony ustanovili **koncentráciu konania**, teda že na neskôr uplatnené pripomienky a námietky sa neprihliada. Tento následok nastáva len vtedy, ak boli účastníci naň **výslovne upozornení**; bez upozornenia sa koncentrácia neuplatní.
+
+Odsek 3 ustanovuje, že pojednávanie je **neverejné**, pokiaľ osobitný zákon alebo správny orgán neustanoví inak. Neverejnosť chráni súkromie účastníkov; povinnosť informovať verejnosť podľa § 3 ods. 6 sa týka začatia, priebehu a skončenia konania, nie prístupu verejnosti na pojednávanie. O priebehu ústneho pojednávania sa spíše zápisnica (§ 22).
+
+Príklad: Pri pojednávaní, na ktorom sa podľa osobitného zákona uplatňuje koncentrácia námietok, správny orgán v pozvánke výslovne uvedie, že na námietky uplatnené po pojednávaní sa neprihliada. Ak by toto upozornenie chýbalo, neskôr uplatnené námietky musí orgán posúdiť.
+
+### § 22 — Zápisnica
+
+**Znenie predpisu:**
+
+> (1) O ústnych podaniach a o dôležitých úkonoch v konaní, najmä o vykonaných dôkazoch, o vyjadreniach účastníkov konania, o ústnom pojednávaní a o hlasovaní správny orgán spíše zápisnicu.
+>
+> (2) Zo zápisnice musí byť najmä zrejmé, kto, kde a kedy konanie uskutočňoval, predmet konania, ktoré osoby sa na ňom zúčastnili, ako konanie prebiehalo, aké návrhy boli podané a aké opatrenia sa prijali; v zápisnici o hlasovaní sa uvedie aj výrok rozhodnutia a výsledok hlasovania.
+>
+> (3) Zápisnicu podpisujú po prečítaní všetky osoby, ktoré sa na konaní zúčastnili, a zamestnanec (člen) správneho orgánu uskutočňujúceho konanie, zápisnicu o hlasovaní všetci prítomní členovia správneho orgánu. Odopretie podpisu, dôvody tohto odopretia a námietky proti obsahu zápisnice sa v nej zaznamenajú.
+
+Ustanovenie § 22 upravuje **zápisnicu**, ktorá je základným prostriedkom dokumentácie úkonov v konaní a súčasťou spisu (§ 23).
+
+Odsek 1 vymedzuje, kedy sa zápisnica spisuje: o **ústnych podaniach** (porov. § 19 ods. 1), o **dôležitých úkonoch**, najmä o vykonaných dôkazoch, vyjadreniach účastníkov, ústnom pojednávaní (§ 21) a o **hlasovaní** kolektívneho orgánu.
+
+Odsek 2 ustanovuje obsahové náležitosti: kto, kde a kedy konanie uskutočňoval, predmet konania, zúčastnené osoby, priebeh konania, podané návrhy a prijaté opatrenia. Zápisnica o hlasovaní obsahuje aj výrok rozhodnutia a výsledok hlasovania.
+
+Odsek 3 upravuje **podpisovanie**. Zápisnicu podpisujú po prečítaní všetky zúčastnené osoby a zamestnanec (člen) orgánu; zápisnicu o hlasovaní všetci prítomní členovia orgánu. Ak niekto odoprie podpis, zaznamená sa odopretie, jeho dôvody aj námietky proti obsahu zápisnice. Odopretie podpisu teda nespôsobuje neplatnosť zápisnice, ale dokumentuje nesúhlas.
+
+Zápisnica má dôkaznú funkciu; jej obsah je podkladom rozhodnutia (§ 32 ods. 2). Zápisnica o hlasovaní je vylúčená z nazerania do spisov (§ 23 ods. 1), aby sa chránila nezávislosť hlasujúcich členov.
+
+Príklad: Svedok po prečítaní zápisnice nesúhlasí so zachytením časti svojej výpovede. Jeho námietka sa do zápisnice zaznamená a správny orgán ju zohľadní pri hodnotení dôkazov podľa § 34 ods. 5.
+
+### § 23 — Nazeranie do spisov
+
+**Znenie predpisu:**
+
+> (1) Účastníci konania a ich zástupcovia a zúčastnené osoby majú právo nazerať do spisov, robiť si z nich výpisy, odpisy a dostať kópie spisov s výnimkou zápisníc o hlasovaní alebo dostať informáciu zo spisov s výnimkou zápisníc o hlasovaní iným spôsobom.
+>
+> (2) Správny orgán môže povoliť nazrieť do spisov a urobiť si výpis, odpis, môže poskytnúť kópiu spisov alebo môže poskytnúť informáciu zo spisov iným spôsobom aj iným osobám, pokiaľ preukážu odôvodnenosť svojej požiadavky. Správny orgán je povinný umožniť nazerať do spisov verejnému ochrancovi práv, komisárovi pre deti a komisárovi pre osoby so zdravotným postihnutím v súvislosti s výkonom ich pôsobnosti.
+>
+> (3) Správny orgán je povinný urobiť opatrenie, aby sa postupom podľa odsekov 1 a 2 nesprístupnila utajovaná skutočnosť, bankové tajomstvo, daňové tajomstvo, obchodné tajomstvo alebo neporušila zákonom uložená alebo uznaná povinnosť mlčanlivosti.
+>
+> (4) Správny orgán poskytuje kópie spisov za úhradu materiálnych nákladov spojených so zhotovením kópií, zadovážením technických nosičov a s ich odoslaním.
+
+Ustanovenie § 23 upravuje **nazeranie do spisov**, ktoré je nevyhnutným predpokladom na uplatnenie práva vyjadriť sa k podkladu rozhodnutia (§ 33 ods. 2).
+
+Odsek 1 priznáva právo **účastníkom, ich zástupcom a zúčastneným osobám** nazerať do spisov, robiť si výpisy a odpisy, dostať kópie alebo informáciu zo spisu iným spôsobom. Ide o subjektívne právo, ktoré správny orgán nemôže odmietnuť. Výnimkou sú **zápisnice o hlasovaní** (§ 22).
+
+Odsek 2 upravuje nazeranie **iných osôb**. Správny orgán môže povoliť nazretie, ak preukážu odôvodnenosť svojej požiadavky; ide o diskrečné oprávnenie. Povinne však musí umožniť nazeranie **verejnému ochrancovi práv, komisárovi pre deti a komisárovi pre osoby so zdravotným postihnutím** v súvislosti s výkonom ich pôsobnosti.
+
+Odsek 3 ukladá orgánu chrániť **utajované skutočnosti, bankové, daňové a obchodné tajomstvo** a zákonom uloženú alebo uznanú povinnosť mlčanlivosti. Praktickou formou je vyňatie alebo anonymizácia príslušných častí spisu. Rovnaký okruh chránených informácií sa uplatňuje pri výsluchu svedka (§ 35 ods. 2), predkladaní listín (§ 37 ods. 2) a ohliadke (§ 38 ods. 2).
+
+Odsek 4 ustanovuje, že kópie sa poskytujú za **úhradu materiálnych nákladov** na ich zhotovenie, nosiče a odoslanie. Nejde o poplatok, ale o náhradu skutočných nákladov.
+
+Príklad: Účastník konania o povolení požiada o kópie znaleckého posudku. Správny orgán mu ich poskytne za úhradu nákladov na kopírovanie; časti, ktoré obsahujú obchodné tajomstvo iného účastníka, zakryje.
+
+#### Doručenie do vlastných rúk
+
+### § 24
+
+**Znenie predpisu:**
+
+> (1) Dôležité písomnosti, najmä rozhodnutia, výzvy a predvolania, sa doručujú do vlastných rúk adresátovi alebo osobe, ktorá sa preukáže jeho splnomocnením na preberanie zásielok.
+>
+> (2) Ak nebol adresát písomnosti, ktorá sa má doručiť do vlastných rúk, zastihnutý, hoci sa v mieste doručenia zdržiava, doručovateľ ho vhodným spôsobom upovedomí, že písomnosť príde znovu doručiť v určený deň a hodinu. Ak nový pokus o doručenie zostane bezvýsledný, doručovateľ uloží písomnosť na pošte a adresáta o tom vhodným spôsobom upovedomí. Ak si adresát nevyzdvihne písomnosť počas uloženia na pošte, písomnosť sa považuje za doručenú dňom vrátenia nedoručenej zásielky správnemu orgánu, aj keď sa adresát o tom nedozvedel.
+>
+> (3) Ak adresát bezdôvodne odoprel písomnosť prijať, je doručená dňom, keď sa jej prijatie odoprelo; na to musí doručovateľ adresáta upozorniť.
+>
+> (4) Ak má účastník konania, ktorý sa zdržiava v cudzine alebo tam má sídlo, opatrovníka alebo zástupcu v tuzemsku, doručí sa písomnosť tomuto opatrovníkovi alebo zástupcovi.
+
+Ustanovenie § 24 upravuje **doručovanie do vlastných rúk** fyzickým osobám. Doručovanie je kľúčové, pretože od neho závisí oznámenie rozhodnutia (§ 51), plynutie lehôt (§ 27) a právoplatnosť.
+
+Odsek 1 určuje, že **dôležité písomnosti** (najmä rozhodnutia, výzvy a predvolania) sa doručujú do vlastných rúk adresátovi alebo osobe, ktorá sa preukáže jeho splnomocnením na preberanie zásielok. Ostatné písomnosti možno doručovať aj inak.
+
+Odsek 2 zakotvuje **fikciu doručenia** pri nezastihnutí adresáta. Ak adresát nebol zastihnutý, hoci sa v mieste doručenia zdržiava, doručovateľ ho upovedomí o opätovnom doručení v určený deň a hodinu. Ak je aj nový pokus bezvýsledný, písomnosť sa uloží na pošte a adresát sa o tom upovedomí. Ak si ju počas uloženia nevyzdvihne, považuje sa za doručenú **dňom vrátenia nedoručenej zásielky správnemu orgánu**, aj keď sa o tom adresát nedozvedel. Predpokladom fikcie je, že sa adresát v mieste doručenia **zdržiava**; ak sa tam nezdržiava (napr. je dlhodobo v cudzine), fikcia nenastáva.
+
+Odsek 3 upravuje **odopretie prijatia**: ak adresát bezdôvodne odoprie písomnosť prijať, je doručená dňom odopretia, ale len ak ho doručovateľ na tento následok upozornil.
+
+Odsek 4 rieši adresáta **v cudzine**, ktorý má opatrovníka alebo zástupcu v tuzemsku; písomnosť sa doručí tomuto opatrovníkovi alebo zástupcovi. Ak ho nemá a doručenie do cudziny sa nepodarí, prichádza do úvahy ustanovenie opatrovníka (§ 16 ods. 2).
+
+Príklad: Doručovateľ nezastihne adresáta, nechá mu oznámenie, pri druhom pokuse ho opäť nezastihne a zásielku uloží na pošte. Adresát si ju nevyzdvihne a pošta ju 20. mája vráti úradu. Rozhodnutie sa považuje za doručené 20. mája a od nasledujúceho dňa plynie lehota na odvolanie (§ 54 ods. 2).
+
+### § 25
+
+**Znenie predpisu:**
+
+> (1) Písomnosti určené do vlastných rúk adresované orgánom a právnickým osobám sa doručujú ich zamestnancom povereným prijímať písomnosti. Ak nie je určený zamestnanec na prijímanie písomností, doručí sa písomnosť určená do vlastných rúk tomu, kto je oprávnený za orgán alebo právnickú osobu konať.
+>
+> (2) Ak nemožno doručiť písomnosť právnickej osobe na adresu, ktorú uviedla alebo je známa, ani na adresu jej sídla uvedenú v obchodnom registri alebo v inom registri, v ktorom je zapísaná, a jej iná adresa nie je správnemu orgánu známa, písomnosť sa považuje za doručenú dňom vrátenia nedoručenej zásielky správnemu orgánu, a to aj vtedy, ak ten, kto je oprávnený konať za právnickú osobu, sa o tom nedozvie.
+>
+> (3) Ak nemožno doručiť písomnosť podnikateľovi – fyzickej osobe na adresu, ktorú uviedla alebo je známa, ani na adresu jej miesta podnikania uvedenú v živnostenskom registri alebo v inom registri, v ktorom je zapísaná, a jej iná adresa nie je správnemu orgánu známa, písomnosť sa považuje za doručenú dňom vrátenia nedoručenej zásielky správnemu orgánu, a to aj vtedy, ak sa podnikateľ – fyzická osoba o tom nedozvie.
+>
+> (4) Ak si adresát vyhradí doručovanie zásielok do poštového priečinku, pošta adresátovi oznámi príchod zásielky, možnosť prevzatia a odbernú lehotu na predpísanom tlačive, ktoré vloží do poštového priečinku. Ak si adresát na základe dohody preberá zásielky na pošte a nemá pridelený priečinok, pošta tieto zásielky neoznamuje. V obidvoch prípadoch sa dátum príchodu zásielky považuje za dátum uloženia. Ak si adresát nevyzdvihne písomnosť do troch dní od uloženia, posledný deň tejto lehoty sa považuje za deň doručenia, aj keď sa adresát o uložení nedozvedel.
+>
+> (5) Ak má účastník konania zástupcu s plnomocenstvom na celé konanie, písomnosť určená do vlastných rúk sa doručuje iba tomu zástupcovi. Ustanovenia odsekov 1 až 3 sa vzťahujú na toto doručovanie. Ak však účastník konania má osobne v konaní niečo vykonať, doručuje sa písomnosť nielen zástupcovi, ale aj jemu.
+
+Ustanovenie § 25 dopĺňa § 24 o doručovanie **orgánom, právnickým osobám a podnikateľom**, o doručovanie do **poštového priečinka** a o doručovanie **zástupcovi**.
+
+Odsek 1 ustanovuje, že písomnosti do vlastných rúk určené orgánom a právnickým osobám sa doručujú **zamestnancom povereným prijímať písomnosti** (podateľňa); ak taký nie je, osobe oprávnenej za orgán alebo právnickú osobu konať.
+
+Odseky 2 a 3 zakladajú **fikciu doručenia** pre právnickú osobu a podnikateľa – fyzickú osobu. Ak nemožno doručiť na adresu, ktorú uviedli alebo ktorá je známa, ani na adresu **sídla zapísanú v obchodnom alebo inom registri** (pri podnikateľovi na adresu **miesta podnikania v živnostenskom alebo inom registri**) a iná adresa nie je orgánu známa, písomnosť sa považuje za doručenú **dňom vrátenia nedoručenej zásielky**. Tieto osoby tak znášajú dôsledky toho, že neudržiavajú aktuálne údaje v registri alebo sa na registrovanej adrese nezdržiavajú.
+
+Odsek 4 upravuje **poštový priečinok** a preberanie zásielok na pošte na základe dohody. Dátum príchodu zásielky sa považuje za dátum uloženia a ak si ju adresát nevyzdvihne **do troch dní**, posledný deň lehoty je dňom doručenia.
+
+Odsek 5 rieši **zastúpenie**: ak má účastník zástupcu s plnomocenstvom **na celé konanie** (§ 17), písomnosti do vlastných rúk sa doručujú **iba zástupcovi**, pričom sa uplatnia odseky 1 až 3. Ak však má účastník v konaní **osobne niečo vykonať** (napr. dostaviť sa na výsluch), doručuje sa aj jemu. Doručenie len účastníkovi, hoci má zástupcu na celé konanie, nie je riadnym doručením a nevyvolá účinky.
+
+Príklad: Spoločnosť sa presťahuje, ale zmenu sídla nedá zapísať do obchodného registra. Rozhodnutie zaslané na registrované sídlo sa vráti ako nedoručené; podľa odseku 2 sa považuje za doručené dňom vrátenia.
+
+### § 25a
+
+**Znenie predpisu:**
+
+> Na doručenie do elektronickej schránky sa vzťahuje osobitný predpis o elektronickej podobe výkonu verejnej moci.
+
+Ustanovenie § 25a odkazuje pri doručovaní **do elektronickej schránky** na osobitný predpis o elektronickej podobe výkonu verejnej moci. Správny poriadok teda sám neupravuje, kedy je elektronická písomnosť doručená, ani podmienky a fikcie s tým spojené; tieto otázky sa spravujú osobitným predpisom.
+
+Ustanovenie dopĺňa ďalšie elektronické prvky zákona: elektronické podanie (§ 19 ods. 1 a 2) a elektronické vyhotovenie rozhodnutia s autorizáciou (§ 47 ods. 5). Ak sa doručuje do elektronickej schránky, pravidlá § 24 a § 25 o doručovaní prostredníctvom doručovateľa a pošty sa nepoužijú v rozsahu, v ktorom osobitný predpis obsahuje vlastnú úpravu.
+
+### § 26 — Doručenie verejnou vyhláškou
+
+**Znenie predpisu:**
+
+> (1) Doručenie verejnou vyhláškou použije správny orgán v prípade, keď účastníci konania alebo ich pobyt nie sú mu známi, alebo pokiaľ to ustanovuje osobitný zákon.
+>
+> (2) Doručenie verejnou vyhláškou sa vykoná tak, že sa písomnosť vyvesí po dobu 15 dní na úradnej tabuli správneho orgánu. Posledný deň tejto lehoty je dňom doručenia. Správny orgán zverejňuje písomnosť súčasne na svojom webovom sídle, ak ho má zriadené a ak je to vhodné aj iným spôsobom v mieste obvyklým, najmä v miestnej tlači, rozhlase alebo na dočasnej úradnej tabuli správneho orgánu na mieste, ktorého sa konanie týka.
+
+Ustanovenie § 26 upravuje **doručovanie verejnou vyhláškou**, teda náhradný spôsob doručenia, ktorý nahrádza individuálne doručenie konkrétnemu adresátovi.
+
+Odsek 1 vymedzuje dva prípady použitia: ak účastníci alebo ich pobyt **nie sú známi** a ak to ustanovuje **osobitný zákon** (typicky v konaniach s veľkým počtom účastníkov). Ide o výnimočný spôsob; ak je adresát a jeho pobyt známy a osobitný zákon verejnú vyhlášku neustanovuje, musí sa doručovať podľa § 24 a § 25.
+
+Odsek 2 ustanovuje spôsob: písomnosť sa **vyvesí na 15 dní na úradnej tabuli** správneho orgánu a **posledný deň tejto lehoty je dňom doručenia**. Súčasne sa písomnosť zverejní na **webovom sídle**, ak ho orgán má, a ak je to vhodné, aj iným spôsobom v mieste obvyklým (miestna tlač, rozhlas, dočasná úradná tabuľa na mieste, ktorého sa konanie týka). Rozhodujúce pre deň doručenia je vyvesenie na úradnej tabuli, ktorá musí byť nepretržite prístupná verejnosti (§ 3 ods. 6).
+
+Verejnou vyhláškou sa môže oznamovať aj začatie konania (§ 18 ods. 3). V spise by mal byť zaznamenaný deň vyvesenia a zvesenia, aby bolo možné preukázať deň doručenia.
+
+Príklad: Písomnosť vyvesená na úradnej tabuli 1. júna sa považuje za doručenú 16. júna, teda posledným dňom pätnásťdňovej lehoty počítanej podľa § 27 ods. 2.
+
+#### Lehoty
+
+### § 27
+
+**Znenie predpisu:**
+
+> (1) Ak je to potrebné, správny orgán určí na vykonanie úkonu v konaní primeranú lehotu, pokiaľ ju neustanovuje tento zákon alebo osobitný zákon.
+>
+> (2) Do lehoty sa nezapočítava deň, keď došlo ku skutočnosti určujúcej začiatok lehoty. Lehoty určené podľa týždňov, mesiacov alebo rokov sa končia uplynutím toho dňa, ktorý sa svojím označením zhoduje s dňom, keď došlo ku skutočnosti určujúcej začiatok lehoty, a ak taký deň v mesiaci nie je, končí sa lehota posledným dňom mesiaca. Ak koniec lehoty pripadne na sobotu alebo na deň pracovného pokoja, je posledným dňom lehoty najbližší budúci pracovný deň.
+>
+> (3) Lehota je zachovaná, ak sa posledný deň lehoty podanie podá na správnom orgáne uvedenom v § 19 ods. 4 alebo ak sa podanie odovzdá na poštovú prepravu.
+>
+> (4) V pochybnostiach sa považuje lehota za zachovanú, pokiaľ sa nepreukáže opak.
+
+Ustanovenie § 27 upravuje **určovanie a počítanie lehôt** a ich zachovanie.
+
+Odsek 1 umožňuje správnemu orgánu určiť **primeranú lehotu** na vykonanie úkonu, ak ju neustanovuje zákon. Primeranosť sa posudzuje podľa náročnosti úkonu (napr. lehota na odstránenie nedostatkov podania podľa § 19 ods. 3).
+
+Odsek 2 obsahuje **pravidlá počítania**. Deň, keď nastala skutočnosť určujúca začiatok lehoty (napr. doručenie), sa nezapočítava. Lehoty určené podľa týždňov, mesiacov alebo rokov končia dňom, ktorý sa označením zhoduje s dňom začiatku; ak taký deň v mesiaci nie je, končia posledným dňom mesiaca. Ak koniec lehoty pripadne na **sobotu alebo deň pracovného pokoja**, posledným dňom je najbližší pracovný deň.
+
+Odsek 3 upravuje **zachovanie lehoty**: lehota je zachovaná, ak sa podanie v posledný deň podá na príslušnom orgáne (§ 19 ods. 4) alebo **odovzdá na poštovú prepravu**. Rozhodujúci je teda deň odovzdania pošte, nie deň doručenia orgánu.
+
+Odsek 4 zakladá **vyvrátiteľnú domnienku** zachovania lehoty v pochybnostiach. Dôkazné bremeno o zmeškaní nesie správny orgán. Ak bola lehota zmeškaná, prichádza do úvahy jej odpustenie (§ 28).
+
+Príklad: Rozhodnutie bolo doručené v piatok 14. marca. Pätnásťdňová lehota na odvolanie (§ 54 ods. 2) začína 15. marca a končí 29. marca; keďže ide o sobotu, posledným dňom je pondelok 31. marca. Odvolanie odovzdané na poštu v tento deň je včasné.
+
+### § 28
+
+**Znenie predpisu:**
+
+> (1) Správny orgán zo závažných dôvodov odpustí zmeškanie lehoty, ak o to účastník konania požiada do 15 dní odo dňa, keď pominula príčina zmeškania, a ak v tej istej lehote urobí zmeškaný úkon. Správny orgán môže tejto žiadosti priznať odkladný účinok.
+>
+> (2) Zmeškanie lehoty nemožno odpustiť, ak odo dňa, keď sa mal úkon urobiť, uplynul jeden rok.
+>
+> (3) Proti rozhodnutiu o návrhu na odpustenie zmeškanej lehoty sa nemožno odvolať.
+
+Ustanovenie § 28 upravuje **odpustenie zmeškania lehoty**, ktoré zmierňuje prísne následky zmeškania procesných lehôt.
+
+Odsek 1 stanovuje podmienky: zmeškanie musí byť spôsobené **závažnými dôvodmi** (napr. vážne ochorenie, živelná udalosť), účastník musí o odpustenie **požiadať do 15 dní** odo dňa, keď pominula príčina zmeškania, a **v tej istej lehote urobiť zmeškaný úkon**. Pri splnení podmienok orgán zmeškanie odpustí; nejde o voľnú úvahu, ale o posúdenie závažnosti dôvodov. Orgán môže žiadosti priznať **odkladný účinok**, napríklad pozastaviť vykonateľnosť rozhodnutia, ktoré sa stalo vykonateľným pre zmeškanie odvolacej lehoty.
+
+Odsek 2 obsahuje **objektívnu lehotu**: zmeškanie nemožno odpustiť, ak od pôvodného dňa, keď sa mal úkon urobiť, uplynul **jeden rok**. Ide o záruku právnej istoty.
+
+Odsek 3 vylučuje **odvolanie** proti rozhodnutiu o návrhu na odpustenie. Vady tohto rozhodnutia možno uplatniť len v rámci preskúmania rozhodnutia vo veci samej.
+
+Príklad: Účastník bol počas celej odvolacej lehoty hospitalizovaný v bezvedomí. Do 15 dní od prepustenia požiada o odpustenie zmeškania a súčasne podá odvolanie. Správny orgán zmeškanie odpustí a o odvolaní sa koná, akoby bolo podané včas.
+
+### § 29 — Prerušenie konania
+
+**Znenie predpisu:**
+
+> (1) Správny orgán konanie preruší, ak sa začalo konanie o predbežnej otázke alebo ak bol účastník konania vyzvaný, aby v určenej lehote odstránil nedostatky podania, alebo ak účastník konania nemá zákonného zástupcu alebo ustanoveného opatrovníka, hoci ho má mať, alebo ak tak ustanovuje osobitný zákon.
+>
+> (2) Správny orgán môže tiež konanie prerušiť najdlhšie na dobu 30 dní, ak to z dôležitých dôvodov zhodne navrhnú účastníci konania.
+>
+> (3) Proti rozhodnutiu o prerušení konania sa nemožno odvolať.
+>
+> (4) Správny orgán v konaní pokračuje z vlastného podnetu alebo na podnet účastníka konania, len čo pominuli prekážky, pre ktoré sa konanie prerušilo, prípadne len čo uplynula lehota uvedená v odseku 2.
+>
+> (5) Pokiaľ je konanie prerušené, lehoty podľa tohto zákona neplynú.
+
+Ustanovenie § 29 upravuje **prerušenie konania**, počas ktorého správny orgán dočasne nevykonáva úkony smerujúce k rozhodnutiu.
+
+Odsek 1 obsahuje **obligatórne dôvody** prerušenia: začatie konania o **predbežnej otázke** (§ 40), **výzva na odstránenie nedostatkov podania** (§ 19 ods. 3), absencia **zákonného zástupcu alebo opatrovníka**, hoci ho účastník má mať (§ 16), a prípady ustanovené **osobitným zákonom**. V týchto prípadoch orgán konanie preruší, nemá na výber.
+
+Odsek 2 upravuje **fakultatívne prerušenie** na zhodný návrh účastníkov z dôležitých dôvodov, najdlhšie na **30 dní**. Zhodný návrh všetkých účastníkov je nevyhnutný; návrh jedného nestačí. Typicky sa využije na mimosúdne rokovania o zmieri (§ 48).
+
+Odsek 3 vylučuje **odvolanie** proti rozhodnutiu o prerušení. Odsek 4 ukladá **pokračovať v konaní** z vlastného podnetu alebo na podnet účastníka, len čo pominú prekážky, prípadne uplynie tridsaťdňová lehota. Odsek 5 ustanovuje, že počas prerušenia **lehoty podľa tohto zákona neplynú**, najmä lehota na rozhodnutie podľa § 49 ods. 2.
+
+Príklad: V konaní o povolení je sporné vlastnícke právo žiadateľa, o ktorom už začal konať súd. Správny orgán konanie preruší podľa odseku 1 do skončenia súdneho konania a lehota na rozhodnutie zatiaľ neplynie.
+
+### § 30 — Zastavenie konania
+
+**Znenie predpisu:**
+
+> (1) Správny orgán konanie zastaví, ak
+>
+> a) zistí, že ten, kto podal návrh na začatie konania, nie je účastníkom konania a nejde o konanie, ktoré môže začať správny orgán,
+>
+> b) účastník konania vzal svoj návrh na začatie konania späť a konanie sa netýka iného účastníka konania alebo ostatní účastníci konania súhlasia so späťvzatím návrhu a nejde o konanie, ktoré môže začať správny orgán,
+>
+> c) účastník konania zomrel, bol vyhlásený za mŕtveho alebo zanikol bez právneho nástupcu a konanie sa týkalo len tohto účastníka konania,
+>
+> d) účastník konania na výzvu správneho orgánu v určenej lehote neodstránil nedostatky svojho podania a bol o možnosti zastavenia konania poučený,
+>
+> e) zistí, že nie je príslušným na konanie a vec nemožno postúpiť príslušnému orgánu,
+>
+> f) zistí, že vo veci už začal konať iný príslušný správny orgán, ak sa správne orgány nedohodli inak,
+>
+> g) zistí, že pred podaním návrhu vo veci začal konať súd, ak osobitný zákon neustanovuje inak,
+>
+> h) odpadol dôvod konania začatého na podnet správneho orgánu,
+>
+> i) v tej istej veci sa právoplatne rozhodlo a skutkový stav sa podstatne nezmenil,
+>
+> j) tak ustanoví osobitný zákon.
+>
+> (2) Proti rozhodnutiu o zastavení konania podľa odseku 1 písm. b), c), f), g) a h) sa nemožno odvolať.
+>
+> (3) Rozhodnutie o zastavení konania podľa odseku 1 písm. b) a c) sa iba vyznačí v spise.
+
+Ustanovenie § 30 upravuje **zastavenie konania**, teda skončenie konania bez meritórneho rozhodnutia vo veci. Výpočet dôvodov v odseku 1 je taxatívny; ďalšie môže ustanoviť len osobitný zákon (písm. j).
+
+Dôvody možno rozdeliť do skupín. Dôvody týkajúce sa **navrhovateľa**: navrhovateľ nie je účastníkom a vec nemožno začať z úradnej povinnosti (písm. a); **späťvzatie návrhu**, ak sa konanie netýka iného účastníka alebo ostatní účastníci súhlasia a nejde o konanie, ktoré môže začať orgán (písm. b); **smrť alebo zánik** účastníka bez právneho nástupcu, ak sa konanie týkalo len jeho (písm. c); **neodstránenie nedostatkov podania** po výzve s poučením (písm. d, nadväzuje na § 19 ods. 3). Dôvody týkajúce sa **príslušnosti a prekážok konania**: orgán nie je príslušný a vec nemožno postúpiť (písm. e, porov. § 20); vo veci už koná iný príslušný orgán (písm. f, porov. § 7 ods. 3); vo veci už pred podaním návrhu začal konať súd, ak osobitný zákon neustanovuje inak (písm. g); **prekážka veci rozhodnutej**, ak sa v tej istej veci právoplatne rozhodlo a skutkový stav sa podstatne nezmenil (písm. i). Napokon dôvod pri konaní z úradnej povinnosti: **odpadol dôvod konania** (písm. h).
+
+Odsek 2 vylučuje **odvolanie** pri zastavení podľa písm. b), c), f), g) a h). Proti zastaveniu z ostatných dôvodov (napr. pre neodstránenie nedostatkov podania alebo pre prekážku veci rozhodnutej) sa odvolať možno, pretože ide o situácie, v ktorých môže byť sporné, či dôvod skutočne nastal.
+
+Odsek 3 zjednodušuje formu: zastavenie podľa písm. b) a c) sa **iba vyznačí v spise**, písomné rozhodnutie sa nevydáva.
+
+Príklad: Žiadateľ vezme žiadosť späť a v konaní nie sú ďalší účastníci. Správny orgán zastavenie len vyznačí v spise; odvolanie nie je prípustné.
+
+### § 31 — Trovy konania
+
+**Znenie predpisu:**
+
+> (1) Trovy konania, ktoré vznikli správnemu orgánu, znáša tento orgán. Trovy, ktoré v konaní vznikli účastníkovi konania, znáša účastník. Trovy, ktoré v konaní vznikli zúčastnenej osobe, znáša zúčastnená osoba.
+>
+> (2) Správny orgán môže účastníkom konania, zúčastneným osobám, svedkom a znalcom uložiť, aby nahradili trovy, ktoré vznikli správnemu orgánu ich zavinením; môže im tiež uložiť, aby nahradili trovy, ktoré vznikli ich zavinením, ostatným účastníkom konania.
+>
+> (3) Správny orgán nahradí svedkovi hotové výdavky a mzdu, ktorá mu preukázateľne ušla. Nárok treba uplatniť do 3 dní po výsluchu, inak zaniká.
+>
+> (4) Náklady spojené s predložením listiny alebo s ohliadkou, ktoré vznikli tomu, kto nie je účastníkom konania, uhrádza správny orgán.
+>
+> (5) Náhrada hotových výdavkov a poskytovanie odmien znalcom a tlmočníkom sa spravuje osobitnými právnymi predpismi.
+
+Ustanovenie § 31 upravuje **trovy konania**. Vychádza zo zásady, že každý subjekt znáša trovy, ktoré mu vznikli.
+
+Odsek 1 ustanovuje základné pravidlo: trovy **správneho orgánu** znáša orgán, trovy **účastníka** znáša účastník a trovy **zúčastnenej osoby** znáša zúčastnená osoba. Správne konanie teda na rozdiel od sporového súdneho konania nepozná všeobecnú zásadu náhrady trov podľa úspechu vo veci.
+
+Odsek 2 upravuje výnimku založenú na **zavinení**. Orgán môže účastníkom, zúčastneným osobám, svedkom a znalcom uložiť náhradu trov, ktoré orgánu vznikli ich zavinením, a tiež trov, ktoré ich zavinením vznikli ostatným účastníkom. Ide o fakultatívne oprávnenie; o povinnosti nahradiť trovy sa rozhoduje vo výroku rozhodnutia (§ 47 ods. 2).
+
+Odsek 3 priznáva **svedkovi** nárok na náhradu hotových výdavkov a ušlej mzdy. Nárok treba uplatniť **do 3 dní po výsluchu**, inak zaniká; ide o prekluzívnu lehotu.
+
+Odsek 4 ukladá orgánu uhradiť náklady **nezúčastnených osôb** spojené s predložením listiny (§ 37) alebo ohliadkou (§ 38). Odsek 5 odkazuje pri náhradách a odmenách **znalcov a tlmočníkov** na osobitné predpisy.
+
+Príklad: Účastník sa bez ospravedlnenia nedostaví na ústne pojednávanie, ktoré sa musí zopakovať, a ostatným účastníkom tým vzniknú cestovné náklady. Správny orgán mu môže podľa odseku 2 uložiť, aby ich nahradil.
+
+#### Oddiel 2 — Zisťovanie podkladov pre rozhodnutie
+
+#### Podklad rozhodnutia
+
+### § 32
+
+**Znenie predpisu:**
+
+> (1) Správny orgán je povinný zistiť presne a úplne skutočný stav veci a za tým účelom si obstarať potrebné podklady pre rozhodnutie. Pritom nie je viazaný len návrhmi účastníkov konania.
+>
+> (2) Podkladom pre rozhodnutie sú najmä podania, návrhy a vyjadrenia účastníkov konania, dôkazy, čestné vyhlásenia, ako aj skutočnosti všeobecne známe alebo známe správnemu orgánu z jeho úradnej činnosti. Rozsah a spôsob zisťovania podkladov pre rozhodnutie určuje správny orgán. Údaje z informačných systémov verejnej správy a výpisy z nich, okrem údajov a výpisov z registra trestov, sa považujú za všeobecne známe skutočnosti a sú použiteľné na právne účely. Tieto údaje nemusí účastník konania a zúčastnená osoba správnemu orgánu preukazovať dokladmi. Doklady vydané správnym orgánom a obsah vlastných evidencií správneho orgánu sa považujú za skutočnosti známe správnemu orgánu z úradnej činnosti, ktoré nemusia účastník konania a zúčastnená osoba správnemu orgánu dokladovať.
+>
+> (3) Na žiadosť správneho orgánu sú štátne orgány, orgány územnej samosprávy, fyzické osoby a právnické osoby povinné oznámiť skutočnosti, ktoré majú význam pre konanie a rozhodnutie.
+
+Ustanovenie § 32 je základom úpravy **zisťovania podkladov pre rozhodnutie** a vyjadruje **zásadu materiálnej pravdy a vyšetrovaciu zásadu**.
+
+Odsek 1 ukladá správnemu orgánu zistiť **presne a úplne skutočný stav veci** a obstarať potrebné podklady. Orgán **nie je viazaný návrhmi účastníkov**; môže vykonať aj dôkazy, ktoré nikto nenavrhol, a nemusí vykonať navrhnuté dôkazy, ktoré nie sú potrebné. Zodpovednosť za úplnosť skutkového stavu nesie orgán, nie účastník, hoci účastník má povinnosť navrhovať dôkazy (§ 34 ods. 3).
+
+Odsek 2 demonštratívne vymedzuje **podklady**: podania, návrhy a vyjadrenia účastníkov, dôkazy, čestné vyhlásenia (§ 39), skutočnosti všeobecne známe a známe z úradnej činnosti. Rozsah a spôsob zisťovania určuje orgán. Dôležité je pravidlo o **údajoch z informačných systémov verejnej správy**: s výnimkou registra trestov sa považujú za všeobecne známe skutočnosti a účastník ani zúčastnená osoba ich nemusia preukazovať dokladmi. Rovnako doklady vydané samotným orgánom a obsah jeho evidencií sú skutočnosťami známymi z úradnej činnosti. Orgán teda nesmie od účastníka žiadať, aby predložil výpis, ktorý si môže sám získať z informačného systému.
+
+Odsek 3 ukladá **štátnym orgánom, orgánom územnej samosprávy, fyzickým a právnickým osobám** povinnosť na žiadosť orgánu oznámiť skutočnosti, ktoré majú význam pre konanie. Povinnosť je obmedzená ochranou utajovaných skutočností a tajomstiev v rozsahu, v akom ich zákon chráni (porov. § 35 ods. 2).
+
+Príklad: Úrad požaduje od žiadateľa výpis z obchodného registra. Keďže ide o údaje z informačného systému verejnej správy, žiadateľ ich nemusí dokladovať a úrad si ich má overiť sám.
+
+### § 33
+
+**Znenie predpisu:**
+
+> (1) Účastník konania a zúčastnená osoba má právo navrhovať dôkazy a ich doplnenie a klásť svedkom a znalcom otázky pri ústnom pojednávaní a miestnej ohliadke.
+>
+> (2) Správny orgán je povinný dať účastníkom konania a zúčastneným osobám možnosť, aby sa pred vydaním rozhodnutia mohli vyjadriť k jeho podkladu i k spôsobu jeho zistenia, prípadne navrhnúť jeho doplnenie.
+
+Ustanovenie § 33 konkretizuje **právo na obhajobu** (§ 3 ods. 2) vo fáze zisťovania podkladov.
+
+Odsek 1 priznáva účastníkovi a zúčastnenej osobe právo **navrhovať dôkazy a ich doplnenie** a **klásť otázky** svedkom a znalcom pri ústnom pojednávaní a miestnej ohliadke. Návrh dôkazu orgán musí posúdiť; ak ho nevykoná, má sa s tým vysporiadať v odôvodnení rozhodnutia (§ 47 ods. 3).
+
+Odsek 2 ukladá orgánu **povinnosť dať účastníkom a zúčastneným osobám možnosť vyjadriť sa pred vydaním rozhodnutia k jeho podkladu**, k spôsobu jeho zistenia a navrhnúť doplnenie. Ide o jednu z najvýznamnejších procesných záruk. Orgán spravidla zašle oznámenie, že podklady sú zhromaždené, a určí lehotu na nahliadnutie do spisu (§ 23) a vyjadrenie. Ak orgán po tomto kroku získa nové podklady, musí dať novú možnosť vyjadriť sa. Účastník nemusí možnosť využiť; orgán však musí preukázať, že ju poskytol. Porušenie tejto povinnosti je vadou konania, ktorá môže mať vplyv na zákonnosť rozhodnutia.
+
+Príklad: Správny orgán po zhromaždení podkladov vydá rozhodnutie bez toho, aby účastníkovi umožnil oboznámiť sa so znaleckým posudkom, o ktorý sa rozhodnutie opiera. Odvolací orgán rozhodnutie pre porušenie § 33 ods. 2 zruší a vec vráti na nové prejednanie (§ 59 ods. 3).
+
+### § 34 — Dokazovanie
+
+**Znenie predpisu:**
+
+> (1) Na dokazovanie možno použiť všetky prostriedky, ktorými možno zistiť a objasniť skutočný stav veci a ktoré sú v súlade s právnymi predpismi.
+>
+> (2) Dôkazmi sú najmä výsluch svedkov, znalecké posudky, listiny a ohliadka.
+>
+> (3) Účastník konania je povinný navrhnúť na podporu svojich tvrdení dôkazy, ktoré sú mu známe.
+>
+> (4) Vykonávanie dôkazov patrí správnemu orgánu.
+>
+> (5) Správny orgán hodnotí dôkazy podľa svojej úvahy, a to každý dôkaz jednotlivo a všetky dôkazy v ich vzájomnej súvislosti.
+>
+> (6) Skutočnosti všeobecne známe alebo známe správnemu orgánu z úradnej činnosti netreba dokazovať.
+
+Ustanovenie § 34 upravuje **dokazovanie**, ktoré je hlavným nástrojom zisťovania skutočného stavu veci podľa § 32 ods. 1.
+
+Odsek 1 vyjadruje **zásadu voľnosti dôkazných prostriedkov**: použiť možno všetky prostriedky, ktorými možno zistiť a objasniť skutočný stav veci, ak sú **v súlade s právnymi predpismi**. Dôkaz získaný v rozpore s právnymi predpismi (napr. porušením ochrany súkromia alebo mlčanlivosti) použiť nemožno.
+
+Odsek 2 demonštratívne uvádza dôkazné prostriedky: **výsluch svedkov** (§ 35), **znalecké posudky** (§ 36), **listiny** (§ 37) a **ohliadku** (§ 38). Ďalšími sú napríklad výsluch účastníka alebo čestné vyhlásenie (§ 39), ktoré môže dôkaz nahradiť.
+
+Odsek 3 ukladá účastníkovi **povinnosť navrhnúť dôkazy** na podporu svojich tvrdení, ktoré sú mu známe. Táto povinnosť je výrazom spolupráce (§ 4 ods. 1), nezbavuje však orgán povinnosti zistiť skutočný stav aj bez návrhov (§ 32 ods. 1).
+
+Odsek 4 ustanovuje, že **vykonávanie dôkazov patrí správnemu orgánu**. Účastník dôkazy navrhuje, orgán rozhoduje o tom, ktoré vykoná, a vykonáva ich.
+
+Odsek 5 zakotvuje **zásadu voľného hodnotenia dôkazov**. Orgán hodnotí každý dôkaz jednotlivo a všetky dôkazy vo vzájomnej súvislosti. Voľné hodnotenie neznamená ľubovôľu: úvahy pri hodnotení dôkazov musí orgán uviesť v odôvodnení (§ 47 ods. 3).
+
+Odsek 6 vylučuje dokazovanie **skutočností všeobecne známych** a **známych z úradnej činnosti**; nadväzuje na § 32 ods. 2.
+
+Príklad: Účastník tvrdí, že stavba stojí na pozemku od roku 2000, a navrhne výsluch dvoch susedov. Orgán ich vypočuje, porovná výpovede s leteckými snímkami v spise a v odôvodnení vysvetlí, ktorým dôkazom uveril a prečo.
+
+### § 35 — Svedkovia
+
+**Znenie predpisu:**
+
+> (1) Každý je povinný vypovedať ako svedok; musí vypovedať pravdivo a nesmie nič zamlčať.
+>
+> (2) Ako svedok nesmie byť vyslúchnutý ten, kto by sprístupnil utajovanú skutočnosť, bankové tajomstvo, daňové tajomstvo, obchodné tajomstvo alebo porušil zákonom výslovne uloženú alebo uznanú povinnosť mlčanlivosti, okrem ak by ho tejto povinnosti zbavil príslušný orgán alebo ten, v záujme koho túto povinnosť má.
+>
+> (3) Výpoveď môže odoprieť ten, kto by ňou spôsobil nebezpečenstvo trestného stíhania sebe alebo blízkym osobám; ich výpočet sa spravuje Občianskym zákonníkom.
+>
+> (4) Správny orgán poučí svedka pred výsluchom o možnosti odoprieť výpoveď, o jeho povinnosti vypovedať pravdivo a nič nezamlčať a o právnych následkoch nepravdivej alebo neúplnej výpovede.
+
+Ustanovenie § 35 upravuje **svedeckú povinnosť**, jej obmedzenia a poučenie svedka.
+
+Odsek 1 ustanovuje **všeobecnú povinnosť** každého vypovedať ako svedok, a to pravdivo a bez zamlčania čohokoľvek. Svedkom je osoba, ktorá vypovedá o skutočnostiach, ktoré sama vnímala; svedkom nie je účastník konania. Dostavenie sa svedka možno vynútiť predvolaním (§ 41), predvedením (§ 42) a poriadkovou pokutou (§ 45).
+
+Odsek 2 obsahuje **zákaz výsluchu**. Nesmie byť vypočutý ten, kto by sprístupnil utajovanú skutočnosť, bankové, daňové alebo obchodné tajomstvo alebo porušil zákonom uloženú alebo uznanú povinnosť mlčanlivosti, pokiaľ ho tejto povinnosti nezbavil príslušný orgán alebo osoba, v záujme ktorej povinnosť má.
+
+Odsek 3 upravuje **právo odoprieť výpoveď**, ak by svedok spôsobil nebezpečenstvo trestného stíhania sebe alebo blízkym osobám. Okruh blízkych osôb sa spravuje Občianskym zákonníkom. Právo odoprieť výpoveď sa vzťahuje len na konkrétnu otázku, ktorej zodpovedanie by takéto nebezpečenstvo spôsobilo, nie paušálne na celý výsluch.
+
+Odsek 4 ukladá orgánu **poučiť svedka** pred výsluchom o možnosti odoprieť výpoveď, o povinnosti vypovedať pravdivo a o následkoch nepravdivej alebo neúplnej výpovede. Výpoveď vzatá bez poučenia je procesne vadná a jej použiteľnosť ako dôkazu je spochybniteľná.
+
+Príklad: Svedkom je brat účastníka, ktorý by odpoveďou na otázku o pôvode stavebného materiálu mohol vystaviť účastníka riziku trestného stíhania. Na túto otázku môže výpoveď odoprieť, na ostatné musí vypovedať.
+
+### § 36 — Znalci
+
+**Znenie predpisu:**
+
+> Ak je pre odborné posúdenie skutočností dôležitých pre rozhodnutie potrebný znalecký posudok, správny orgán ustanoví znalca. Proti rozhodnutiu o ustanovení znalca sa možno odvolať.
+
+Ustanovenie § 36 upravuje **ustanovenie znalca**. Znalecký posudok je dôkazom, ktorý sa používa vtedy, keď posúdenie skutočností vyžaduje odborné znalosti, ktorými správny orgán nedisponuje.
+
+Podmienkou je, že odborné posúdenie sa týka **skutočností dôležitých pre rozhodnutie**. Znalec neposudzuje právne otázky; tie rieši výlučne správny orgán. Znalca ustanovuje orgán rozhodnutím. Na rozdiel od iných procesných rozhodnutí (napr. § 12 ods. 2, § 29 ods. 3) sa proti **rozhodnutiu o ustanovení znalca možno odvolať**, pretože znalecké dokazovanie môže vyvolať trovy a jeho výber významne ovplyvňuje výsledok konania.
+
+Znalecký posudok hodnotí orgán ako každý iný dôkaz (§ 34 ods. 5); nie je ním viazaný, ale odklon od záverov posudku musí riadne odôvodniť. Znalecký posudok nemožno nahradiť čestným vyhlásením (§ 39 ods. 2). Odmeny a náhrady znalcov sa spravujú osobitnými predpismi (§ 31 ods. 5). Účastník má právo klásť znalcovi otázky pri ústnom pojednávaní (§ 33 ods. 1).
+
+### § 37 — Listiny
+
+**Znenie predpisu:**
+
+> (1) Správny orgán môže uložiť účastníkovi konania alebo inej osobe, ktorá má listinu potrebnú na vykonanie dôkazov, aby ju predložil.
+>
+> (2) Predloženie listiny nemožno žiadať alebo môže sa odoprieť z dôvodov, pre ktoré nesmie byť vyslúchnutý alebo je oprávnený odoprieť výpoveď svedok.
+
+Ustanovenie § 37 upravuje **listinný dôkaz** a povinnosť predložiť listinu.
+
+Odsek 1 umožňuje orgánu uložiť **účastníkovi alebo inej osobe**, ktorá má listinu potrebnú na vykonanie dôkazu, aby ju predložila. Povinnosť sa vzťahuje aj na osoby, ktoré nie sú účastníkmi; ich náklady s predložením znáša orgán (§ 31 ods. 4). Bezdôvodné odmietnutie predložiť listinu možno postihnúť poriadkovou pokutou (§ 45 ods. 1).
+
+Odsek 2 vymedzuje **dôvody, pre ktoré nemožno predloženie žiadať alebo ho možno odoprieť**: sú to tie isté dôvody, pre ktoré nesmie byť svedok vypočutý alebo môže odoprieť výpoveď (§ 35 ods. 2 a 3). Ide najmä o ochranu utajovaných skutočností, tajomstiev, mlčanlivosti a o nebezpečenstvo trestného stíhania vlastnej osoby alebo blízkych osôb.
+
+Príklad: Správny orgán vyzve banku, ktorá nie je účastníkom, aby predložila zmluvu o úvere účastníka. Ak by predložením porušila bankové tajomstvo a účastník ju tejto povinnosti nezbaví, predloženie môže odoprieť.
+
+### § 38 — Ohliadka
+
+**Znenie predpisu:**
+
+> (1) Vlastník alebo užívateľ veci je povinný predložiť správnemu orgánu predmet ohliadky alebo strpieť ohliadku na mieste.
+>
+> (2) Ohliadku nemožno vykonať alebo môže sa odoprieť z dôvodov, pre ktoré nesmie byť vyslúchnutý alebo je oprávnený odoprieť výpoveď svedok.
+>
+> (3) Na miestnu ohliadku správny orgán prizve účastníka konania a toho, kto je oprávnený predmetom ohliadky nakladať.
+
+Ustanovenie § 38 upravuje **ohliadku** ako dôkazný prostriedok, pri ktorom správny orgán bezprostredne vníma vec alebo miesto.
+
+Odsek 1 ukladá **vlastníkovi alebo užívateľovi veci** povinnosť predložiť predmet ohliadky alebo strpieť ohliadku na mieste. Ide o zásah do vlastníckeho práva, ktorý je odôvodnený potrebou zistiť skutočný stav veci (§ 32 ods. 1). Bezdôvodné odmietnutie ohliadky možno postihnúť poriadkovou pokutou (§ 45 ods. 1); náklady osoby, ktorá nie je účastníkom, uhrádza orgán (§ 31 ods. 4).
+
+Odsek 2 vylučuje ohliadku alebo umožňuje ju odoprieť z **tých istých dôvodov ako pri svedeckej výpovedi** (§ 35 ods. 2 a 3).
+
+Odsek 3 ukladá na **miestnu ohliadku prizvať účastníka** a toho, kto je oprávnený s predmetom ohliadky nakladať. Prizvanie umožňuje uplatniť právo klásť otázky (§ 33 ods. 1). Ohliadka sa často spája s ústnym pojednávaním na mieste (§ 21 ods. 1) a o jej priebehu sa spisuje zápisnica (§ 22).
+
+Príklad: V konaní o odstránení stavby orgán nariadi miestnu ohliadku. Vlastník pozemku ju musí strpieť; ak orgánu bez závažného dôvodu znemožní vstup, môže mu byť uložená poriadková pokuta.
+
+### § 39 — Čestné vyhlásenie
+
+**Znenie predpisu:**
+
+> (1) Správny orgán môže namiesto dôkazu pripustiť čestné vyhlásenie účastníka konania, pokiaľ osobitný zákon neustanovuje inak.
+>
+> (2) Čestné vyhlásenie správny orgán nepripustí, ak tomu bráni všeobecný záujem alebo ak by tým bola porušená rovnosť medzi účastníkmi konania. Čestným vyhlásením nemožno nahradiť znalecký posudok.
+>
+> (3) V čestnom vyhlásení je účastník povinný uviesť pravdivé údaje. Správny orgán musí upozorniť účastníka konania na právne následky nepravdivého čestného vyhlásenia.
+
+Ustanovenie § 39 upravuje **čestné vyhlásenie** účastníka ako náhradu dôkazu. Je nástrojom zjednodušenia a zrýchlenia konania.
+
+Odsek 1 umožňuje orgánu **namiesto dôkazu pripustiť čestné vyhlásenie** účastníka, pokiaľ osobitný zákon neustanovuje inak. Ide o oprávnenie orgánu, nie o právo účastníka; orgán posúdi, či je čestné vyhlásenie vhodné.
+
+Odsek 2 obsahuje **obmedzenia**: čestné vyhlásenie sa nepripustí, ak tomu bráni **všeobecný záujem** alebo by sa porušila **rovnosť účastníkov** (§ 4 ods. 2). Napríklad v konaní s protichodnými záujmami účastníkov by čestné vyhlásenie jedného z nich nemalo nahradiť dôkaz o spornej skutočnosti. Čestným vyhlásením nemožno nikdy nahradiť **znalecký posudok** (§ 36).
+
+Odsek 3 ukladá účastníkovi uviesť **pravdivé údaje** a orgánu povinnosť upozorniť ho na **právne následky** nepravdivého čestného vyhlásenia. Bez upozornenia by bolo sankcionovanie nepravdivého vyhlásenia problematické. Čestné vyhlásenie je podkladom rozhodnutia (§ 32 ods. 2) a orgán ho hodnotí spolu s ostatnými podkladmi.
+
+Príklad: Žiadateľ o povolenie čestne vyhlási, že nemá voči orgánu nedoplatky. Ak tomu nebráni všeobecný záujem a ide o skutočnosť, ktorú orgán nemôže zistiť z vlastnej evidencie, orgán ho môže pripustiť.
+
+### § 40 — Predbežné otázky
+
+**Znenie predpisu:**
+
+> (1) Ak sa v konaní vyskytne otázka, o ktorej už právoplatne rozhodol príslušný orgán, je správny orgán takým rozhodnutím viazaný; inak si správny orgán môže o takejto otázke urobiť úsudok alebo dá príslušnému orgánu podnet na začatie konania.
+>
+> (2) Správny orgán si nemôže ako o predbežnej otázke urobiť úsudok o tom, či a kto spáchal trestný čin, priestupok alebo iný správny delikt, alebo o osobnom stave fyzickej osoby, alebo o existencii právnickej osoby, ak patrí o tom rozhodovať súdu.
+
+Ustanovenie § 40 upravuje **predbežné otázky**, teda otázky, od ktorých posúdenia závisí rozhodnutie vo veci, ale o ktorých je príslušný rozhodovať iný orgán.
+
+Odsek 1 rozlišuje dve situácie. Ak o predbežnej otázke už **právoplatne rozhodol príslušný orgán**, správny orgán je týmto rozhodnutím **viazaný** a nemôže otázku posúdiť inak. Ak také rozhodnutie neexistuje, orgán môže otázku **posúdiť sám ako predbežnú** (urobiť si úsudok), alebo dať príslušnému orgánu **podnet na začatie konania**. V druhom prípade konanie preruší (§ 29 ods. 1). Úsudok o predbežnej otázke nie je súčasťou výroku a nezaväzuje iné orgány.
+
+Odsek 2 vymedzuje otázky, o ktorých si orgán **nemôže urobiť úsudok**, ak o nich patrí rozhodovať súdu: či a kto spáchal **trestný čin, priestupok alebo iný správny delikt**, **osobný stav** fyzickej osoby a **existencia právnickej osoby**. V týchto prípadoch musí orgán vyčkať rozhodnutie príslušného orgánu alebo dať podnet na jeho konanie.
+
+Ak príslušný orgán neskôr rozhodne o predbežnej otázke inak, ako ju posúdil správny orgán, je to dôvod obnovy konania (§ 62 ods. 1 písm. b).
+
+Príklad: Stavebný úrad posudzuje, či má žiadateľ k pozemku iné právo. Ak o vlastníctve už rozhodol súd, úrad je jeho rozhodnutím viazaný; ak nie, môže si o otázke urobiť úsudok alebo konanie prerušiť do rozhodnutia súdu.
+
+#### Oddiel 3 — Zabezpečenie priebehu a účelu konania
+
+### § 41 — Predvolanie
+
+**Znenie predpisu:**
+
+> (1) Správny orgán predvolá osoby, osobná účasť ktorých pri prejednávaní veci je nevyhnutná.
+>
+> (2) V predvolaní správny orgán upozorní na právne následky nedostavenia sa.
+
+Ustanovenie § 41 upravuje **predvolanie** osôb, ktorých osobná účasť je pri prejednávaní veci nevyhnutná. Ide o prvý z nástrojov oddielu o zabezpečení priebehu a účelu konania.
+
+Odsek 1 obmedzuje predvolanie na osoby, ktorých **osobná účasť je nevyhnutná**; ak postačuje písomné vyjadrenie alebo účasť zástupcu, predvolanie nie je namieste (porov. zásadu nezaťažovania účastníkov v § 3 ods. 4). Predvolanie je dôležitou písomnosťou, ktorá sa doručuje do vlastných rúk (§ 24 ods. 1), a ak má účastník osobne niečo vykonať, doručuje sa aj jemu, hoci má zástupcu (§ 25 ods. 5).
+
+Odsek 2 ukladá v predvolaní **upozorniť na právne následky nedostavenia sa**, ktorými sú predvedenie (§ 42), poriadková pokuta (§ 45 ods. 1) a prípadne povinnosť nahradiť trovy spôsobené zavinením (§ 31 ods. 2). Bez tohto upozornenia nemožno tieto následky uplatniť.
+
+### § 42 — Predvedenie
+
+**Znenie predpisu:**
+
+> (1) Účastník konania alebo svedok, ktorý sa bez náležitého ospravedlnenia alebo bez závažných dôvodov na opätovné predvolanie nedostaví na správny orgán a bez osobnej účasti ktorého nemožno konanie uskutočniť, môže byť predvedený.
+>
+> (2) Predvedenie vykoná Policajný zbor na základe písomnej žiadosti správneho orgánu.
+
+Ustanovenie § 42 upravuje **predvedenie**, ktoré je najintenzívnejším prostriedkom na zabezpečenie osobnej účasti v konaní.
+
+Odsek 1 stanovuje kumulatívne podmienky. Predviesť možno len **účastníka konania alebo svedka**, nie inú osobu (napr. znalca). Osoba sa musí **na opätovné predvolanie** nedostaviť, teda nestačí jedno nedostavenie sa. Nedostavenie sa musí byť **bez náležitého ospravedlnenia alebo bez závažných dôvodov**. Napokon konanie **nemožno uskutočniť bez osobnej účasti** tejto osoby. Predvedenie je fakultatívne („môže byť"), orgán teda musí zvážiť primeranosť.
+
+Odsek 2 ustanovuje, že predvedenie vykonáva **Policajný zbor** na základe **písomnej žiadosti** správneho orgánu. Správny orgán sám donucovacie oprávnenia nemá.
+
+Predvedenie nadväzuje na predvolanie s upozornením na následky (§ 41 ods. 2). Popri ňom možno uložiť aj poriadkovú pokutu (§ 45 ods. 1).
+
+Príklad: Kľúčový svedok sa dvakrát bez ospravedlnenia nedostaví a bez jeho výpovede nemožno skutkový stav zistiť. Správny orgán písomne požiada Policajný zbor o jeho predvedenie na určený termín.
+
+### § 43 — Predbežné opatrenia
+
+**Znenie predpisu:**
+
+> (1) Správny orgán môže pred skončením konania v rozsahu nevyhnutne potrebnom pre zabezpečenie jeho účelu
+>
+> a) uložiť účastníkom, aby niečo vykonali, niečoho sa zdržali alebo niečo strpeli;
+>
+> b) nariadiť zabezpečenie vecí, ktoré sa majú zničiť alebo urobiť nepotrebnými, alebo ktoré sú potrebné na vykonanie dôkazov.
+>
+> (2) Správny orgán predbežné opatrenie zruší, len čo pominie dôvod, pre ktorý bolo nariadené; inak stráca účinnosť dňom, keď rozhodnutie vo veci nadobudlo právoplatnosť.
+>
+> (3) Odvolanie proti rozhodnutiu o predbežnom opatrení nemá odkladný účinok.
+
+Ustanovenie § 43 upravuje **predbežné opatrenie**, ktorým správny orgán dočasne upravuje pomery počas konania, aby sa zabezpečil jeho účel.
+
+Odsek 1 obmedzuje predbežné opatrenie na **čas pred skončením konania** a na **rozsah nevyhnutne potrebný** na zabezpečenie účelu konania. Zákon uvádza dva druhy. Podľa písm. a) možno **uložiť účastníkom**, aby niečo vykonali, niečoho sa zdržali alebo niečo strpeli. Podľa písm. b) možno **nariadiť zabezpečenie vecí**, ktoré by sa mohli zničiť alebo stať nepotrebnými, alebo sú potrebné na vykonanie dôkazov. Predbežné opatrenie nemá predbiehať rozhodnutie vo veci samej viac, než je nevyhnutné.
+
+Odsek 2 upravuje **zánik**: orgán opatrenie **zruší**, len čo pominie dôvod, a inak opatrenie **stráca účinnosť** dňom právoplatnosti rozhodnutia vo veci.
+
+Odsek 3 ustanovuje, že **odvolanie** proti predbežnému opatreniu **nemá odkladný účinok**. Odvolanie je teda prípustné, ale opatrenie je vykonateľné ihneď (porov. § 52 ods. 2), inak by stratilo zmysel.
+
+Príklad: V konaní o odstránení nepovolenej činnosti orgán predbežným opatrením uloží účastníkovi zdržať sa ďalších stavebných prác do rozhodnutia vo veci. Odvolanie účastníka nezabráni tomu, aby musel práce okamžite zastaviť.
+
+### § 44 — Dožiadanie
+
+**Znenie predpisu:**
+
+> (1) Správne orgány vykonávajú procesné úkony v obvode svojej pôsobnosti.
+>
+> (2) Ak správny orgán nemôže vykonať niektorý procesný úkon v obvode svojej pôsobnosti alebo ak je to účelné z iných dôvodov, je oprávnený dožiadať o jeho vykonanie iný správny orgán toho istého alebo nižšieho stupňa.
+>
+> (3) Dožiadaný správny orgán je povinný v medziach svojej pôsobnosti dožiadaniu vyhovieť najneskôr v lehote 15 dní, ak v dožiadaní nie je určená dlhšia lehota.
+
+Ustanovenie § 44 upravuje **územný rozsah úkonov** a **dožiadanie**.
+
+Odsek 1 ustanovuje, že správny orgán vykonáva procesné úkony **v obvode svojej pôsobnosti**. Toto pravidlo nadväzuje na miestnu príslušnosť (§ 7).
+
+Odsek 2 umožňuje **dožiadať** iný správny orgán **toho istého alebo nižšieho stupňa** o vykonanie úkonu, ak ho orgán nemôže vykonať vo svojom obvode alebo je to účelné z iných dôvodov (napr. výsluch svedka bývajúceho ďaleko). Dožiadať nemožno orgán vyššieho stupňa. Dožiadanie sa týka jednotlivého procesného úkonu, nie celého konania; príslušnosť na rozhodnutie zostáva dožadujúcemu orgánu.
+
+Odsek 3 ukladá dožiadanému orgánu **vyhovieť** v medziach svojej pôsobnosti najneskôr **do 15 dní**, ak dožiadanie neurčuje dlhšiu lehotu. Výsledok úkonu (napr. zápisnicu o výsluchu) zašle dožadujúcemu orgánu, ktorý ho hodnotí ako ostatné podklady.
+
+Príklad: Orgán v Bratislave potrebuje vypočuť svedka žijúceho v Košiciach. Dožiada vecne príslušný orgán v Košiciach, ktorý svedka vypočuje a do 15 dní zašle zápisnicu.
+
+### § 45 — Poriadkové opatrenia
+
+**Znenie predpisu:**
+
+> (1) Tomu, kto sťažuje postup konania, najmä tým, že sa bez závažných dôvodov nedostaví na výzvu na správny orgán, ruší napriek predchádzajúcemu napomenutiu poriadok, bezdôvodne odmieta svedeckú výpoveď, predloženie listiny alebo vykonanie ohliadky, môže správny orgán uložiť poriadkovú pokutu do 165 eur, a to aj opakovane.
+>
+> (2) Toho, kto hrubo ruší poriadok, môže správny orgán tiež vykázať z miesta pojednávania; ak je vykázaný účastník konania, môže sa konať v jeho neprítomnosti.
+>
+> (3) Správny orgán, ktorý poriadkovú pokutu uložil, môže ju odpustiť.
+
+Ustanovenie § 45 upravuje **poriadkové opatrenia**: poriadkovú pokutu a vykázanie.
+
+Odsek 1 umožňuje uložiť **poriadkovú pokutu do 165 eur**, a to aj **opakovane**, tomu, kto **sťažuje postup konania**. Zákon demonštratívne uvádza: nedostavenie sa na výzvu bez závažných dôvodov, rušenie poriadku napriek predchádzajúcemu napomenutiu a bezdôvodné odmietnutie svedeckej výpovede (§ 35), predloženia listiny (§ 37) alebo ohliadky (§ 38). Pokutu možno uložiť každému, kto postup sťažuje, teda účastníkovi, svedkovi aj inej osobe. Poriadková pokuta nie je sankciou za správny delikt, ale prostriedkom na zabezpečenie riadneho priebehu konania. Opakované ukladanie umožňuje pôsobiť na osobu, ktorá v obštrukcii pokračuje.
+
+Odsek 2 umožňuje toho, kto **hrubo ruší poriadok**, **vykázať** z miesta pojednávania. Ak je vykázaný účastník, môže sa konať v jeho neprítomnosti; nejde o porušenie jeho práva na účasť, keďže stratu možnosti zúčastniť sa spôsobil sám.
+
+Odsek 3 umožňuje orgánu poriadkovú pokutu **odpustiť**, napríklad ak osoba dodatočne splnila povinnosť alebo ospravedlnila svoje správanie.
+
+Príklad: Svedok sa bez ospravedlnenia nedostaví na výsluch, hoci bol upozornený na následky. Orgán mu uloží poriadkovú pokutu 100 eur; keď sa na ďalší termín dostaví a vypovedá, orgán mu pokutu môže odpustiť.
+
+#### Oddiel 4 — Rozhodnutie
+
+### § 46
+
+**Znenie predpisu:**
+
+> Rozhodnutie musí byť v súlade so zákonmi a ostatnými právnymi predpismi, musí ho vydať orgán na to príslušný, musí vychádzať zo spoľahlivo zisteného stavu veci a musí obsahovať predpísané náležitosti.
+
+Ustanovenie § 46 obsahuje **materiálne a formálne požiadavky na rozhodnutie**. Je stručným súhrnom podmienok zákonnosti, na ktoré nadväzujú podrobnosti v § 47.
+
+Zákon stanovuje štyri požiadavky. Rozhodnutie musí byť **v súlade so zákonmi a ostatnými právnymi predpismi** (zásada zákonnosti, § 3 ods. 1). Musí ho vydať **príslušný orgán** (vecná, funkčná a miestna príslušnosť podľa § 5 až § 7). Musí vychádzať zo **spoľahlivo zisteného stavu veci** (§ 3 ods. 5, § 32). Musí obsahovať **predpísané náležitosti** (§ 47).
+
+Nesplnenie ktorejkoľvek z požiadaviek zakladá nezákonnosť rozhodnutia, ktorú možno odstrániť v odvolacom konaní (§ 59), v rámci preskúmania mimo odvolacieho konania (§ 65 ods. 2) alebo v obnove konania (§ 62), ak sú splnené ich podmienky. Ustanovenie slúži aj ako kontrolný zoznam pre odvolací orgán pri preskúmaní rozhodnutia v celom rozsahu.
+
+### § 47 — Náležitosti rozhodnutia
+
+**Znenie predpisu:**
+
+> (1) Rozhodnutie musí obsahovať výrok, odôvodnenie a poučenie o odvolaní (rozklade). Odôvodnenie nie je potrebné, ak sa všetkým účastníkom konania vyhovuje v plnom rozsahu.
+>
+> (2) Výrok obsahuje rozhodnutie vo veci s uvedením ustanovenia právneho predpisu, podľa ktorého sa rozhodlo, prípadne aj rozhodnutie o povinnosti nahradiť trovy konania. Pokiaľ sa v rozhodnutí ukladá účastníkovi konania povinnosť na plnenie, správny orgán určí pre ňu lehotu; lehota nesmie byť kratšia, než ustanovuje osobitný zákon.
+>
+> (3) V odôvodnení rozhodnutia správny orgán uvedie, ktoré skutočnosti boli podkladom na rozhodnutie, akými úvahami bol vedený pri hodnotení dôkazov, ako použil správnu úvahu pri použití právnych predpisov, na základe ktorých rozhodoval, a ako sa vyrovnal s návrhmi a námietkami účastníkov konania a s ich vyjadreniami k podkladom rozhodnutia.
+>
+> (4) Poučenie o odvolaní (rozklade) obsahuje údaj, či je rozhodnutie konečné alebo či sa možno proti nemu odvolať (podať rozklad), v akej lehote, na ktorý orgán a kde možno odvolanie podať. Poučenie obsahuje aj údaj, či rozhodnutie možno preskúmať súdom.
+>
+> (5) V písomnom vyhotovení rozhodnutia sa uvedie aj orgán, ktorý rozhodnutie vydal, dátum vydania rozhodnutia, meno a priezvisko fyzickej osoby a názov právnickej osoby. Rozhodnutie musí mať úradnú pečiatku a podpis s uvedením mena, priezviska a funkcie oprávnenej osoby. Ak sa rozhodnutie vyhotovuje v elektronickej podobe podľa osobitného predpisu o elektronickej podobe výkonu verejnej moci, neobsahuje úradnú pečiatku a podpis, ale je správnym orgánom autorizované podľa osobitného predpisu o elektronickej podobe výkonu verejnej moci. Osobitné právne predpisy môžu ustanoviť ďalšie náležitosti rozhodnutia.
+>
+> (6) Chyby v písaní, v počtoch a iné zrejmé nesprávnosti v písomnom vyhotovení rozhodnutia správny orgán kedykoľvek aj bez návrhu opraví a upovedomí o tom účastníkov konania.
+>
+> (7) Osobitné zákony ustanovujú, v ktorých prípadoch sa rozhodnutie, ktorým sa účastníkovi konania v plnom rozsahu vyhovuje, len vyznačí v spise a účastníkovi konania sa namiesto písomného vyhotovenia rozhodnutia vydá osobitný doklad alebo poskytne plnenie.
+
+Ustanovenie § 47 upravuje **obsah a formu rozhodnutia** a je jedným z najvýznamnejších ustanovení zákona z hľadiska kontroly zákonnosti.
+
+Odsek 1 ustanovuje tri obligatórne časti: **výrok, odôvodnenie a poučenie o odvolaní (rozklade)**. Odôvodnenie nie je potrebné, ak sa **všetkým účastníkom vyhovuje v plnom rozsahu**; ak je v konaní účastník, ktorého návrhu sa nevyhovelo, odôvodnenie je povinné.
+
+Odsek 2 upravuje **výrok**: obsahuje rozhodnutie vo veci s uvedením **ustanovenia právneho predpisu**, podľa ktorého sa rozhodlo, prípadne rozhodnutie o náhrade trov (§ 31 ods. 2). Ak sa ukladá **povinnosť na plnenie**, orgán určí **lehotu**, ktorá nesmie byť kratšia, ako ustanovuje osobitný zákon. Lehota na plnenie je predpokladom výkonu rozhodnutia (§ 71 ods. 1). Výrok musí byť určitý a vykonateľný; len výrok je záväzný a nadobúda právoplatnosť.
+
+Odsek 3 vymedzuje obsah **odôvodnenia**: skutočnosti, ktoré boli podkladom rozhodnutia, úvahy pri hodnotení dôkazov (§ 34 ods. 5), použitie **správnej úvahy** a vysporiadanie sa s **návrhmi, námietkami a vyjadreniami** účastníkov (§ 33). Nedostatočné odôvodnenie robí rozhodnutie nepreskúmateľným.
+
+Odsek 4 upravuje **poučenie**: či je rozhodnutie konečné alebo či sa možno odvolať, v akej lehote, na ktorý orgán a kde podať odvolanie, a či rozhodnutie možno **preskúmať súdom**. Nesprávne alebo chýbajúce poučenie predlžuje lehotu na odvolanie (§ 54 ods. 3).
+
+Odsek 5 upravuje **formálne náležitosti** písomného vyhotovenia: označenie orgánu, dátum vydania, meno a priezvisko fyzickej osoby alebo názov právnickej osoby, **úradná pečiatka a podpis** s menom, priezviskom a funkciou oprávnenej osoby. Pri elektronickom vyhotovení sa pečiatka a podpis nahrádzajú **autorizáciou** podľa osobitného predpisu.
+
+Odsek 6 umožňuje kedykoľvek aj bez návrhu **opraviť zrejmé nesprávnosti** (chyby v písaní a počtoch) s upovedomením účastníkov. Opravou nemožno meniť obsah rozhodnutia.
+
+Odsek 7 pripúšťa, aby osobitné zákony ustanovili, že rozhodnutie, ktorým sa v plnom rozsahu vyhovuje, sa **len vyznačí v spise** a účastníkovi sa vydá doklad alebo poskytne plnenie; deň oznámenia takého rozhodnutia určuje § 51 ods. 3.
+
+Príklad: Rozhodnutie o zamietnutí žiadosti obsahuje v odôvodnení len vetu, že „žiadosť nespĺňa zákonné podmienky", bez uvedenia, ktoré a prečo. Takéto rozhodnutie nespĺňa požiadavky odseku 3 a odvolací orgán ho zruší.
+
+### § 48 — Zmier
+
+**Znenie predpisu:**
+
+> (1) Ak to pripúšťa povaha veci, môžu účastníci konania medzi sebou so schválením správneho orgánu uzavrieť zmier. Správny orgán zmier neschváli, ak odporuje právnym predpisom alebo všeobecnému záujmu.
+>
+> (2) Proti schválenému zmieru sa nemožno odvolať. Schválený zmier je vykonateľný.
+
+Ustanovenie § 48 upravuje **zmier** ako alternatívny spôsob skončenia konania. Je procesným vyjadrením povinnosti pokúsiť sa o zmierne vybavenie veci (§ 3 ods. 4).
+
+Odsek 1 umožňuje účastníkom uzavrieť zmier, **ak to pripúšťa povaha veci**. Zmier prichádza do úvahy najmä v konaniach, v ktorých stoja proti sebe záujmy viacerých účastníkov a predmet konania je v ich dispozícii. Zmier podlieha **schváleniu správnym orgánom**. Orgán zmier neschváli, ak **odporuje právnym predpisom alebo všeobecnému záujmu**. Orgán teda nie je len pasívnym notárom dohody účastníkov, ale kontroluje jej súlad so zákonom.
+
+Odsek 2 ustanovuje, že proti schválenému zmieru sa **nemožno odvolať** a schválený zmier je **vykonateľný**, teda môže byť podkladom výkonu rozhodnutia (§ 71). Schválený zmier tak má účinky rovnocenné rozhodnutiu.
+
+Príklad: Dvaja susedia vedú pred obcou konanie o užívaní spoločnej prístupovej cesty. Dohodnú sa na striedavom užívaní a obec zmier schváli. Ak jeden z nich dohodu poruší, druhý môže navrhnúť výkon schváleného zmieru.
+
+### § 49 — Lehota pre rozhodnutie
+
+**Znenie predpisu:**
+
+> (1) V jednoduchých veciach, najmä ak možno rozhodnúť na podklade dokladov predložených účastníkom konania, správny orgán rozhodne bezodkladne.
+>
+> (2) V ostatných prípadoch, ak osobitný zákon neustanovuje inak, je správny orgán povinný rozhodnúť vo veci do 30 dní od začatia konania; vo zvlášť zložitých prípadoch rozhodne najneskôr do 60 dní; ak nemožno vzhľadom na povahu veci rozhodnúť ani v tejto lehote, môže ju primerane predĺžiť odvolací orgán (orgán príslušný rozhodnúť o rozklade). Ak správny orgán nemôže rozhodnúť do 30, prípadne do 60 dní, je povinný o tom účastníka konania s uvedením dôvodov upovedomiť.
+
+Ustanovenie § 49 upravuje **lehoty na rozhodnutie**, ktoré konkretizujú zásadu rýchlosti (§ 3 ods. 4).
+
+Odsek 1 ukladá v **jednoduchých veciach**, najmä ak možno rozhodnúť na podklade dokladov predložených účastníkom, rozhodnúť **bezodkladne**. Pojem bezodkladne nie je číselne vymedzený; znamená rozhodnúť hneď, ako to okolnosti umožňujú, bez akéhokoľvek zbytočného odkladu.
+
+Odsek 2 ustanovuje všeobecné lehoty, ak osobitný zákon neustanovuje inak: **30 dní od začatia konania** (§ 18 ods. 2), vo **zvlášť zložitých prípadoch 60 dní**. Ak nemožno rozhodnúť ani v tejto lehote, môže ju primerane **predĺžiť odvolací orgán** (orgán príslušný rozhodnúť o rozklade). Ak orgán nemôže rozhodnúť do 30, prípadne 60 dní, musí o tom **upovedomiť účastníka s uvedením dôvodov**. Počas prerušenia konania lehoty neplynú (§ 29 ods. 5).
+
+Nedodržanie lehoty nemá za následok fikciu rozhodnutia ani nezákonnosť neskôr vydaného rozhodnutia, ale zakladá nečinnosť, ktorej nápravu upravuje § 50. Lehoty sa počítajú podľa § 27 ods. 2.
+
+Príklad: Konanie sa začalo 2. februára. Ak nejde o jednoduchú vec ani zvlášť zložitý prípad, orgán má rozhodnúť do 4. marca (pri neprestupnom roku). Ak to nestihne, musí účastníka upovedomiť o dôvodoch.
+
+### § 50 — Opatrenia proti nečinnosti
+
+**Znenie predpisu:**
+
+> Ak to dovoľuje povaha veci a ak nápravu nemožno dosiahnuť inak, správny orgán, ktorý by bol inak oprávnený rozhodnúť o odvolaní, sám vo veci rozhodne, pokiaľ správny orgán príslušný na rozhodnutie nezačal konanie, hoci je na to povinný alebo pokiaľ nerozhodol v lehote ustanovenej v § 49 ods. 2.
+
+Ustanovenie § 50 upravuje **opatrenie proti nečinnosti** správneho orgánu, a to formou **prevzatia veci** nadriadeným orgánom.
+
+Ustanovenie sa uplatní v dvoch situáciách: ak príslušný orgán **nezačal konanie, hoci je na to povinný** (pri konaní z úradnej povinnosti), alebo ak **nerozhodol v lehote podľa § 49 ods. 2**. V takom prípade orgán, ktorý by bol inak oprávnený rozhodnúť o odvolaní (§ 58), **sám vo veci rozhodne**. Ďalšími podmienkami sú, že to **dovoľuje povaha veci** a **nápravu nemožno dosiahnuť inak**, napríklad pokynom nečinnému orgánu, aby konal.
+
+Prevzatím veci sa mení funkčná príslušnosť: rozhoduje nadriadený orgán v prvom stupni. Účastník tým stráca jeden stupeň konania, čo je dôvodom, prečo je prevzatie veci subsidiárnym prostriedkom. Ustanovenie neupravuje formálny návrh účastníka; účastník však môže nadriadenému orgánu dať podnet na uplatnenie § 50.
+
+Príklad: Obec už päť mesiacov nerozhodla o žiadosti a nereaguje na urgencie. Nadriadený orgán, ak usúdi, že pokyn obci by nebol účinný a povaha veci to dovoľuje, vec prevezme a rozhodne sám.
+
+### § 51 — Oznámenie rozhodnutia
+
+**Znenie predpisu:**
+
+> (1) Rozhodnutie sa účastníkovi konania oznamuje doručením písomného vyhotovenia tohto rozhodnutia, ak zákon neustanovuje inak. Deň doručenia rozhodnutia je dňom jeho oznámenia.
+>
+> (2) Účastníkovi konania, ktorý je prítomný, môže sa rozhodnutie oznámiť ústnym vyhlásením; deň ústneho vyhlásenia rozhodnutia je dňom oznámenia rozhodnutia len vtedy, pokiaľ sa prítomný účastník konania vzdal nároku na doručenie písomného vyhotovenia rozhodnutia.
+>
+> (3) Ak sa namiesto doručenia písomného vyhotovenia rozhodnutia vydáva osobitný doklad, je dňom oznámenia rozhodnutia deň prevzatia dokladu. Ak sa namiesto doručenia písomného vyhotovenia rozhodnutia poskytuje plnenie, je dňom oznámenia rozhodnutia deň prijatia prvého poskytnutého plnenia.
+
+Ustanovenie § 51 upravuje **oznámenie rozhodnutia**, ktoré je okamihom, keď rozhodnutie nadobúda účinky voči účastníkovi a od ktorého plynie lehota na odvolanie (§ 54 ods. 2).
+
+Odsek 1 ustanovuje, že rozhodnutie sa oznamuje **doručením písomného vyhotovenia**, ak zákon neustanovuje inak. **Deň doručenia je dňom oznámenia**. Na doručenie sa uplatnia § 24 až § 26 vrátane fikcií doručenia.
+
+Odsek 2 pripúšťa **ústne vyhlásenie** rozhodnutia prítomnému účastníkovi. Deň vyhlásenia je dňom oznámenia **len vtedy**, ak sa účastník **vzdal nároku na doručenie** písomného vyhotovenia. Inak sa rozhodnutie oznamuje až doručením.
+
+Odsek 3 nadväzuje na § 47 ods. 7: ak sa namiesto písomného vyhotovenia vydáva **osobitný doklad**, dňom oznámenia je deň jeho **prevzatia**; ak sa poskytuje **plnenie**, deň **prijatia prvého plnenia**.
+
+Rozhodnutie, ktoré nebolo účastníkovi oznámené, voči nemu nenadobúda účinky a lehota na odvolanie mu neplynie.
+
+Príklad: Na ústnom pojednávaní orgán vyhlási rozhodnutie a účastník do zápisnice vyhlási, že sa vzdáva doručenia písomného vyhotovenia. Rozhodnutie je mu oznámené dňom vyhlásenia.
+
+### § 52 — Právoplatnosť a vykonateľnosť rozhodnutia
+
+**Znenie predpisu:**
+
+> (1) Rozhodnutie, proti ktorému sa nemožno odvolať (podať rozklad), je právoplatné.
+>
+> (2) Rozhodnutie je vykonateľné, ak sa proti nemu nemožno odvolať (podať rozklad) alebo ak odvolanie (rozklad) nemá odkladný účinok.
+
+Ustanovenie § 52 upravuje **právoplatnosť a vykonateľnosť** rozhodnutia, teda dve kľúčové vlastnosti, od ktorých závisí jeho záväznosť a vynútiteľnosť.
+
+Odsek 1 ustanovuje, že rozhodnutie, proti ktorému sa **nemožno odvolať (podať rozklad)**, je **právoplatné**. Rozhodnutie sa stáva právoplatným, ak odvolanie nie je prípustné (napr. podľa § 59 ods. 4 alebo § 61 ods. 2), ak márne uplynula odvolacia lehota (§ 54 ods. 2) alebo ak sa účastník odvolania vzdal (§ 53) či ho vzal späť (§ 54 ods. 4). Právoplatnosť znamená nezmeniteľnosť rozhodnutia riadnym opravným prostriedkom a zakladá prekážku veci rozhodnutej (§ 30 ods. 1 písm. i). Právoplatné rozhodnutie možno zmeniť len mimoriadnymi prostriedkami: obnovou konania (§ 62) alebo preskúmaním mimo odvolacieho konania (§ 65).
+
+Odsek 2 ustanovuje, že rozhodnutie je **vykonateľné**, ak sa proti nemu nemožno odvolať alebo ak odvolanie **nemá odkladný účinok** (napr. pri vylúčení odkladného účinku podľa § 55 ods. 2 alebo pri predbežnom opatrení podľa § 43 ods. 3). Vykonateľnosť môže teda nastať skôr ako právoplatnosť. Vykonateľnosť je predpokladom výkonu rozhodnutia (§ 71).
+
+Príklad: Rozhodnutie o uložení povinnosti, proti ktorému bolo podané odvolanie, ale orgán vylúčil jeho odkladný účinok, je vykonateľné, hoci ešte nie je právoplatné.
