@@ -22,6 +22,15 @@ Systematicky na § 1 nadväzuje § 3 ods. 7, ktorý rozširuje použitie základ
 
 Príklad: Profesijná komora rozhoduje o zápise žiadateľa do zoznamu svojich členov. Ak zákon komore takúto právomoc zveril a osobitná úprava konania neexistuje alebo je neúplná, komora je pri tomto rozhodovaní správnym orgánom a postupuje podľa správneho poriadku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Svk/3/2023](https://obcan.justice.sk/content/public/item/2f3efa53-4a98-4319-a28c-b9cc1d0f3e50) — 30. 5. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Svk-3-2023.md)
+  > „Pri akomkoľvek rozširujúcom výklade vymedzenia právomoci orgánov verejnej moci je preto s ohľadom na spomínaný princíp legality, okrem Ústavy Slovenskej republiky upravený aj v § 1 a § 3 ods. 1 správneho poriadku, ako i s ním úzko súvisiacim princípom právnej istoty podľa právnej doktríny, nutné postupovať čo možno najzdržanlivejšie.“
+  >
+  > „Popri vymedzení okruhu správnych orgánov zákon teda vymedzuje svoju pôsobnosť aj vo vzťahu k iným právnym predpisom. Formulačne to zákonodarca vyjadril slovným spojením „ak osobitný zákon neustanovuje inak“. Obsahovo táto formulácia vyjadruje dve skutočnosti, a to a) subsidiaritu správneho poriadku a b) negatívne vymedzenie pôsobnosti.“
+- *NSS SR* [4Svk/56/2025](https://obcan.justice.sk/content/public/item/f1bceed6-abc3-4b12-a4e7-631c96ff03ca) — 19. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Svk-56-2025.md)
+  > „Princíp subsidiarity tak, ako je tento vymedzený v § 1 ods. 1 správneho poriadku potom znamená, že taxatívny výpočet účastníkov konania uvedený v ustanovení § 41 ods. 18 zákona o lesoch „prebíja" vymedzenie účastníctva konania podľa § 14 správneho poriadku, t. j. ustanovenie § 14 správneho poriadku sa z dôvodu prednosti osobitnej právnej úpravy vo veci neuplatní.“
+
 #### Oddiel 2 — Základné pravidlá konania
 
 ### § 3
@@ -59,6 +68,18 @@ Odsek 6 zakladá **zásadu verejnosti**: o začatí, priebehu a skončení konan
 Odsek 7 rozširuje použitie odsekov 1 až 6 primerane aj na vydávanie osvedčení, posudkov, vyjadrení, odporúčaní a podobných opatrení, ktoré nie sú rozhodnutiami podľa § 1, a preto sa na ne ostatné ustanovenia zákona nevzťahujú.
 
 Príklad: Stavebný úrad v dvoch susedných a skutkovo zhodných veciach rozhodne opačne bez toho, aby v druhom rozhodnutí vysvetlil dôvod odchýlky. Takýto postup odporuje § 3 ods. 5 a zakladá dôvod na zrušenie rozhodnutia v odvolacom konaní.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Svk/45/2023](https://obcan.justice.sk/content/public/item/68eadd68-fce7-4b92-b683-2fd759eb413c) — 27. 6. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Svk-45-2023.md)
+  > „Pre vydávanie týchto aktov spravidla nie sú ustanovené určité procesné pravidlá. Preto so zreteľom na dôležitosť základných pravidiel správny poriadok tieto pravidlá vzťahuje aj na tieto akty. Uplatňovanie základných pravidiel pri vydávaní týchto aktov sa vzťahuje primerane, pretože uvedené opatrenia môžu mať rozmanitú podobu a nebude vždy možné uplatniť všetky bezo zvyšku. Vždy sa však musí uplatniť zásada zákonnosti a zásada materiálnej pravdy.“
+  >
+  > „Ustanovenie § 3 ods. 1 správneho poriadku je zákonným premietnutím ústavného princípu legality do všeobecnej úpravy správneho konania a deklaruje, že správne orgány postupujú v konaní v súlade so zákonmi a inými právnymi predpismi, pričom tento súlad je tak v kontexte procesného, ako aj hmotného práva, čo je potrebné a relevantné aj v nadväznosti na preferovaný princíp dobrej správy.“
+- *NSS SR* [8Svk/25/2025](https://obcan.justice.sk/content/public/item/a24bb19e-f6cb-41a1-af79-2987fc160e6d) — 18. 12. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Svk-25-2025.md)
+  > „Za tohto stavu skutočne nemožno považovať postup sťažovateľa, keď bez ďalšieho vydal rozhodnutie o zapísaní zmeny údajov v registri, za súladný s princípom materiálnej pravdy“
+  >
+  > „Naopak, išlo o postup procesne predčasný. Bolo povinnosťou sťažovateľa identifikovať predmetné nezrovnalosti v jemu dostupných informáciách, v rámci ktorých vykonáva svoju právomoc.“
+  *Poznámka:* Vec sa týkala zápisu zmeny údajov v registri neziskových organizácií (§ 11 ods. 6 zákona o neziskových organizáciách v znení účinnom do 31. októbra 2021).
 
 ### § 4
 
@@ -247,6 +268,16 @@ Odsek 2 doplňuje účastníkov z titulu **osobitného zákona** (tzv. formálne
 Od účastníka treba odlíšiť zúčastnenú osobu (§ 15a), ktorá má len práva vymedzené zákonom. Ak správny orgán s osobou, ktorá je účastníkom, nekoná ako s účastníkom (nedoručí jej rozhodnutie, neumožní jej vyjadriť sa), rozhodnutie jej nebolo oznámené (§ 51), lehota na odvolanie jej preto nezačala plynúť a ide o závažnú procesnú vadu.
 
 Príklad: V konaní o povolení prevádzky je hlavným účastníkom žiadateľ. Vlastník susedného domu, ktorý tvrdí, že prevádzka ho bude obťažovať hlukom, je účastníkom podľa poslednej časti odseku 1, kým správny orgán nepreukáže, že jeho práva priamo dotknuté byť nemôžu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Stk/5/2026](https://obcan.justice.sk/content/public/item/12617afd-ed16-4bc2-998d-6b6739b8c5ae) — 21. 5. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Stk-5-2026.md)
+  > „K uvedenému kasačný súd uvádza, že predmetné ustanovenie Správneho poriadku „neaktivuje“ status účastníctva v správnom konaní automaticky, ale vyžaduje, aby sa osoba, ktorá o sebe tvrdí, že jej subjektívne práva, právom chránené záujmy alebo povinnosti môžu byť správnym konaním, resp. príslušným rozhodnutím dotknuté, sa do správneho konania aktívne prihlási.“
+- *NSS SR* [2Svk/35/2025](https://obcan.justice.sk/content/public/item/58124b29-b0b0-4072-b721-9255ac866a24) — 30. 1. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Svk-35-2025.md)
+  > „Nie je možné tento okruh rozširovať prostredníctvom všeobecných kritérií účastníctva v administratívnych konaniach, ktoré sú stanovené Správnym poriadkom.“
+  >
+  > „Kasačnému súdu na tomto mieste prináleží korigovať záver správneho súdu o tom, že žiadosťou o vstup žalobkýň do predmetného konania došlo k prezumpcii ich účastníctva v konaní v zmysle § 14 ods. 1 Správneho poriadku. Takýto čiastkový záver je z vyššie opísaných dôvodov nesprávny.“
+  *Poznámka:* Rozhodnutie sa týka okruhu účastníkov podľa zákona č. 50/1976 Zb. (stavebný zákon), ktorý bol od 1. apríla 2025 nahradený zákonom č. 25/2025 Z. z.
 
 ### § 15
 

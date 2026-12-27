@@ -20,6 +20,14 @@ Vzdať sa odvolania možno logicky až po oznámení rozhodnutia, pretože až v
 
 Príklad: Žiadateľovi bolo vyhovené len sčasti. Ak sa na úrade do zápisnice vzdá práva na odvolanie, rozhodnutie sa voči nemu stane právoplatným a nemôže ho už napadnúť odvolaním.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Sžk/24/2020](https://obcan.justice.sk/content/public/item/ff27e3c4-a768-44b8-878f-2287957cf884) — 15. 12. 2021, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-2Sžk-24-2020.md)
+  > „Formálna štruktúra opatrení je rôznorodá, avšak platí, že nemajú formálne náležitosti, ktoré sa vyžadujú pre rozhodnutia v zmysle § 46 Správneho poriadku a ktoré sú stanovené v § 47 Správneho poriadku. Keďže nie sú rozhodnutiami, nie je možné na ne aplikovať § 53 Správneho poriadku, ktorý právo podať odvolanie zakotvuje len proti rozhodnutiu správneho orgánu. Existujú však aj riadne opravné prostriedky, ktoré sa podávajú proti opatreniam. Takúto povahu majú opravné prostriedky podávané proti prvostupňovým opatreniam, ktoré sú zväčša označené ako námietky. V týchto prípadoch však osobitný zákon výslovne takýto inštitút voči opatreniu zakotvuje (napr. katastrálny zákon atď.). Odvolanie podľa Správneho poriadku proti opatreniam teda nie je možné podať.“
+- *NSS SR* [2Asan/8/2020](https://obcan.justice.sk/content/public/item/23222f93-113d-47d2-a3b7-f67353f49619) — 13. 7. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-2Asan-8-2020.md)
+  > „Spoločným znakom všetkých sankčných rozhodnutí podľa § 64 ods. 1 písm. a/ až e/ zákona o retransmisii je to, že tento osobitný zákon proti nim odvolanie v správnom konaní nepripúšťa a toto právo si účastníci konania nemohli odvodiť ani z ustanovenia § 53 Správneho poriadku, ktorý sa síce subsidiárne na konania podľa zákona o retransmisii vzťahuje, avšak § 71 ods. 1 zákona o retransmisii práve § 53 Správneho poriadku z tejto subsidiárnej aplikácie vylúčil.“
+  *Poznámka:* Rozhodnutie sa týka zákona č. 308/2000 Z. z. o vysielaní a retransmisii, ktorý bol od 1. augusta 2022 nahradený zákonom č. 264/2022 Z. z. o mediálnych službách.
+
 ### § 54
 
 **Znenie predpisu:**
@@ -98,6 +106,15 @@ Odsek 2 ukladá, ak orgán autoremedúru nepoužije, **predložiť odvolanie** s
 
 Príklad: Odvolateľ predloží doklad, ktorý v prvom stupni chýbal, a ostatní účastníci s vyhovením súhlasia. Prvostupňový orgán napadnuté rozhodnutie nahradí novým, ktorým odvolaniu vyhovie, a vec sa k odvolaciemu orgánu nedostane.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžsk/100/2019](https://obcan.justice.sk/content/public/item/379f9325-df4a-48a1-aa80-3831cca4087d) — 21. 4. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžsk-100-2019.md)
+  > „Vychádzajúc z uvedeného vyššie kasačný súd konštatuje, že prvostupňový správny orgán v danej veci postupoval v administratívnom konaní v rozpore s ust. § 57 ods. 1 a 2 správneho poriadku, keď po tom, ako mu bolo v zákonom určenej lehote doručené odvolanie, po doplnení dôkazov vec nepredložil na rozhodnutie odvolaciemu orgánu, v ktorého kompetencii bolo, po podaní odvolania preskúmať rozhodnutie a postup prvostupňového orgánu a o odvolaní rozhodnúť. Prvostupňovému orgánu zákonodarca priznáva oprávnenie vydať zmenové rozhodnutie, ktorým sa odvolaniu účastníka konania v celom rozsahu vyhovie, inak je jeho povinnosťou odvolanie s doplnenými podkladmi a spisovým materiálom predložiť odvolaciemu správnemu orgánu na rozhodnutie o odvolaní.“
+- *NSS SR* [3Svk/37/2025](https://obcan.justice.sk/content/public/item/8fdbd3d8-f562-47e6-bd94-6be71f9d2afb) — 25. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Svk-37-2025.md)
+  > „Zákon č. 211/2000 Z. z. osobitne nerieši dobu od podania odvolania (rozkladu) povinnej osobe do predloženia odvolania (rozkladu) odvolaciemu orgánu, preto je potrebné postupovať v zmysle ustanovenia § 57 ods. 2 správneho poriadku v spojení s § 22 ods. 1 zákona č. 211/2000 Z. z.“
+  >
+  > „Z uvedeného ustanovenia vyplýva, že na právne situácie neupravené zákonom č. 211/2000 Z. z. sa subsidiárne aplikuje správny poriadok a odvolacie konanie je takýmto spôsobom subsidiárne upravené práve v správnom poriadku.“
+
 ### § 58
 
 **Znenie predpisu:**
@@ -119,6 +136,16 @@ Odsek 3 obsahuje **zbytkové pravidlo**: ak nemožno odvolací orgán určiť po
 Určenie odvolacieho orgánu má význam aj pre ďalšie ustanovenia: tento orgán predlžuje lehotu na rozhodnutie (§ 49 ods. 2), preberá vec pri nečinnosti (§ 50) a preskúmava rozhodnutie mimo odvolacieho konania (§ 65 ods. 1).
 
 Príklad: Ak rozhodnutie vydala inštitúcia, ktorej zákon zveril rozhodovanie a ktorá nemá nadriadený orgán ani útvar určený na odvolania, o odvolaní rozhodne jej zriaďovateľ.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Svk/13/2021](https://obcan.justice.sk/content/public/item/4051b080-20bd-4095-b25c-b88327aeb99a) — 16. 12. 2021, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-3Svk-13-2021.md)
+  > „Nemožno v zásade spochybňovať argumentáciu sťažovateľa v tom, že o odvolaní ako riadnom opravnom prostriedku podľa § 53 a nasl. Správneho poriadku v zásade rozhoduje správny orgán najbližšieho vyššieho stupňa nadriadený správnemu orgánu, ktorý napadnuté rozhodnutie vydal“
+  >
+  > „Právna úprava však obsahuje osobitné pravidlo upravujúce rozhodovanie o opravných prostriedkoch proti rozhodnutiam orgánov právnických osôb (akou je aj CPP), kde kompetenciu rozhodnúť o opravnom prostriedku zveruje útvaru ustanovenému zákonom a ak taký nie je, útvaru určenému jej štatútom (§ 58 ods. 2 Správneho poriadku).“
+  *Poznámka:* CPP = Centrum právnej pomoci.
+- *NSS SR* [7Sžsk/36/2021](https://obcan.justice.sk/content/public/item/6137970a-480b-417f-8bad-7be35d6f719b) — 25. 10. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Sžsk-36-2021.md)
+  > „Kasačný súd sa teda v celom rozsahu stotožnil s právnym názorom správneho súdu, že lex specialis, ktorým je zákon č. 328/2002 Z. z. osobitným spôsobom určuje orgán, ktorý rozhoduje o odvolaniach v prípade, ak prvým stupňom bol Útvar sociálneho zabezpečenia ZVJS. Toto určenie v zákone č. 328/2002 Z. z. je potrebné aplikovať prednostne pred všeobecnou úpravou Správneho poriadku, v zmysle zásady „lex specialis derogat legi generali“.“
 
 ### § 59
 
@@ -143,6 +170,17 @@ Odsek 3 upravuje **kasačné rozhodnutie**: odvolací orgán rozhodnutie **zruš
 Odsek 4 vylučuje **ďalšie odvolanie** proti rozhodnutiu odvolacieho orgánu. Týmto rozhodnutím sa konanie právoplatne končí (§ 52 ods. 1). Ďalšia ochrana je možná mimoriadnymi prostriedkami podľa § 62 a § 65 alebo súdnym prieskumom podľa osobitného predpisu.
 
 Príklad: Odvolací orgán zistí, že prvostupňový orgán nevypočul kľúčového svedka. Ak môže svedka vypočuť sám bez väčšieho zdržania, doplní konanie a rozhodne meritórne; ak by bolo potrebné rozsiahle dokazovanie na mieste, rozhodnutie zruší a vec vráti s uvedením, čo treba doplniť.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Stk/1/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 12. 7. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Stk-1-2021.md)
+  > „Tieto závery kasačného súdu nie sú v žiadnom rozpore s právomocou odvolacieho orgánu preskúmať prvostupňové rozhodnutie, doplniť konanie a odstrániť prípadné vady prvostupňového rozhodnutia, prípadne zmeniť prvostupňové rozhodnutie podľa § 59 ods. 1 a 2 Správneho poriadku. Tieto ustanovenia totiž upravujú výslovne len právomoc a kompetencie odvolacieho orgánu, avšak nie procesný postup a pravidlá, ktoré musí príslušný orgán dodržiavať pri uplatňovaní svojej právomoci.“
+  >
+  > „Ide o procesný limit zákonnosti uplatnenia kompetencie odvolacieho orgánu podľa § 59 ods. 1 a 2 Správneho poriadku v prípade, ak chce v podstatnej miere zasahovať do skutkovej formulácie alebo právnej kvalifikácie správneho deliktu ustáleného v prvostupňovom konaní.“
+- *NSS SR* [5Sfk/13/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 27. 4. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Sfk-13-2021.md)
+  > „Reformačný výrok odvolacieho orgánu sa stáva nezávislým od výroku rozhodnutia orgánu prvého stupňa, je novým vyriešením predmetu sporu, a to spôsobom, ako vo výroku svojho rozhodnutia uvedie odvolací orgán (konajúci vo vlastnom mene). Odvolací orgán teda zmenou rozhodnutia nahradzuje rozhodnutie prvostupňového správneho orgánu.“
+  >
+  > „I keď z gramatického výkladu § 59 ods. 2 Správneho poriadku priamo nevyplýva povinnosť odvolacieho správneho orgánu rozhodnúť osobitne o každom jednotlivom výroku prvostupňového rozhodnutia, logickým výkladom tohto ustanovenia je možné vyvodiť, že ak orgán rozhodujúci o rozklade napadnuté rozhodnutie nezmení ani nezruší, rozhodne o odvolaní tak, že ho zamietne a rozhodnutie potvrdí, pričom tento výklad je potrebný, v záujme jasnosti a zrozumiteľnosti výroku, použiť aj vo vzťahu k jednotlivým častiam výroku rozhodnutia napadnutého odvolania.“
 
 ### § 60
 
@@ -186,6 +224,12 @@ Odsek 3 odkazuje na **primerané použitie ustanovení o odvolacom konaní** (§
 
 Príklad: Ministerstvo v prvom stupni zamietne žiadosť o udelenie povolenia. Žiadateľ podá do 15 dní rozklad na ministerstve; o ňom rozhodne minister na návrh rozkladovej komisie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Svk/8/2023](https://obcan.justice.sk/content/public/item/e49bc586-e1b6-4197-9479-2f49def14674) — 30. 9. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Svk-8-2023.md)
+  > „Z tohto dôvodu najvyšší správny súd dospel k záveru, že lehota na rozhodnutie ministrovi podľa § 19 ods. 3 prvá veta zákona č. 211/2000 Z.z. plynie od predloženia rozkladu spolu so spisom“
+  *Poznámka:* Ide o lehotu na rozhodnutie o rozklade v konaní podľa zákona č. 211/2000 Z. z. o slobodnom prístupe k informáciám.
+
 #### Oddiel 2 — Obnova konania
 
 ### § 62
@@ -222,6 +266,17 @@ Odsek 2 ustanovuje, že správny orgán **nariadi obnovu z úradnej povinnosti**
 Odsek 3 vylučuje obnovu, ak bol rozhodnutím udelený **súhlas na občianskoprávny alebo pracovnoprávny úkon** alebo sa rozhodlo vo veci **osobného stavu**, a účastník **nadobudol práva dobromyseľne**. Rovnaké obmedzenie platí pri preskúmaní mimo odvolacieho konania (§ 67). Lehoty a postup upravuje § 63, nové konanie § 64.
 
 Príklad: Po právoplatnom zamietnutí žiadosti účastník nájde v archíve listinu z čias pôvodného konania, ktorá preukazuje splnenie podmienky a ktorú predtým nemohol nájsť bez svojej viny. Môže navrhnúť obnovu podľa odseku 1 písm. a).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Stk/16/2024](https://www.nssud.sk/rozhodovacia-cinnost/) — 25. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Stk-16-2024.md)
+  > „Z vyššie citovaných záverov Najvyššieho súdu SR a s ohľadom na tu prejednávanú vec je zrejmé, že účelom konania o povolenie obnovy konania je preskúmanie, či dôvody, ktoré žalobkyňa uvádzala … sú takého charakteru, aby mohli mať za následok prípadnú zmenu rozhodnutia. Správny orgán konajúci o povolení obnovy konania teda nepreskúmava zákonnosť rozhodnutia, ktoré bolo vydané v pôvodnom konaní, ale či dôvody uvádzané účastníkom konania mohli mať podstatný vplyv na rozhodnutie.“
+- *NSS SR* [3Svk/2/2022](https://obcan.justice.sk/content/public/item/0fd9add9-4a4f-4028-8982-2415e9096084) — 30. 3. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Svk-2-2022.md)
+  > „Kasačný súd poukazuje na potrebu rozlišovania povolenia obnovy na návrh účastníka konania, kde je postačujúce splnenie niektorého z dôvodov podľa § 62 ods. 1 Správneho poriadku, a nariadením obnovy konania z úradnej moci podľa § 62 ods. 2 Správneho poriadku, kde sa pridáva aj podmienka všeobecného záujmu.“
+- *NSS SR* [2Svk/15/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 22. 8. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Svk-15-2022.md)
+  > „Nesprávnym postupom správneho orgánu je postup v rozpore s právnymi normami, ktorým sa odňala možnosť účastníkovi konania uplatňovať si v konaní všetky svoje práva. Zároveň predmetné mohlo mať vplyv na výsledné rozhodnutie správneho orgánu, ktoré nebolo možné napadnúť opravným prostriedkom v odvolacom konaní.“
+  >
+  > „Kasačný súd v danej súvislosti objasňuje, že v rámci tohto dôvodu obnovy konania nemožno poukazovať na nesprávnosť procesného postupu správneho orgánu, ktorý už bol predmetom preskúmania zo strany … správnych súdov a jeho nezákonnosť nebola konštatovaná.“
 
 ### § 63
 
@@ -298,6 +353,16 @@ Odsek 3 určuje **rozhodujúci čas**: orgán vychádza z **právneho a skutkov�
 Lehoty a odvolanie upravuje § 68, autoremedúru § 66 a obmedzenia § 67.
 
 Príklad: Nadriadený orgán zistí, že obec vydala povolenie, hoci zákon platný v čase vydania ho v danom území vylučoval. Rozhodnutie zmení alebo zruší, pričom zohľadní, či povolenie už dobromyseľne využil jeho držiteľ.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/16/2022](https://obcan.justice.sk/content/public/item/b35e4fbd-bfbb-459b-b950-3068427b8061) — 31. 1. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Svk-16-2022.md)
+  > „Nie každý nesprávny záver či úvaha správneho orgánu činí jej rozhodnutie nezákonným.“
+  >
+  > „Preto z právneho názoru, že prvostupňový správny orgán konajúci vo veci môže a má posudzovať aj kvalitu (primeranosť a efektivitu) predloženého projektu, až na výnimočné okolnosti nevyplýva, že pri prieskume mimo odvolacieho konania sa má toto posúdenie opakovať, či pre jeho nedokonalosť ho považovať za nezákonné. Účelom preskúmania rozhodnutia mimo odvolacieho konania nie je odstránenie nesprávneho rozhodnutia, ale rozhodnutia, ktoré bolo vydané nezákonne.“
+- *NSS SR* [5Svk/3/2023](https://obcan.justice.sk/content/public/item/2f3efa53-4a98-4319-a28c-b9cc1d0f3e50) — 30. 5. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Svk-3-2023.md)
+  > „Pri hodnotení žalovaným namietaného nesprávneho výkladu ustanovenia § 4 ods. 3 písm. b/ zákona č. 180/2003 Z. z., ktoré ustanovenie sa podľa názoru správneho súdu vzťahuje aj na rozhodnutia vydané obcami na úseku stavebného poriadku, v dôsledku čoho okresný úrad v sídle kraja nie je oprávnený tieto rozhodnutia obcí preskúmavať mimo odvolacieho konania postupom podľa § 65 správneho poriadku, kasačný súd nezistil žiaden dôvod na to, aby sa odchýlil od logických argumentov a relevantných právnych záverov obsiahnutých v odôvodnení napadnutého rozsudku správneho súdu.“
+  *Poznámka:* Záver sa viaže na § 4 ods. 3 zákona č. 180/2003 Z. z. a na úpravu stavebného poriadku v znení účinnom v rozhodnom období.
 
 ### § 66
 

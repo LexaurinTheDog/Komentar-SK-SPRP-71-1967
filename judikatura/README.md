@@ -1,0 +1,56 @@
+# Judikatúra citovaná v komentári (SPRP-71-1967)
+
+Tento priečinok obsahuje rozhodnutia citované v komentári — 44 rozhodnutí, 46 citácií pri 25 z 85 komentovaných ustanovení.
+
+**Metóda:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
+
+| Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
+|---|---|---|---|---|---|
+| NS SR | [5Asan/5/2017](NS-SR-5Asan-5-2017.md) | 22. 8. 2018 | uznesenie | § 25 | [NS-SR-5Asan-5-2017.md](NS-SR-5Asan-5-2017.md) |
+| NS SR | [6Asan/2/2016](NS-SR-6Asan-2-2016.md) | 13. 12. 2017 | rozsudok | § 21 | [NS-SR-6Asan-2-2016.md](NS-SR-6Asan-2-2016.md) |
+| NS SR | [6Sžk/14/2019](NS-SR-6Sžk-14-2019.md) | 20. 5. 2020 | rozsudok | § 46 | [NS-SR-6Sžk-14-2019.md](NS-SR-6Sžk-14-2019.md) |
+| NS SR | [7Sžk/6/2018](NS-SR-7Sžk-6-2018.md) | 20. 2. 2019 | rozsudok | § 29 | [NS-SR-7Sžk-6-2018.md](NS-SR-7Sžk-6-2018.md) |
+| NS SR | [7Sžo/87/2016](NS-SR-7Sžo-87-2016.md) | 28. 6. 2018 | rozsudok | § 32 | [NS-SR-7Sžo-87-2016.md](NS-SR-7Sžo-87-2016.md) |
+| NS SR | [7Sžr/13/2017](NS-SR-7Sžr-13-2017.md) | 26. 9. 2018 | rozsudok | § 40 | [NS-SR-7Sžr-13-2017.md](NS-SR-7Sžr-13-2017.md) |
+| NS SR | [7Sžsk/100/2019](NS-SR-7Sžsk-100-2019.md) | 21. 4. 2021 | rozsudok | § 57 | [NS-SR-7Sžsk-100-2019.md](NS-SR-7Sžsk-100-2019.md) |
+| NS SR | [8Sž/4/2015](NS-SR-8Sž-4-2015.md) | 22. 6. 2017 | rozsudok | § 22 | [NS-SR-8Sž-4-2015.md](NS-SR-8Sž-4-2015.md) |
+| NS SR | [9Sžsk/158/2018](NS-SR-9Sžsk-158-2018.md) | 25. 9. 2019 | rozsudok | § 25 | [NS-SR-9Sžsk-158-2018.md](NS-SR-9Sžsk-158-2018.md) |
+| NSS SR | [10Sžk/30/2020](NSS-SR-10Sžk-30-2020.md) | 19. 7. 2022 | rozsudok | § 40 | [NSS-SR-10Sžk-30-2020.md](NSS-SR-10Sžk-30-2020.md) |
+| NSS SR | [1Stk/17/2022](NSS-SR-1Stk-17-2022.md) | 29. 11. 2023 | rozsudok | § 34 | [NSS-SR-1Stk-17-2022.md](NSS-SR-1Stk-17-2022.md) |
+| NSS SR | [1Svk/16/2024](NSS-SR-1Svk-16-2024.md) | 22. 5. 2025 | rozsudok | § 30 | [NSS-SR-1Svk-16-2024.md](NSS-SR-1Svk-16-2024.md) |
+| NSS SR | [1Svk/2/2021](NSS-SR-1Svk-2-2021.md) | 15. 2. 2023 | rozsudok | § 24 | [NSS-SR-1Svk-2-2021.md](NSS-SR-1Svk-2-2021.md) |
+| NSS SR | [1Svk/30/2022](NSS-SR-1Svk-30-2022.md) | 23. 6. 2023 | rozsudok | § 22 | [NSS-SR-1Svk-30-2022.md](NSS-SR-1Svk-30-2022.md) |
+| NSS SR | [2Asan/8/2020](NSS-SR-2Asan-8-2020.md) | 13. 7. 2022 | uznesenie | § 53 | [NSS-SR-2Asan-8-2020.md](NSS-SR-2Asan-8-2020.md) |
+| NSS SR | [2Stk/5/2023](NSS-SR-2Stk-5-2023.md) | 29. 1. 2024 | rozsudok | § 34 | [NSS-SR-2Stk-5-2023.md](NSS-SR-2Stk-5-2023.md) |
+| NSS SR | [2Svk/15/2022](NSS-SR-2Svk-15-2022.md) | 22. 8. 2023 | rozsudok | § 62 | [NSS-SR-2Svk-15-2022.md](NSS-SR-2Svk-15-2022.md) |
+| NSS SR | [2Svk/17/2025](NSS-SR-2Svk-17-2025.md) | 30. 4. 2026 | rozsudok | § 30 | [NSS-SR-2Svk-17-2025.md](NSS-SR-2Svk-17-2025.md) |
+| NSS SR | [2Svk/35/2025](NSS-SR-2Svk-35-2025.md) | 30. 1. 2026 | rozsudok | § 14 | [NSS-SR-2Svk-35-2025.md](NSS-SR-2Svk-35-2025.md) |
+| NSS SR | [2Sžk/24/2020](NSS-SR-2Sžk-24-2020.md) | 15. 12. 2021 | uznesenie | § 46; § 53 | [NSS-SR-2Sžk-24-2020.md](NSS-SR-2Sžk-24-2020.md) |
+| NSS SR | [3Stk/1/2021](NSS-SR-3Stk-1-2021.md) | 12. 7. 2023 | rozsudok | § 59 | [NSS-SR-3Stk-1-2021.md](NSS-SR-3Stk-1-2021.md) |
+| NSS SR | [3Stk/16/2024](NSS-SR-3Stk-16-2024.md) | 25. 3. 2026 | rozsudok | § 62 | [NSS-SR-3Stk-16-2024.md](NSS-SR-3Stk-16-2024.md) |
+| NSS SR | [3Svk/13/2021](NSS-SR-3Svk-13-2021.md) | 16. 12. 2021 | uznesenie | § 58 | [NSS-SR-3Svk-13-2021.md](NSS-SR-3Svk-13-2021.md) |
+| NSS SR | [3Svk/2/2022](NSS-SR-3Svk-2-2022.md) | 30. 3. 2022 | rozsudok | § 62 | [NSS-SR-3Svk-2-2022.md](NSS-SR-3Svk-2-2022.md) |
+| NSS SR | [3Svk/22/2022](NSS-SR-3Svk-22-2022.md) | 27. 6. 2024 | rozsudok | § 23 | [NSS-SR-3Svk-22-2022.md](NSS-SR-3Svk-22-2022.md) |
+| NSS SR | [3Svk/37/2025](NSS-SR-3Svk-37-2025.md) | 25. 2. 2026 | rozsudok | § 57 | [NSS-SR-3Svk-37-2025.md](NSS-SR-3Svk-37-2025.md) |
+| NSS SR | [4Stk/5/2026](NSS-SR-4Stk-5-2026.md) | 21. 5. 2026 | rozsudok | § 14 | [NSS-SR-4Stk-5-2026.md](NSS-SR-4Stk-5-2026.md) |
+| NSS SR | [4Stk/8/2025](NSS-SR-4Stk-8-2025.md) | 22. 10. 2025 | rozsudok | § 33 | [NSS-SR-4Stk-8-2025.md](NSS-SR-4Stk-8-2025.md) |
+| NSS SR | [4Svk/45/2023](NSS-SR-4Svk-45-2023.md) | 27. 6. 2024 | rozsudok | § 3 | [NSS-SR-4Svk-45-2023.md](NSS-SR-4Svk-45-2023.md) |
+| NSS SR | [4Svk/56/2025](NSS-SR-4Svk-56-2025.md) | 19. 3. 2026 | rozsudok | § 1 | [NSS-SR-4Svk-56-2025.md](NSS-SR-4Svk-56-2025.md) |
+| NSS SR | [4Svk/8/2023](NSS-SR-4Svk-8-2023.md) | 30. 9. 2024 | rozsudok | § 61 | [NSS-SR-4Svk-8-2023.md](NSS-SR-4Svk-8-2023.md) |
+| NSS SR | [5Sfk/13/2021](NSS-SR-5Sfk-13-2021.md) | 27. 4. 2023 | rozsudok | § 59 | [NSS-SR-5Sfk-13-2021.md](NSS-SR-5Sfk-13-2021.md) |
+| NSS SR | [5Svk/1/2025](NSS-SR-5Svk-1-2025.md) | 18. 11. 2025 | rozsudok | § 29 | [NSS-SR-5Svk-1-2025.md](NSS-SR-5Svk-1-2025.md) |
+| NSS SR | [5Svk/24/2024](NSS-SR-5Svk-24-2024.md) | 18. 11. 2025 | uznesenie | § 24 | [NSS-SR-5Svk-24-2024.md](NSS-SR-5Svk-24-2024.md) |
+| NSS SR | [5Svk/3/2023](NSS-SR-5Svk-3-2023.md) | 30. 5. 2024 | rozsudok | § 1; § 65 | [NSS-SR-5Svk-3-2023.md](NSS-SR-5Svk-3-2023.md) |
+| NSS SR | [6Ssk/63/2025](NSS-SR-6Ssk-63-2025.md) | 25. 9. 2025 | rozsudok | § 33 | [NSS-SR-6Ssk-63-2025.md](NSS-SR-6Ssk-63-2025.md) |
+| NSS SR | [6Svk/29/2025](NSS-SR-6Svk-29-2025.md) | 18. 12. 2025 | rozsudok | § 47 | [NSS-SR-6Svk-29-2025.md](NSS-SR-6Svk-29-2025.md) |
+| NSS SR | [7Svk/11/2021](NSS-SR-7Svk-11-2021.md) | 27. 3. 2024 | rozsudok | § 19 | [NSS-SR-7Svk-11-2021.md](NSS-SR-7Svk-11-2021.md) |
+| NSS SR | [7Svk/16/2022](NSS-SR-7Svk-16-2022.md) | 31. 1. 2024 | rozsudok | § 65 | [NSS-SR-7Svk-16-2022.md](NSS-SR-7Svk-16-2022.md) |
+| NSS SR | [7Svk/22/2025](NSS-SR-7Svk-22-2025.md) | 25. 11. 2025 | uznesenie | § 19 | [NSS-SR-7Svk-22-2025.md](NSS-SR-7Svk-22-2025.md) |
+| NSS SR | [7Svk/48/2022](NSS-SR-7Svk-48-2022.md) | 30. 4. 2025 | rozsudok | § 23 | [NSS-SR-7Svk-48-2022.md](NSS-SR-7Svk-48-2022.md) |
+| NSS SR | [7Sžsk/36/2021](NSS-SR-7Sžsk-36-2021.md) | 25. 10. 2022 | rozsudok | § 58 | [NSS-SR-7Sžsk-36-2021.md](NSS-SR-7Sžsk-36-2021.md) |
+| NSS SR | [7Sžsk/40/2020](NSS-SR-7Sžsk-40-2020.md) | 27. 10. 2021 | rozsudok | § 18 | [NSS-SR-7Sžsk-40-2020.md](NSS-SR-7Sžsk-40-2020.md) |
+| NSS SR | [8Svk/25/2025](NSS-SR-8Svk-25-2025.md) | 18. 12. 2025 | rozsudok | § 3 | [NSS-SR-8Svk-25-2025.md](NSS-SR-8Svk-25-2025.md) |
+
+**Ustanovenia bez judikatúry z miestnych zdrojov (2):** § 83, § 85
+
+Ďalších 58 ustanovení s kandidátmi v miestnom indexe bude preskúmaných v ďalšom kole.
