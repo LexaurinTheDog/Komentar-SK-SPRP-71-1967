@@ -369,6 +369,13 @@ Odsek 4 pripúšťa **odvolanie (rozklad)** proti novému rozhodnutiu. Nové roz
 
 Príklad: Dôvodom obnovy je, že o odvolaní rozhodoval vylúčený zamestnanec odvolacieho orgánu. Odvolací orgán spojí rozhodnutie o obnove s novým rozhodnutím o odvolaní, ktoré už vydá iný zamestnanec.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Stk/4/2025](https://obcan.justice.sk/content/public/item/9bcd33cb-53df-4ec8-964b-bcf1effedf24) — 28. 10. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Stk-4-2025.md)
+  > „Kasačný súd tiež zohľadnil, že v súlade s § 64 ods. 3 Správneho poriadku nadobudnutím právoplatnosti nového rozhodnutia došlo k zrušeniu pôvodného rozhodnutia žalovanej“
+  >
+  > „Vzhľadom na to, že napadnuté rozhodnutie žalovanej bolo zrušené, kasačný súd v súlade s § 99 písm. d) SSP konanie o správnej žalobe sťažovateľky s ohľadom na hospodárnosť konania priamo zastavil.“
+
 #### Oddiel 3 — Preskúmanie rozhodnutia mimo odvolacieho konania
 
 ### § 65

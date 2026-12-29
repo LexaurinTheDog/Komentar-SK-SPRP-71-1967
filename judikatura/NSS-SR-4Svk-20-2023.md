@@ -17,6 +17,11 @@
 >
 > „Kasačný súd súhlasí, že pokiaľ je konanie prerušené z dôvodu, že sa má začať konanie o dodatočnom povolení zmeny stavby - skutočnosti rozhodujúcej pre vydanie rozhodnutia, lehota podľa § 49 ods. 1, 2 Správneho poriadku neplynie.“
 
+**K § 50 — Opatrenia proti nečinnosti:**
+
+> „Z uvedeného vyplýva, že pokiaľ stavebný úrad nevyužil možnosť spojiť kolaudačné konanie s konaním o zmene stavby podľa § 81 ods. 4 Stavebného zákona, nedostatočne chránil práva a záujmy účastníkov konania, nepostupoval v konaní v úzkej súčinnosti s účastníkom konania, obmedzil jeho možnosť účinne obhajovať jeho práva a záujmy, pričom sa zároveň nezaoberal svedomite a zodpovedne vecou, ktorá je predmetom konania, nevybavil ju včas a bez zbytočných prieťahov ale najmä nepoužil najvhodnejšie prostriedky ustanovené zákonom, aby vec (záležitosť účastníka) zákonným spôsobom vybavil, teda procesne pochybil a uplatnenie § 50 Správneho poriadku žalovaným bolo v tomto prípade namieste.“
+
 ## Citované v komentári
 
 - § 49 — Lehota pre rozhodnutie — [02-tretia-cast-priebeh-konania.md](../02-tretia-cast-priebeh-konania.md)
+- § 50 — Opatrenia proti nečinnosti — [02-tretia-cast-priebeh-konania.md](../02-tretia-cast-priebeh-konania.md)

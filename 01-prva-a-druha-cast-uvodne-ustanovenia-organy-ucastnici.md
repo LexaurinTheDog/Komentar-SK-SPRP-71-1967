@@ -147,6 +147,11 @@ Odsek 3 odkazuje na osobitné zákony, ktoré určia veci, v ktorých konajú **
 
 Príklad: Ak štatút úradu určí, že o žiadostiach určitého druhu rozhoduje konkrétny odbor, rozhodnutie podpíše oprávnená osoba tohto odboru, ale vydáva ho úrad ako správny orgán. Ak by štatút nič neurčoval, príslušný by bol štatutárny orgán úradu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Stk/2/2024](https://obcan.justice.sk/content/public/item/1e63e082-11e4-4aaa-a5fe-914acabc246f) — 25. 4. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Stk-2-2024.md)
+  > „Súčasne nemohlo dôjsť ani k porušeniu § 6 správneho poriadku, ako sa mylne domnieva sťažovateľ, pretože týmto je normovaná so súdenou vecou nesúvisiaca funkčná príslušnosť správneho orgánu v rámci jeho organizačnej štruktúry.“
+
 ### § 7
 
 **Znenie predpisu:**
@@ -243,6 +248,11 @@ Podľa odseku 1 zamestnanec oznámi dôvody vylúčenia bez meškania svojmu naj
 Odsek 2 rieši obdobie do rozhodnutia o vylúčení. Predpojatý zamestnanec smie urobiť len **úkony, ktoré nepripúšťajú odklad**, napríklad zabezpečenie dôkazu, ktorý by inak zanikol. Ďalšie úkony, najmä vydanie rozhodnutia vo veci, mu zakázané sú. Odsek 2 sa podľa § 13 ods. 3 vzťahuje obdobne aj na členov komisie.
 
 Príklad: Zamestnanec zistí, že účastníkom je jeho bývalý obchodný spoločník. Oznámi to vedúcemu odboru a do jeho rozhodnutia nevykonáva vo veci žiadne úkony okrem odkladu neznesúcich, napríklad zaevidovania doručeného podania.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžo/94/2015](https://www.nsud.sk/data/att/c27/582138.9c7fdc.pdf) — 26. 1. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžo-94-2015.md)
+  > „S poukazom na § 9 ods. 2 Správneho poriadku odvolací súd udáva, že žalovaný mal v ďalšom konaní prijať všetky opatrenia, ktoré je od neho možné očakávať, aby zabránil situácii, aby v rámci nového prejednávania a následného rozhodovania o veci, po zrušení rozhodnutia krajským súdom, vystupoval v konaní zamestnanec žalovaného, ktorý v konaní vystupoval už v pôvodnom konaní. Odvolací súd je názoru, že zamestnankyňa … mala byť z konania na odvolacom stupni vylúčená v kontexte s § 9 ods. 2 Správneho poriadku alebo táto mala sama v zmysle § 11 ods. 1 Správneho poriadku oznámiť svojmu vedúcemu dôvody, pre ktoré má byť z konania vylúčená, a to, že vo veci už raz konala.“
 
 ### § 12
 
@@ -347,6 +357,13 @@ Odsek 2 vymedzuje minimálny rozsah práv zúčastnenej osoby: byť upovedomená
 
 Príklad: Ak osobitný zákon priznáva postavenie zúčastnenej osoby občianskemu združeniu zameranému na ochranu prírody, združenie musí byť upovedomené o začatí konania a môže sa zúčastniť miestnej obhliadky; o veci samej však ako účastník nerozhoduje a odvolanie podať nemôže, ak mu to osobitný zákon nedovoľuje.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/23/2025](https://obcan.justice.sk/content/public/item/e62602b1-e4d9-44d2-9bc4-82a0a0fd00db) — 27. 5. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Svk-23-2025.md)
+  > „Záver o tom, že zainteresovanej verejnosti v správnom konaní vo veci vyhotovenia programu starostlivosti o lesy patrí procesné postavenie zúčastnenej osoby podľa § 15a Správneho poriadku (nie účastníka konania v zmysle § 14 Správneho poriadku) a že takéto postavenie je v súlade s právom EÚ, však vyplýva aj z ďalších rozhodnutí kasačného súdu“
+  >
+  > „Z uvedenej rozhodovacej praxe potom predovšetkým vyplýva, že čl. 9 ods. 3 Aarhuského dohovoru zaväzuje zmluvné strany zabezpečiť verejnosti prístup k spravodlivosti, ale ponecháva na ich diskrécii, či tento prístup zabezpečia prostredníctvom administratívneho alebo súdneho konania. Záväzok Slovenskej republiky je splnený tým, že ustanovenie § 42 SSP priznáva žalobcovi ako zainteresovanej verejnosti právo účinne brániť práva spojené s ochranou životného prostredia na súde, a to priznaním aktívnej vecnej legitimácie.“
+
 #### Oddiel 4 — Zastupovanie
 
 ### § 16
@@ -366,6 +383,15 @@ Odsek 2 rozširuje ustanovenie opatrovníka na ďalšie situácie: účastník, 
 Opatrovník musí byť osoba schopná hájiť záujmy účastníka; nemal by mať záujmy, ktoré sú s jeho záujmami v rozpore. Písomnosti sa doručujú opatrovníkovi a jeho úkony majú účinky ako úkony účastníka. Od opatrovníka podľa § 16 treba odlíšiť zvoleného zástupcu (§ 17), ktorého si účastník určuje sám.
 
 Príklad: Spoluvlastník pozemku, o ktorom sa koná, žije neznámo kde. Správny orgán mu ustanoví opatrovníka podľa odseku 2, aby sa konanie mohlo uskutočniť bez porušenia jeho procesných práv.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [10SZa/11/2015](https://www.nsud.sk/data/att/6d0/694896.683b15.pdf) — 18. 9. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10SZa-11-2015.md)
+  > „Rovnako tak odvolací súd nepovažoval za vadu konania, keď správny orgán neustanovil navrhovateľovi v administratívnom konaní opatrovníka, pretože z ustanovenia § 16 ods. 2 Správneho poriadku vyplýva, že správny orgán ustanoví opatrovníka účastníkovi konania, ktorého pobyt nie je známy alebo ktorému sa nepodarilo doručiť písomnosť na známu adresu v cudzine a ktorý si neustanovil zástupcu“
+  >
+  > „Podmienkou ustanovenia opatrovníka správnym orgánom je, že si ho sám účastník neustanovil“
+- *NS SR* [3Sžo/6/2014](https://obcan.justice.sk/content/public/item/c18d4761-4597-4003-9f65-e5592061ab3c) — 23. 11. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžo-6-2014.md)
+  > „Súd prvého stupňa správne uviedol, že v čase zaistenia žalobca ešte nenadobudol plnoletosť, a preto bolo potrebné, aby v správnom konaní za neho konal jeho zákonný zástupca. Nespôsobilosť brať na seba práva a povinnosti vlastnými právnymi úkonmi predstavuje takú vadu konania, na ktorú musí súd prihliadať z úradnej povinnosti.“
 
 ### § 17
 

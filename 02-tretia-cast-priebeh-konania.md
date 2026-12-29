@@ -261,6 +261,15 @@ Ustanovenie § 25a odkazuje pri doručovaní **do elektronickej schránky** na o
 
 Ustanovenie dopĺňa ďalšie elektronické prvky zákona: elektronické podanie (§ 19 ods. 1 a 2) a elektronické vyhotovenie rozhodnutia s autorizáciou (§ 47 ods. 5). Ak sa doručuje do elektronickej schránky, pravidlá § 24 a § 25 o doručovaní prostredníctvom doručovateľa a pošty sa nepoužijú v rozsahu, v ktorom osobitný predpis obsahuje vlastnú úpravu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Svk/20/2022](https://obcan.justice.sk/content/public/item/92337070-8bcf-4a45-af3c-678c2a820627) — 29. 1. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-2Svk-20-2022.md)
+  > „Podľa § 25a zákona č. 71/1967 Zb. o správnom konaní (správny poriadok) sa na elektronické doručovanie aplikuje zákon o e-Governmente, ktorým je vylúčené použitie ustanovení správneho poriadku o doručovaní.“
+  >
+  > „Ani jeden z týchto prípadov predpokladaných zákonom o e-Governmente nenastal a teda žalovaný nebol povinný vykonávať náhradné doručovanie.“
+- *NSS SR* [6Svk/19/2022](https://obcan.justice.sk/content/public/item/be0eea2d-deba-4e2b-88c0-9eba2f39618d) — 24. 8. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-19-2022.md)
+  > „Kasačný súd v tomto smere poukazuje na ustanovenia § 24 a § 25 správneho poriadku, ktoré obsahujú úpravu doručovania písomností, pričom z uvedených ustanovení vyplýva, že ide o doručovanie písomností v listinnej podobe. Rovnocenný spôsob doručovania písomností podľa správneho poriadku predstavuje doručovanie písomností do elektronickej schránky (§ 25a správneho poriadku). Táto úprava reflektuje na skutočnosť, že podľa zákona č. 305/2013 Z. z. o elektronickej podobe výkonu pôsobnosti orgánov verejnej moci a o zmene a doplnení niektorých zákonov (zákon o e-Governmente) orgány verejnej moci sú povinné od 01. novembra 2016 uskutočňovať výkon verejnej moci elektronicky.“
+
 ### § 26 — Doručenie verejnou vyhláškou
 
 **Znenie predpisu:**
@@ -344,6 +353,14 @@ Odsek 2 obsahuje **objektívnu lehotu**: zmeškanie nemožno odpustiť, ak od p�
 Odsek 3 vylučuje **odvolanie** proti rozhodnutiu o návrhu na odpustenie. Vady tohto rozhodnutia možno uplatniť len v rámci preskúmania rozhodnutia vo veci samej.
 
 Príklad: Účastník bol počas celej odvolacej lehoty hospitalizovaný v bezvedomí. Do 15 dní od prepustenia požiada o odpustenie zmeškania a súčasne podá odvolanie. Správny orgán zmeškanie odpustí a o odvolaní sa koná, akoby bolo podané včas.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Stk/4/2025](https://obcan.justice.sk/content/public/item/9e9510c2-8ec6-4c09-8e85-e02dcd3874e9) — 18. 12. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Stk-4-2025.md)
+  > „Sťažovateľka tiež mohla eventuálne spojiť s podaním odvolania aj žiadosť o odpustenie zmeškania lehoty na podanie odvolania v súlade s § 28 Správneho poriadku, ak mala za to, že je naplnený závažný dôvod pre zmeškanie lehoty. Odvolací orgán by sa s takto podaným odvolaním bol vysporiadal (či už vecne alebo procesne) a až ním vydané rozhodnutie či opatrenie by bolo preskúmateľné správnym súdom.“
+- *NSS SR* [7Svk/7/2021](https://obcan.justice.sk/content/public/item/12742eae-e0bf-430d-8a00-979596e3eb36) — 30. 6. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Svk-7-2021.md)
+  > „Ak sa teda zistí, že príslušný orgán nezabezpečil informovanie verejnosti v zhode s požiadavkami čl. 6 smernice 2011/92/EÚ, potom to môže znamenať, že lehota podľa § 24 ods. 4 na podanie odvolania buď vôbec nezačala plynúť, alebo toto nedostatočné informovanie môže byť dôvodom odpustenia jej zmeškania podľa § 28 Správneho poriadku.“
+  *Poznámka:* Ustanovenie § 24 ods. 4 citované v pasáži je ustanovením zákona č. 24/2006 Z. z. o posudzovaní vplyvov na životné prostredie (lehota na odvolanie dotknutej verejnosti).
 
 ### § 29 — Prerušenie konania
 
@@ -681,6 +698,13 @@ Odsek 3 ukladá účastníkovi uviesť **pravdivé údaje** a orgánu povinnosť
 
 Príklad: Žiadateľ o povolenie čestne vyhlási, že nemá voči orgánu nedoplatky. Ak tomu nebráni všeobecný záujem a ide o skutočnosť, ktorú orgán nemôže zistiť z vlastnej evidencie, orgán ho môže pripustiť.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžo/99/2014](https://obcan.justice.sk/content/public/item/b30261f6-6340-4f57-8071-3d0ae8ef62ca) — 6. 10. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžo-99-2014.md)
+  > „Z uvedeného ustanovenia vyplýva, že čestné vyhlásenie je právny inštitút, ktorý nie je dôkazom, ale nahradzuje dôkaz. Nejde o priame nahradenie dôkazu s účinkami ex lege, ale až na základe správnej úvahy správneho orgánu, ktorý môže čestné vyhlásenie pripustiť (rozhodnúť o jeho pripustení). Čestné vyhlásenie podľa správneho poriadku zákona môže urobiť iba účastník konania. Na právne následky nepravdivého čestného vyhlásenia musí správny orgán účastníka upozorniť (§ 39 ods. 3 Správneho poriadku). Z tohto ustanovenia implicitne vyplýva, že upozornenie sa musí urobiť vopred.“
+- *NSS SR* [4Stk/12/2024](https://obcan.justice.sk/content/public/item/1b36e52a-92c5-4c74-a061-ba51be4482fb) — 20. 3. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Stk-12-2024.md)
+  > „Na strane druhej, kasačný súd sa stotožnil so sťažovateľom v tom, že ustanovenie § 39 ods. 1 Správneho poriadku inštitút čestného vyhlásenia, resp. jeho použitie formálne upravuje len vo vzťahu k účastníkovi správneho konania (nie vo vzťahu k tretím osobám)“
+
 ### § 40 — Predbežné otázky
 
 **Znenie predpisu:**
@@ -724,6 +748,15 @@ Odsek 1 obmedzuje predvolanie na osoby, ktorých **osobná účasť je nevyhnutn
 
 Odsek 2 ukladá v predvolaní **upozorniť na právne následky nedostavenia sa**, ktorými sú predvedenie (§ 42), poriadková pokuta (§ 45 ods. 1) a prípadne povinnosť nahradiť trovy spôsobené zavinením (§ 31 ods. 2). Bez tohto upozornenia nemožno tieto následky uplatniť.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Asan/3/2016](https://www.nsud.sk/data/att/5f8/683807.a3c1bd.pdf) — 31. 7. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Asan-3-2016.md)
+  > „Z vyššie citovaného ustanovenia § 41 Správneho poriadku (v spojení s § 12 zákona č. 128/2002 Z. z.) vyplýva, že jedinou podmienkou, ktorá musí byť vždy splnená na to, aby mohol správny orgán konkrétnu osobu predvolať, je podmienka nevyhnutnosti osobnej účasti pri prejednávaní veci. Osobná účasť účastníka konania pred správnym orgánom má prispieť k vydaniu materiálnej pravde zodpovedajúcemu rozhodnutiu. Táto podmienka je teda splnená v prípade, ak by bez osobnej účasti účastníka konania nemohol správny orgán riadne pokračovať v predpísanom procesnom postupe a prejednávanú vec riadne ukončiť.“
+- *NSS SR* [6Svk/8/2023](https://obcan.justice.sk/content/public/item/228f388f-eb90-49d0-9cce-19c076467026) — 30. 1. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-8-2023.md)
+  > „Sťažovateľom presadzovaný doktrinálny výklad, požadujúci minimálne päťdňový predstih doručenia predvolania podľa § 41 ods. 1 Správneho poriadku pred akýmkoľvek prejednaním veci, nie je správny. Ak by mala presne takáto lehota bezvýnimočne platiť, bolo by namieste očakávať, že by bola zákonodarcom ustanovená v zákone.“
+  >
+  > „Správny poriadok síce ustanovil povinnosť prizvať účastníkov konania na ústne pojednávanie (§ 21 ods. 2), ako aj doručovanie takýchto predvolaní ako dôležitých písomností do vlastných rúk (§ 24 ods. 1), avšak presnú lehotu neupravil.“
+
 ### § 42 — Predvedenie
 
 **Znenie predpisu:**
@@ -766,6 +799,13 @@ Odsek 3 ustanovuje, že **odvolanie** proti predbežnému opatreniu **nemá odkl
 
 Príklad: V konaní o odstránení nepovolenej činnosti orgán predbežným opatrením uloží účastníkovi zdržať sa ďalších stavebných prác do rozhodnutia vo veci. Odvolanie účastníka nezabráni tomu, aby musel práce okamžite zastaviť.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Svk/15/2025](https://obcan.justice.sk/content/public/item/32fabea1-b3ef-40b5-be2e-1915cc97eeed) — 26. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8Svk-15-2025.md)
+  > „Kasačný súd ešte dodáva, že je potrebné rozlišovať medzi skôr vydaným rozhodnutím/ opatrením, ktoré samostatne súdnemu prieskumu nepodlieha a rozhodnutím/opatrením predbežnej povahy, ktoré automaticky nie je vylúčené zo súdneho prieskumu. Práve vo vzťahu k rozhodnutiu/opatreniu predbežnej povahy sa totiž skúma dotyk na subjektívnych právach žalobcu, pričom, pokiaľ je identifikovaný, toto rozhodnutie/opatrenie je samostatným predmetom súdneho prieskumu bez ďalšieho, teda bez následne vydaného meritórneho rozhodnutia. Rozhodnutím predbežnej povahy je napríklad rozhodnutie o predbežnom opatrení podľa § 43 Správneho poriadku.“
+- *NS SR* [8Sžo/30/2016](https://www.nsud.sk/data/att/972/654919.e19e8e.pdf) — 25. 8. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžo-30-2016.md)
+  > „Je treba prihliadnuť na názor Ústavného súdu Slovenskej republiky, že v danom prípade mal správny orgán v konaní k dispozícii zákonné prostriedky, prostredníctvom ktorých by zaistil účasť žalobcu na miestnom zisťovaní, keď mohol postupovať v zmysle § 43 ods. 1 písm. a/ správneho poriadku a vydať rozhodnutie, ktorým by stavebníkovi uložil povinnosť strpieť vstup žalobcu na jeho pozemok na účely vykonania miestneho zisťovania“
+
 ### § 44 — Dožiadanie
 
 **Znenie predpisu:**
@@ -805,6 +845,13 @@ Odsek 2 umožňuje toho, kto **hrubo ruší poriadok**, **vykázať** z miesta p
 Odsek 3 umožňuje orgánu poriadkovú pokutu **odpustiť**, napríklad ak osoba dodatočne splnila povinnosť alebo ospravedlnila svoje správanie.
 
 Príklad: Svedok sa bez ospravedlnenia nedostaví na výsluch, hoci bol upozornený na následky. Orgán mu uloží poriadkovú pokutu 100 eur; keď sa na ďalší termín dostaví a vypovedá, orgán mu pokutu môže odpustiť.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžk/1/2018](https://www.nsud.sk/data/att/51a/639442.1fdbcb.pdf) — 13. 9. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Sžk-1-2018.md)
+  > „Aj v tejto situácii je sťažovateľ ako správny orgán v zmysle § 45 ods. 1 zákona č. 71/1967 Zb. o správnom konaní (správny poriadok) v znení neskorších predpisov oprávnený po splnení zákonných podmienok uložiť sankciu vo forme pokuty každému, t.j. aj súdu, ktorý dôvodne svojim aktívnym alebo pasívnym správaním sťažuje jeho postup v konaní.“
+- *NS SR* [4Sžo/36/2014](https://www.nsud.sk/data/att/263/625945.be4b9d.pdf) — 4. 6. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžo-36-2014.md)
+  > „Sporná je len otázka, či sa navrhovateľ z neúčasti na tomto ústnom pojednávaní riadne ospravedlnil, uviedol vážne dôvody a tieto dôvody aj do času uloženia poriadkovej pokuty preukázal. Tu je potrebné podľa názoru najvyššieho súdu zdôrazniť, že odvolací súd sa nestotožnil s právnym názorom navrhovateľa uvedeným v odvolaní proti napadnutému rozsudku, že pokiaľ mal správny orgán pochybnosti o závažných dôvodoch navrhovateľa, mal ich skúmať a ak zistí, že vážne dôvody nemal, vychádza z pravdivosti tvrdenia navrhovateľa.“
 
 #### Oddiel 4 — Rozhodnutie
 
@@ -889,6 +936,11 @@ Odsek 2 ustanovuje, že proti schválenému zmieru sa **nemožno odvolať** a sc
 
 Príklad: Dvaja susedia vedú pred obcou konanie o užívaní spoločnej prístupovej cesty. Dohodnú sa na striedavom užívaní a obec zmier schváli. Ak jeden z nich dohodu poruší, druhý môže navrhnúť výkon schváleného zmieru.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžo/101/2014](https://obcan.justice.sk/content/public/item/01788fcf-d2a6-4e61-9c18-1fcffeed8df3) — 31. 3. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžo-101-2014.md)
+  > „Taktiež neuniklo pozornosti Najvyššiemu súdu Slovenskej republiky, že je zrejmé, že v danom prípade ide o susedský spor, a preto bolo tiež povinnosťou odporcu pokúsiť sa o zmierne vybavenie veci, keďže povaha veci to pripúšťa (§ 3 ods. 4, § 48 Správneho poriadku).“
+
 ### § 49 — Lehota pre rozhodnutie
 
 **Znenie predpisu:**
@@ -931,6 +983,11 @@ Ustanovenie sa uplatní v dvoch situáciách: ak príslušný orgán **nezačal 
 Prevzatím veci sa mení funkčná príslušnosť: rozhoduje nadriadený orgán v prvom stupni. Účastník tým stráca jeden stupeň konania, čo je dôvodom, prečo je prevzatie veci subsidiárnym prostriedkom. Ustanovenie neupravuje formálny návrh účastníka; účastník však môže nadriadenému orgánu dať podnet na uplatnenie § 50.
 
 Príklad: Obec už päť mesiacov nerozhodla o žiadosti a nereaguje na urgencie. Nadriadený orgán, ak usúdi, že pokyn obci by nebol účinný a povaha veci to dovoľuje, vec prevezme a rozhodne sám.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Svk/20/2023](https://obcan.justice.sk/content/public/item/78f30a2c-2eb0-4f35-afaa-41bab03dc64c) — 23. 10. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Svk-20-2023.md)
+  > „Z uvedeného vyplýva, že pokiaľ stavebný úrad nevyužil možnosť spojiť kolaudačné konanie s konaním o zmene stavby podľa § 81 ods. 4 Stavebného zákona, nedostatočne chránil práva a záujmy účastníkov konania, nepostupoval v konaní v úzkej súčinnosti s účastníkom konania, obmedzil jeho možnosť účinne obhajovať jeho práva a záujmy, pričom sa zároveň nezaoberal svedomite a zodpovedne vecou, ktorá je predmetom konania, nevybavil ju včas a bez zbytočných prieťahov ale najmä nepoužil najvhodnejšie prostriedky ustanovené zákonom, aby vec (záležitosť účastníka) zákonným spôsobom vybavil, teda procesne pochybil a uplatnenie § 50 Správneho poriadku žalovaným bolo v tomto prípade namieste.“
 
 ### § 51 — Oznámenie rozhodnutia
 

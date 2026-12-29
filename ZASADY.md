@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [71/1967 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/1967/71/)
 
-Vyťažených bolo 89 judikatúrnych téz z 84 miestnych rozhodnutí.
+Vyťažených bolo 112 judikatúrnych téz z 106 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -46,6 +46,11 @@ Vyťažených bolo 89 judikatúrnych téz z 84 miestnych rozhodnutí.
   >
   > „Z uvedeného vyplýva, že vecná príslušnosť určuje, ktorý typ (kategória) správneho orgánu koná a rozhoduje vo veci v prvom stupni. Správny poriadok nemá konkrétne ustanovenie o určení vecnej príslušnosti, ale odkazuje iba na osobitné zákony upravujúce jednotlivé úseky štátnej správy. Najvyšší súd Slovenskej republiky zdôrazňuje, že rozhodnutie v zmysle § 46 správneho poriadku môže vydať iba orgán, ktorý je na to príslušný.“
 
+### [§ 6](01-prva-a-druha-cast-uvodne-ustanovenia-organy-ucastnici.md)
+
+- *NSS SR* [1Stk/2/2024](judikatura/NSS-SR-1Stk-2-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/1e63e082-11e4-4aaa-a5fe-914acabc246f)) — 25. 4. 2025, rozsudok, citovaná pasáž
+  > „Súčasne nemohlo dôjsť ani k porušeniu § 6 správneho poriadku, ako sa mylne domnieva sťažovateľ, pretože týmto je normovaná so súdenou vecou nesúvisiaca funkčná príslušnosť správneho orgánu v rámci jeho organizačnej štruktúry.“
+
 ### [§ 9](01-prva-a-druha-cast-uvodne-ustanovenia-organy-ucastnici.md)
 
 - *NS SR* [3Sžk/8/2017](judikatura/NS-SR-3Sžk-8-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/ad33d1bd-4566-447c-9eb9-c8996d4fe36b)) — 30. 5. 2018, rozsudok, citovaná pasáž
@@ -58,6 +63,11 @@ Vyťažených bolo 89 judikatúrnych téz z 84 miestnych rozhodnutí.
   > „Na základe uvedeného je možné konštatovať, že takéto dôvody nemusia byť jednoznačne preukázané a dokázané, ale stačí, ak nastanú pochybnosti. Za daných okolností je preto existenciu pochybností vždy potrebné vykladať tak, aby to bolo v prospech účastníka konania, resp. ochrany jeho práv a právom chránených záujmov.“
 - *NS SR* [5Sžo/63/2016](judikatura/NS-SR-5Sžo-63-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/34b34fd3-fd0c-4391-b5e2-2870454a8fd3)) — 29. 1. 2018, rozsudok, citovaná pasáž
   > „Výklad tohto ust. tak, aby zodpovedal účelu a zmyslu správneho konania, kedy je potrebné skúmať, či rozhodnutie vydané vylúčeným orgánom mohlo mať podstatný vplyv sa opätovne môže týkať len prípadu fakultatívneho vylúčenia zamestnanca, keďže v prípade dôvodu v zmysle § 9 ods. 2 správneho poriadku a to, že v prvom, ako aj druhom stupni rozhodol ten istý zamestnanec a teda nebola zachovaná dvojinštančnosť konania, je tento dôvod daný a rovnako je splnená aj podmienka, že náprava nemohla byť uskutočnená v odvolacom konaní.“
+
+### [§ 11](01-prva-a-druha-cast-uvodne-ustanovenia-organy-ucastnici.md)
+
+- *NS SR* [7Sžo/94/2015](judikatura/NS-SR-7Sžo-94-2015.md) ([plný text](https://www.nsud.sk/data/att/c27/582138.9c7fdc.pdf)) — 26. 1. 2017, rozsudok, citovaná pasáž
+  > „S poukazom na § 9 ods. 2 Správneho poriadku odvolací súd udáva, že žalovaný mal v ďalšom konaní prijať všetky opatrenia, ktoré je od neho možné očakávať, aby zabránil situácii, aby v rámci nového prejednávania a následného rozhodovania o veci, po zrušení rozhodnutia krajským súdom, vystupoval v konaní zamestnanec žalovaného, ktorý v konaní vystupoval už v pôvodnom konaní. Odvolací súd je názoru, že zamestnankyňa … mala byť z konania na odvolacom stupni vylúčená v kontexte s § 9 ods. 2 Správneho poriadku alebo táto mala sama v zmysle § 11 ods. 1 Správneho poriadku oznámiť svojmu vedúcemu dôvody, pre ktoré má byť z konania vylúčená, a to, že vo veci už raz konala.“
 
 ### [§ 12](01-prva-a-druha-cast-uvodne-ustanovenia-organy-ucastnici.md)
 
@@ -80,6 +90,22 @@ Vyťažených bolo 89 judikatúrnych téz z 84 miestnych rozhodnutí.
   > „Nie je možné tento okruh rozširovať prostredníctvom všeobecných kritérií účastníctva v administratívnych konaniach, ktoré sú stanovené Správnym poriadkom.“
   >
   > „Kasačnému súdu na tomto mieste prináleží korigovať záver správneho súdu o tom, že žiadosťou o vstup žalobkýň do predmetného konania došlo k prezumpcii ich účastníctva v konaní v zmysle § 14 ods. 1 Správneho poriadku. Takýto čiastkový záver je z vyššie opísaných dôvodov nesprávny.“
+
+### [§ 15a](01-prva-a-druha-cast-uvodne-ustanovenia-organy-ucastnici.md)
+
+- *NSS SR* [7Svk/23/2025](judikatura/NSS-SR-7Svk-23-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/e62602b1-e4d9-44d2-9bc4-82a0a0fd00db)) — 27. 5. 2026, rozsudok, citovaná pasáž
+  > „Záver o tom, že zainteresovanej verejnosti v správnom konaní vo veci vyhotovenia programu starostlivosti o lesy patrí procesné postavenie zúčastnenej osoby podľa § 15a Správneho poriadku (nie účastníka konania v zmysle § 14 Správneho poriadku) a že takéto postavenie je v súlade s právom EÚ, však vyplýva aj z ďalších rozhodnutí kasačného súdu“
+  >
+  > „Z uvedenej rozhodovacej praxe potom predovšetkým vyplýva, že čl. 9 ods. 3 Aarhuského dohovoru zaväzuje zmluvné strany zabezpečiť verejnosti prístup k spravodlivosti, ale ponecháva na ich diskrécii, či tento prístup zabezpečia prostredníctvom administratívneho alebo súdneho konania. Záväzok Slovenskej republiky je splnený tým, že ustanovenie § 42 SSP priznáva žalobcovi ako zainteresovanej verejnosti právo účinne brániť práva spojené s ochranou životného prostredia na súde, a to priznaním aktívnej vecnej legitimácie.“
+
+### [§ 16](01-prva-a-druha-cast-uvodne-ustanovenia-organy-ucastnici.md)
+
+- *NS SR* [10SZa/11/2015](judikatura/NS-SR-10SZa-11-2015.md) ([plný text](https://www.nsud.sk/data/att/6d0/694896.683b15.pdf)) — 18. 9. 2015, rozsudok, citovaná pasáž
+  > „Rovnako tak odvolací súd nepovažoval za vadu konania, keď správny orgán neustanovil navrhovateľovi v administratívnom konaní opatrovníka, pretože z ustanovenia § 16 ods. 2 Správneho poriadku vyplýva, že správny orgán ustanoví opatrovníka účastníkovi konania, ktorého pobyt nie je známy alebo ktorému sa nepodarilo doručiť písomnosť na známu adresu v cudzine a ktorý si neustanovil zástupcu“
+  >
+  > „Podmienkou ustanovenia opatrovníka správnym orgánom je, že si ho sám účastník neustanovil“
+- *NS SR* [3Sžo/6/2014](judikatura/NS-SR-3Sžo-6-2014.md) ([plný text](https://obcan.justice.sk/content/public/item/c18d4761-4597-4003-9f65-e5592061ab3c)) — 23. 11. 2015, rozsudok, citovaná pasáž
+  > „Súd prvého stupňa správne uviedol, že v čase zaistenia žalobca ešte nenadobudol plnoletosť, a preto bolo potrebné, aby v správnom konaní za neho konal jeho zákonný zástupca. Nespôsobilosť brať na seba práva a povinnosti vlastnými právnymi úkonmi predstavuje takú vadu konania, na ktorú musí súd prihliadať z úradnej povinnosti.“
 
 ### [§ 17](01-prva-a-druha-cast-uvodne-ustanovenia-organy-ucastnici.md)
 
@@ -156,6 +182,15 @@ Vyťažených bolo 89 judikatúrnych téz z 84 miestnych rozhodnutí.
 - *NS SR* [5Asan/5/2017](judikatura/NS-SR-5Asan-5-2017.md) ([plný text](https://www.nsud.sk/data/att/fb5/539935.f03c3f.pdf)) — 22. 8. 2018, uznesenie, citovaná pasáž
   > „V prípade, že adresát zásielky, v tomto prípade sťažovateľ si zásielku osobne prevzal na pošte, je vylúčené aplikovať inštitút náhradného doručenia. Takýto postup by bol v rozpore s účelom a zmyslom ustanovenia upravujúceho inštitút náhradného doručenia, ako aj v rozpore s princípom právnej istoty.“
 
+### [§ 25a](02-tretia-cast-priebeh-konania.md)
+
+- *NSS SR* [2Svk/20/2022](judikatura/NSS-SR-2Svk-20-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/92337070-8bcf-4a45-af3c-678c2a820627)) — 29. 1. 2024, uznesenie, citovaná pasáž
+  > „Podľa § 25a zákona č. 71/1967 Zb. o správnom konaní (správny poriadok) sa na elektronické doručovanie aplikuje zákon o e-Governmente, ktorým je vylúčené použitie ustanovení správneho poriadku o doručovaní.“
+  >
+  > „Ani jeden z týchto prípadov predpokladaných zákonom o e-Governmente nenastal a teda žalovaný nebol povinný vykonávať náhradné doručovanie.“
+- *NSS SR* [6Svk/19/2022](judikatura/NSS-SR-6Svk-19-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/be0eea2d-deba-4e2b-88c0-9eba2f39618d)) — 24. 8. 2022, rozsudok, citovaná pasáž
+  > „Kasačný súd v tomto smere poukazuje na ustanovenia § 24 a § 25 správneho poriadku, ktoré obsahujú úpravu doručovania písomností, pričom z uvedených ustanovení vyplýva, že ide o doručovanie písomností v listinnej podobe. Rovnocenný spôsob doručovania písomností podľa správneho poriadku predstavuje doručovanie písomností do elektronickej schránky (§ 25a správneho poriadku). Táto úprava reflektuje na skutočnosť, že podľa zákona č. 305/2013 Z. z. o elektronickej podobe výkonu pôsobnosti orgánov verejnej moci a o zmene a doplnení niektorých zákonov (zákon o e-Governmente) orgány verejnej moci sú povinné od 01. novembra 2016 uskutočňovať výkon verejnej moci elektronicky.“
+
 ### [§ 26 — Doručenie verejnou vyhláškou](02-tretia-cast-priebeh-konania.md)
 
 - *NS SR* [4Sžk/8/2018](judikatura/NS-SR-4Sžk-8-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/a780c9ed-713d-4e6a-bf30-2b5defc7a358)) — 5. 11. 2018, uznesenie, citovaná pasáž
@@ -175,6 +210,13 @@ Vyťažených bolo 89 judikatúrnych téz z 84 miestnych rozhodnutí.
   > „K námietke sťažovateľky, že z ustanovenia § 27 ods. 3 Správneho poriadku vyplýva, že lehota je zachovaná, ak sa podanie posledný deň lehoty podá na správnom orgáne alebo ak sa odovzdá na poštovú prepravu, vychádzajúc z vyššie uvedeného, kasačný súd uvádza, že v zmysle ustanovenia § 27 ods. 3 Správneho poriadku platí, že ak sa podanie neurobilo na príslušnom orgáne, alebo nebolo adresované príslušnému orgánu, lehota sa bude považovať za zachovanú len vtedy, ak nepríslušný orgán podanie najneskôr do konca tejto lehoty doručí príslušnému správnemu orgánu. V opačnom prípade nastávajú také účinky, aké sú spojené s márnym uplynutím lehoty.“
 - *NSS SR* [1Svk/25/2025](judikatura/NSS-SR-1Svk-25-2025.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 29. 1. 2026, rozsudok, citovaná pasáž
   > „Nie je teda dôvod ani subsidiárne aplikovať ustanovenie § 27 ods. 2 Správneho poriadku (v spojení s ustanovením § 64 Zákona o posudzovaní vplyvov na životné prostredie), keďže ustanovenie § 24 ods. 4 Zákona o posudzovaní vplyvov na životné prostredie je osobitnou a teda špeciálnou úpravou, ktorej obsah je zrejmý a nepochybný.“
+
+### [§ 28](02-tretia-cast-priebeh-konania.md)
+
+- *NSS SR* [1Stk/4/2025](judikatura/NSS-SR-1Stk-4-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/9e9510c2-8ec6-4c09-8e85-e02dcd3874e9)) — 18. 12. 2025, uznesenie, citovaná pasáž
+  > „Sťažovateľka tiež mohla eventuálne spojiť s podaním odvolania aj žiadosť o odpustenie zmeškania lehoty na podanie odvolania v súlade s § 28 Správneho poriadku, ak mala za to, že je naplnený závažný dôvod pre zmeškanie lehoty. Odvolací orgán by sa s takto podaným odvolaním bol vysporiadal (či už vecne alebo procesne) a až ním vydané rozhodnutie či opatrenie by bolo preskúmateľné správnym súdom.“
+- *NSS SR* [7Svk/7/2021](judikatura/NSS-SR-7Svk-7-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/12742eae-e0bf-430d-8a00-979596e3eb36)) — 30. 6. 2023, uznesenie, citovaná pasáž
+  > „Ak sa teda zistí, že príslušný orgán nezabezpečil informovanie verejnosti v zhode s požiadavkami čl. 6 smernice 2011/92/EÚ, potom to môže znamenať, že lehota podľa § 24 ods. 4 na podanie odvolania buď vôbec nezačala plynúť, alebo toto nedostatočné informovanie môže byť dôvodom odpustenia jej zmeškania podľa § 28 Správneho poriadku.“
 
 ### [§ 29 — Prerušenie konania](02-tretia-cast-priebeh-konania.md)
 
@@ -257,6 +299,13 @@ Vyťažených bolo 89 judikatúrnych téz z 84 miestnych rozhodnutí.
 - *NS SR* [4Asan/27/2019](judikatura/NS-SR-4Asan-27-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/5a2fc696-c35c-4d9f-be9f-168ad228d7eb)) — 13. 1. 2021, rozsudok, citovaná pasáž
   > „Na námietku sťažovateľa, že žalovaný pred začatím kontroly a pred správnym konaním vykonal obhliadku predmetu, ktorej sa vec týka, a sťažovateľovi nebolo umožnené sa tejto obhliadky zúčastniť, čím bol podľa sťažovateľa porušený § 38 ods. 3 správneho poriadku najvyšší súd uvádza, že v tomto prípade nedošlo k porušeniu uvedeného ustanovenia, pretože nešlo o miestnu obhliadku, ale o zisťovanie skutočného stavu veci podľa § 32 správneho poriadku. Za týmto účelom si správny orgán obstaral podklady potrebné pre rozhodnutie.“
 
+### [§ 39 — Čestné vyhlásenie](02-tretia-cast-priebeh-konania.md)
+
+- *NS SR* [3Sžo/99/2014](judikatura/NS-SR-3Sžo-99-2014.md) ([plný text](https://obcan.justice.sk/content/public/item/b30261f6-6340-4f57-8071-3d0ae8ef62ca)) — 6. 10. 2015, rozsudok, citovaná pasáž
+  > „Z uvedeného ustanovenia vyplýva, že čestné vyhlásenie je právny inštitút, ktorý nie je dôkazom, ale nahradzuje dôkaz. Nejde o priame nahradenie dôkazu s účinkami ex lege, ale až na základe správnej úvahy správneho orgánu, ktorý môže čestné vyhlásenie pripustiť (rozhodnúť o jeho pripustení). Čestné vyhlásenie podľa správneho poriadku zákona môže urobiť iba účastník konania. Na právne následky nepravdivého čestného vyhlásenia musí správny orgán účastníka upozorniť (§ 39 ods. 3 Správneho poriadku). Z tohto ustanovenia implicitne vyplýva, že upozornenie sa musí urobiť vopred.“
+- *NSS SR* [4Stk/12/2024](judikatura/NSS-SR-4Stk-12-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/1b36e52a-92c5-4c74-a061-ba51be4482fb)) — 20. 3. 2025, rozsudok, citovaná pasáž
+  > „Na strane druhej, kasačný súd sa stotožnil so sťažovateľom v tom, že ustanovenie § 39 ods. 1 Správneho poriadku inštitút čestného vyhlásenia, resp. jeho použitie formálne upravuje len vo vzťahu k účastníkovi správneho konania (nie vo vzťahu k tretím osobám)“
+
 ### [§ 40 — Predbežné otázky](02-tretia-cast-priebeh-konania.md)
 
 - *NSS SR* [10Sžk/30/2020](judikatura/NSS-SR-10Sžk-30-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/6b35e3b3-867c-4beb-b154-5131d0c16414)) — 19. 7. 2022, rozsudok, citovaná pasáž
@@ -265,6 +314,29 @@ Vyťažených bolo 89 judikatúrnych téz z 84 miestnych rozhodnutí.
   > „V prípade, že o prejudiciálnej otázke nie je právoplatne rozhodnuté, je správny orgán oprávnený - s výnimkou otázok upravených v § 40 ods. 2 správneho poriadku urobiť si o predbežnej otázke úsudok sám, a to v záujme rýchlosti konania. Správny orgán je povinný sa predbežnou otázkou zaoberať a buď si o nej urobiť úsudok sám alebo dať podnet príslušnému orgánu, aby o nej rozhodol. Úsudok správneho orgánu o predbežnej otázke, správny orgán uvedie v odôvodnení rozhodnutia, vrátane odôvodnenia skutočností, z ktorých pri posúdení prejudiciálnej otázky vychádzal. Naopak, za predpokladu, že bolo o predbežnej otázke právoplatne rozhodnuté príslušným orgánom verejnej moci, je správny orgán takýmto rozhodnutím viazaný, pričom platí zákonná prezumpcia správnosti rozhodnutí.“
 - *NS SR* [7Sžr/13/2017](judikatura/NS-SR-7Sžr-13-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/b5045752-38f7-4ccb-9c81-c7f974bf3eaa)) — 26. 9. 2018, rozsudok, citovaná pasáž
   > „Podľa súdnej judikatúry platí zásada, že správny orgán, ktorý koná vo veci je nielen oprávnený, ale i povinný zaoberať sa predbežnými otázkami, ak sa v konaní vyskytnú. Zákonodarca postup pri rozhodovaní o predbežnej otázke ponecháva na úvahe správneho orgánu tak, že buď si odpovie na túto otázku sám ( urobí si o nej úsudok), alebo dá príslušnému orgánu podnet na začatie konania a vyčká s vlastným rozhodnutím dokiaľ o predbežnej otázke autoritatívne nerozhodne. Podľa právnej úpravy ustanovenej v § 40 správneho poriadku má správny orgán zásadne voľnosť v rámci úvahy o tom, ktorú z týchto dvoch možností si vyberie, to znamená, že správny orgán nesmie nikdy zostať pasívnym vo vzťahu k predbežnej otázke.“
+
+### [§ 41 — Predvolanie](02-tretia-cast-priebeh-konania.md)
+
+- *NS SR* [7Asan/3/2016](judikatura/NS-SR-7Asan-3-2016.md) ([plný text](https://www.nsud.sk/data/att/5f8/683807.a3c1bd.pdf)) — 31. 7. 2018, rozsudok, citovaná pasáž
+  > „Z vyššie citovaného ustanovenia § 41 Správneho poriadku (v spojení s § 12 zákona č. 128/2002 Z. z.) vyplýva, že jedinou podmienkou, ktorá musí byť vždy splnená na to, aby mohol správny orgán konkrétnu osobu predvolať, je podmienka nevyhnutnosti osobnej účasti pri prejednávaní veci. Osobná účasť účastníka konania pred správnym orgánom má prispieť k vydaniu materiálnej pravde zodpovedajúcemu rozhodnutiu. Táto podmienka je teda splnená v prípade, ak by bez osobnej účasti účastníka konania nemohol správny orgán riadne pokračovať v predpísanom procesnom postupe a prejednávanú vec riadne ukončiť.“
+- *NSS SR* [6Svk/8/2023](judikatura/NSS-SR-6Svk-8-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/228f388f-eb90-49d0-9cce-19c076467026)) — 30. 1. 2025, rozsudok, citovaná pasáž
+  > „Sťažovateľom presadzovaný doktrinálny výklad, požadujúci minimálne päťdňový predstih doručenia predvolania podľa § 41 ods. 1 Správneho poriadku pred akýmkoľvek prejednaním veci, nie je správny. Ak by mala presne takáto lehota bezvýnimočne platiť, bolo by namieste očakávať, že by bola zákonodarcom ustanovená v zákone.“
+  >
+  > „Správny poriadok síce ustanovil povinnosť prizvať účastníkov konania na ústne pojednávanie (§ 21 ods. 2), ako aj doručovanie takýchto predvolaní ako dôležitých písomností do vlastných rúk (§ 24 ods. 1), avšak presnú lehotu neupravil.“
+
+### [§ 43 — Predbežné opatrenia](02-tretia-cast-priebeh-konania.md)
+
+- *NSS SR* [8Svk/15/2025](judikatura/NSS-SR-8Svk-15-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/32fabea1-b3ef-40b5-be2e-1915cc97eeed)) — 26. 5. 2026, uznesenie, citovaná pasáž
+  > „Kasačný súd ešte dodáva, že je potrebné rozlišovať medzi skôr vydaným rozhodnutím/ opatrením, ktoré samostatne súdnemu prieskumu nepodlieha a rozhodnutím/opatrením predbežnej povahy, ktoré automaticky nie je vylúčené zo súdneho prieskumu. Práve vo vzťahu k rozhodnutiu/opatreniu predbežnej povahy sa totiž skúma dotyk na subjektívnych právach žalobcu, pričom, pokiaľ je identifikovaný, toto rozhodnutie/opatrenie je samostatným predmetom súdneho prieskumu bez ďalšieho, teda bez následne vydaného meritórneho rozhodnutia. Rozhodnutím predbežnej povahy je napríklad rozhodnutie o predbežnom opatrení podľa § 43 Správneho poriadku.“
+- *NS SR* [8Sžo/30/2016](judikatura/NS-SR-8Sžo-30-2016.md) ([plný text](https://www.nsud.sk/data/att/972/654919.e19e8e.pdf)) — 25. 8. 2016, rozsudok, citovaná pasáž
+  > „Je treba prihliadnuť na názor Ústavného súdu Slovenskej republiky, že v danom prípade mal správny orgán v konaní k dispozícii zákonné prostriedky, prostredníctvom ktorých by zaistil účasť žalobcu na miestnom zisťovaní, keď mohol postupovať v zmysle § 43 ods. 1 písm. a/ správneho poriadku a vydať rozhodnutie, ktorým by stavebníkovi uložil povinnosť strpieť vstup žalobcu na jeho pozemok na účely vykonania miestneho zisťovania“
+
+### [§ 45 — Poriadkové opatrenia](02-tretia-cast-priebeh-konania.md)
+
+- *NS SR* [1Sžk/1/2018](judikatura/NS-SR-1Sžk-1-2018.md) ([plný text](https://www.nsud.sk/data/att/51a/639442.1fdbcb.pdf)) — 13. 9. 2019, uznesenie, citovaná pasáž
+  > „Aj v tejto situácii je sťažovateľ ako správny orgán v zmysle § 45 ods. 1 zákona č. 71/1967 Zb. o správnom konaní (správny poriadok) v znení neskorších predpisov oprávnený po splnení zákonných podmienok uložiť sankciu vo forme pokuty každému, t.j. aj súdu, ktorý dôvodne svojim aktívnym alebo pasívnym správaním sťažuje jeho postup v konaní.“
+- *NS SR* [4Sžo/36/2014](judikatura/NS-SR-4Sžo-36-2014.md) ([plný text](https://www.nsud.sk/data/att/263/625945.be4b9d.pdf)) — 4. 6. 2014, rozsudok, citovaná pasáž
+  > „Sporná je len otázka, či sa navrhovateľ z neúčasti na tomto ústnom pojednávaní riadne ospravedlnil, uviedol vážne dôvody a tieto dôvody aj do času uloženia poriadkovej pokuty preukázal. Tu je potrebné podľa názoru najvyššieho súdu zdôrazniť, že odvolací súd sa nestotožnil s právnym názorom navrhovateľa uvedeným v odvolaní proti napadnutému rozsudku, že pokiaľ mal správny orgán pochybnosti o závažných dôvodoch navrhovateľa, mal ich skúmať a ak zistí, že vážne dôvody nemal, vychádza z pravdivosti tvrdenia navrhovateľa.“
 
 ### [§ 46](02-tretia-cast-priebeh-konania.md)
 
@@ -282,6 +354,11 @@ Vyťažených bolo 89 judikatúrnych téz z 84 miestnych rozhodnutí.
   >
   > „Účelom odôvodnenia je zhrnúť a zhodnotiť všetky skutočnosti, ktoré sú podkladom pre výrok rozhodnutia. Preto správny orgán v odôvodnení rozhodnutia musí uviesť nielen hodnotenie dôkazov, ktoré vykonal, ale reagovať aj na pripomienky, návrhy a vyjadrenia účastníkov konania, i keď ich pri svojom rozhodovaní nebral do úvahy, lebo odôvodnenie má poskytnúť skutkovú a právnu oporu výroku rozhodnutia.“
 
+### [§ 48 — Zmier](02-tretia-cast-priebeh-konania.md)
+
+- *NS SR* [7Sžo/101/2014](judikatura/NS-SR-7Sžo-101-2014.md) ([plný text](https://obcan.justice.sk/content/public/item/01788fcf-d2a6-4e61-9c18-1fcffeed8df3)) — 31. 3. 2016, rozsudok, citovaná pasáž
+  > „Taktiež neuniklo pozornosti Najvyššiemu súdu Slovenskej republiky, že je zrejmé, že v danom prípade ide o susedský spor, a preto bolo tiež povinnosťou odporcu pokúsiť sa o zmierne vybavenie veci, keďže povaha veci to pripúšťa (§ 3 ods. 4, § 48 Správneho poriadku).“
+
 ### [§ 49 — Lehota pre rozhodnutie](02-tretia-cast-priebeh-konania.md)
 
 - *NSS SR* [2Stk/15/2025](judikatura/NSS-SR-2Stk-15-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/8d564d92-7bf3-43a5-a4fa-3096cba7204d)) — 31. 3. 2026, rozsudok, citovaná pasáž
@@ -292,6 +369,11 @@ Vyťažených bolo 89 judikatúrnych téz z 84 miestnych rozhodnutí.
   > „Nečinnosť je v podstate pasivita správneho orgánu vo veciach, ktoré mu boli predložené na rozhodnutie, aj keď niet žiadnej zákonnej alebo faktickej prekážky na to, aby správny orgán konal a rozhodol.“
   >
   > „Kasačný súd súhlasí, že pokiaľ je konanie prerušené z dôvodu, že sa má začať konanie o dodatočnom povolení zmeny stavby - skutočnosti rozhodujúcej pre vydanie rozhodnutia, lehota podľa § 49 ods. 1, 2 Správneho poriadku neplynie.“
+
+### [§ 50 — Opatrenia proti nečinnosti](02-tretia-cast-priebeh-konania.md)
+
+- *NSS SR* [4Svk/20/2023](judikatura/NSS-SR-4Svk-20-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/78f30a2c-2eb0-4f35-afaa-41bab03dc64c)) — 23. 10. 2024, rozsudok, citovaná pasáž
+  > „Z uvedeného vyplýva, že pokiaľ stavebný úrad nevyužil možnosť spojiť kolaudačné konanie s konaním o zmene stavby podľa § 81 ods. 4 Stavebného zákona, nedostatočne chránil práva a záujmy účastníkov konania, nepostupoval v konaní v úzkej súčinnosti s účastníkom konania, obmedzil jeho možnosť účinne obhajovať jeho práva a záujmy, pričom sa zároveň nezaoberal svedomite a zodpovedne vecou, ktorá je predmetom konania, nevybavil ju včas a bez zbytočných prieťahov ale najmä nepoužil najvhodnejšie prostriedky ustanovené zákonom, aby vec (záležitosť účastníka) zákonným spôsobom vybavil, teda procesne pochybil a uplatnenie § 50 Správneho poriadku žalovaným bolo v tomto prípade namieste.“
 
 ### [§ 51 — Oznámenie rozhodnutia](02-tretia-cast-priebeh-konania.md)
 
@@ -389,6 +471,13 @@ Vyťažených bolo 89 judikatúrnych téz z 84 miestnych rozhodnutí.
   >
   > „Pokiaľ žalobca ako dôvod obnovy pôvodného konania označil dôvody ustanovené v § 62 ods. 1 písm. c/, e/ správneho poriadku, bolo jeho povinnosťou tieto dôvody konkrétne uviesť v návrhu, čo však v návrhu na obnovu konania žalobca neuviedol.“
 
+### [§ 64](03-stvrta-cast-preskumanie-rozhodnuti.md)
+
+- *NSS SR* [8Stk/4/2025](judikatura/NSS-SR-8Stk-4-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/9bcd33cb-53df-4ec8-964b-bcf1effedf24)) — 28. 10. 2025, rozsudok, citovaná pasáž
+  > „Kasačný súd tiež zohľadnil, že v súlade s § 64 ods. 3 Správneho poriadku nadobudnutím právoplatnosti nového rozhodnutia došlo k zrušeniu pôvodného rozhodnutia žalovanej“
+  >
+  > „Vzhľadom na to, že napadnuté rozhodnutie žalovanej bolo zrušené, kasačný súd v súlade s § 99 písm. d) SSP konanie o správnej žalobe sťažovateľky s ohľadom na hospodárnosť konania priamo zastavil.“
+
 ### [§ 65](03-stvrta-cast-preskumanie-rozhodnuti.md)
 
 - *NSS SR* [7Svk/16/2022](judikatura/NSS-SR-7Svk-16-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/b35e4fbd-bfbb-459b-b950-3068427b8061)) — 31. 1. 2024, rozsudok, citovaná pasáž
@@ -411,3 +500,22 @@ Vyťažených bolo 89 judikatúrnych téz z 84 miestnych rozhodnutí.
   > „V § 88 ods. 1 zákona o priestupkoch nebola ustanovená dlhšia lehota ako tá, ktorá je predmetom úpravy v § 71 ods. 3 správneho poriadku, a ktoré ustanovenie je potrebné na danú vec podporne použiť.“
   >
   > „Opačný výklad by znamenal, že od novely zákona o priestupkoch vykonanej zákonom č. 298/2008 Z.z. v súvislosti so zmenou v § 88 ods. 1, by sa pri výkone rozhodnutia o pokute za priestupok (exekúcii) žiadna lehota neuplatňovala, čo by bolo v rozpore nielen s účelom tejto novely, ale predovšetkým v rozpore so zásadou „lex specialis derogat legi generalis“ (zákon špeciálny ruší zákon všeobecný), na ktorej je založený vzťah zákona o priestupkoch k správneho poriadku.“
+
+### [§ 72](04-piata-a-siesta-cast-vykon-rozhodnuti-zaverecne-ustanovenia.md)
+
+- *NS SR* [3Sžo/303/2015](judikatura/NS-SR-3Sžo-303-2015.md) ([plný text](https://obcan.justice.sk/content/public/item/dfd2aaf7-bc6d-4f11-876b-c7305b9ca61c)) — 24. 5. 2017, rozsudok, citovaná pasáž
+  > „V zmysle správneho poriadku mal orgán Policajného zboru Slovenskej republiky možnosť výberu, či dosiahnutie splnenia povinnosti uloženej exekučným titulom (splatná pokuta a trovy konania) bude vymáhať správnou exekúciou podľa správneho poriadku, alebo podá návrh na vykonanie exekúcie podľa exekučného poriadku. Uvedená možnosť domáhať sa výkonu rozhodnutia cestou súdneho exekútora vyplýva aj z ustanovenia § 72 ods. 2 správneho poriadku. Správny poriadok však neupravuje pravidlo, ktoré by platilo na riešenie otázky, kedy treba uskutočniť nútený výkon rozhodnutia vo sfére štátnej správy, a kedy súdnym exekútorom. Výber je preto v dispozičnej sfére vymáhajúceho veriteľa.“
+
+### [§ 76](04-piata-a-siesta-cast-vykon-rozhodnuti-zaverecne-ustanovenia.md)
+
+- *NSS SR* [10Sžk/17/2021](judikatura/NSS-SR-10Sžk-17-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/a0767e81-47f9-44d2-b80f-eb5ccd89329f)) — 22. 7. 2022, rozsudok, citovaná pasáž
+  > „Kasačný súd upozorňuje, že proti exekučnému príkazu možno podať námietky podľa § 76 ods. 1 Správneho poriadku, ktoré treba považovať za riadny opravný prostriedok v zmysle § 7 písm. a) SSP, preto pri nevyužití námietok je treba považovať exekučný príkaz za vylúčený zo súdneho prieskumu.“
+  >
+  > „Keďže námietky sú osobitným opravným prostriedkom odlišným od odvolania, neaplikuje sa pri rozhodovaní o nich ani ustanovenie § 59 ods. 1 Správneho poriadku o prieskume napadnutého rozhodnutia v celom rozsahu. Preto žalovaný 1/ nemal pri rozhodovaní o námietkach povinnosť preskúmavať celé konanie a napadnuté rozhodnutie, bol viazaný námietkami a súdny prieskum preskúmavaného rozhodnutia sa tak má obmedziť iba na to, či sa riadne a zákonne žalovaný 1/ vysporiadal s podanými námietkami.“
+
+### [§ 78](04-piata-a-siesta-cast-vykon-rozhodnuti-zaverecne-ustanovenia.md)
+
+- *NSS SR* [7Sžsk/129/2020](judikatura/NSS-SR-7Sžsk-129-2020.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 23. 2. 2022, rozsudok, citovaná pasáž
+  > „Vlastníkom peňazí, ktorými sa vytvára pohľadávka z účtu, sa vkladom stáva banka.“
+  >
+  > „Práve z tohto dôvodu sa bežný účet v exekúcii alebo výkone rozhodnutia nepostihuje ako hnuteľná vec alebo iná majetková hodnota, ale konzekventne ako pohľadávka z neho [§ 93 ods. 1 písm. a) Exekučného poriadku, § 78 ods. 4 zákona č. 71/1967 Zb. o správnom konaní (správny poriadok) v znení neskorších predpisov, § 107 ods. 1 písm. a) Daňového poriadku].“

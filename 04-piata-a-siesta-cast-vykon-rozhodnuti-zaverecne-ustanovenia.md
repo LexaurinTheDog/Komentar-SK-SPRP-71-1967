@@ -48,6 +48,11 @@ Odsek 2 umožňuje účastníkovi, vymáhajúcemu orgánu alebo tomu, o kom to u
 
 Príklad: Obec uložila pokutu, ktorú povinný nezaplatil. Obec ako vymáhajúci orgán môže pokutu vymáhať sama zrážkami zo mzdy (§ 78) alebo podať návrh na vykonanie exekúcie súdnym exekútorom.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžo/303/2015](https://obcan.justice.sk/content/public/item/dfd2aaf7-bc6d-4f11-876b-c7305b9ca61c) — 24. 5. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžo-303-2015.md)
+  > „V zmysle správneho poriadku mal orgán Policajného zboru Slovenskej republiky možnosť výberu, či dosiahnutie splnenia povinnosti uloženej exekučným titulom (splatná pokuta a trovy konania) bude vymáhať správnou exekúciou podľa správneho poriadku, alebo podá návrh na vykonanie exekúcie podľa exekučného poriadku. Uvedená možnosť domáhať sa výkonu rozhodnutia cestou súdneho exekútora vyplýva aj z ustanovenia § 72 ods. 2 správneho poriadku. Správny poriadok však neupravuje pravidlo, ktoré by platilo na riešenie otázky, kedy treba uskutočniť nútený výkon rozhodnutia vo sfére štátnej správy, a kedy súdnym exekútorom. Výber je preto v dispozičnej sfére vymáhajúceho veriteľa.“
+
 ### § 73
 
 **Znenie predpisu:**
@@ -142,6 +147,13 @@ Námietky s odkladným účinkom bránia poverenému zamestnancovi urobiť úkon
 
 Príklad: Povinný pri začatí výkonu predloží doklad o zaplatení vymáhanej sumy. Podá námietky podľa odseku 2 písm. c), ktoré majú odkladný účinok, a poverený zamestnanec úkon neurobí.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [10Sžk/17/2021](https://obcan.justice.sk/content/public/item/a0767e81-47f9-44d2-b80f-eb5ccd89329f) — 22. 7. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Sžk-17-2021.md)
+  > „Kasačný súd upozorňuje, že proti exekučnému príkazu možno podať námietky podľa § 76 ods. 1 Správneho poriadku, ktoré treba považovať za riadny opravný prostriedok v zmysle § 7 písm. a) SSP, preto pri nevyužití námietok je treba považovať exekučný príkaz za vylúčený zo súdneho prieskumu.“
+  >
+  > „Keďže námietky sú osobitným opravným prostriedkom odlišným od odvolania, neaplikuje sa pri rozhodovaní o nich ani ustanovenie § 59 ods. 1 Správneho poriadku o prieskume napadnutého rozhodnutia v celom rozsahu. Preto žalovaný 1/ nemal pri rozhodovaní o námietkach povinnosť preskúmavať celé konanie a napadnuté rozhodnutie, bol viazaný námietkami a súdny prieskum preskúmavaného rozhodnutia sa tak má obmedziť iba na to, či sa riadne a zákonne žalovaný 1/ vysporiadal s podanými námietkami.“
+
 ### § 77
 
 **Znenie predpisu:**
@@ -187,6 +199,13 @@ Odsek 4 špecifikuje **prikázanie pohľadávky z účtu v banke** alebo pobočk
 Odsek 5 odkazuje na **primerané použitie Exekučného poriadku**. Správny poriadok upravuje vymáhanie peňažných plnení len rámcovo; podrobnosti, napríklad rozsah zrážok, nepostihnuteľné sumy či postup pri predaji vecí, sa posudzujú primerane podľa Exekučného poriadku.
 
 Príklad: Orgán vymáha nezaplatenú pokutu prikázaním pohľadávky z účtu povinného. Banke doručí exekučný príkaz a banka odpíše dlžnú sumu z účtu v prospech orgánu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Sžsk/129/2020](https://www.nssud.sk/rozhodovacia-cinnost/) — 23. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Sžsk-129-2020.md)
+  > „Vlastníkom peňazí, ktorými sa vytvára pohľadávka z účtu, sa vkladom stáva banka.“
+  >
+  > „Práve z tohto dôvodu sa bežný účet v exekúcii alebo výkone rozhodnutia nepostihuje ako hnuteľná vec alebo iná majetková hodnota, ale konzekventne ako pohľadávka z neho [§ 93 ods. 1 písm. a) Exekučného poriadku, § 78 ods. 4 zákona č. 71/1967 Zb. o správnom konaní (správny poriadok) v znení neskorších predpisov, § 107 ods. 1 písm. a) Daňového poriadku].“
 
 #### Oddiel 3 — Vymáhanie nepeňažných plnení
 
