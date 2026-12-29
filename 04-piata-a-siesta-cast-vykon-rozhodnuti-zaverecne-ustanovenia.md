@@ -24,6 +24,14 @@ Odsek 3 ustanovuje **prekluzívnu lehotu**: výkon možno nariadiť najneskôr *
 
 Príklad: Rozhodnutím bola uložená povinnosť odstrániť skládku do 30. apríla. Ak ju povinný neodstráni, orgán môže výkon nariadiť najneskôr do 30. apríla o tri roky neskôr.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5MCdo/2/2013](https://obcan.justice.sk/content/public/item/0874a67b-9aa4-4eab-8c67-7c8e729ed0c9) — 10. 6. 2014, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5MCdo-2-2013.md)
+  > „V § 88 ods. 1 zákona o priestupkoch nebola ustanovená dlhšia lehota ako tá, ktorá je predmetom úpravy v § 71 ods. 3 správneho poriadku, a ktoré ustanovenie je potrebné na danú vec podporne použiť.“
+  >
+  > „Opačný výklad by znamenal, že od novely zákona o priestupkoch vykonanej zákonom č. 298/2008 Z.z. v súvislosti so zmenou v § 88 ods. 1, by sa pri výkone rozhodnutia o pokute za priestupok (exekúcii) žiadna lehota neuplatňovala, čo by bolo v rozpore nielen s účelom tejto novely, ale predovšetkým v rozpore so zásadou „lex specialis derogat legi generalis“ (zákon špeciálny ruší zákon všeobecný), na ktorej je založený vzťah zákona o priestupkoch k správneho poriadku.“
+  *Poznámka:* Rozhodnutie sa týka výkonu rozhodnutia o pokute za priestupok a prechodu medzi znením § 88 ods. 1 zákona o priestupkoch pred novelou č. 298/2008 Z. z. a po nej.
+
 ### § 72
 
 **Znenie predpisu:**

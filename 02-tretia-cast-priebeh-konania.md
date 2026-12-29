@@ -81,6 +81,15 @@ Druhá veta rieši **nebezpečenstvo z omeškania**. Ak hrozí škoda, nepríslu
 
 Príklad: Obec dostane žiadosť, o ktorej má rozhodovať iný orgán štátnej správy. Obec ju bez meškania postúpi a žiadateľovi oznámi, kam bola postúpená.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Sžrk/9/2020](https://obcan.justice.sk/content/public/item/51b93871-6700-4b95-875a-3db9a71522c6) — 26. 10. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sžrk-9-2020.md)
+  > „Podľa kasačného súdu zákonodarca do ustanovenia § 20 Správneho poriadku správne zvolil poriadkovú lehotu „bez meškania“, namiesto lehoty určenej podľa dní. Lehotu, do ktorej je správny orgán povinný vec postúpiť je nutné posudzovať ad hoc a s ohľadom na okolnosti každého prípadu osobitne. Takto posudzované okolnosti by podľa kasačného súdu mali byť napríklad zložitosť posudzovaného podania, ktorá sa priamo odvíja od rozsahu podania spolu s jeho prílohami ako aj od počtu účastníkov konania.“
+  >
+  > „Nepríslušný správny orgán totiž musí preskúmať podstatu podania a vecne identifikovať, čoho sa účastník konania domáha. Nepostačuje oboznámenie sa s označením podania. Ďalšou okolnosťou, ktorá sa má brať do úvahy je to, ktorú z príslušností (vecnú, miestu, funkčnú) účastník konania určil nesprávne.“
+- *NSS SR* [1Stk/3/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 18. 8. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Stk-3-2022.md)
+  > „Znenie § 20 správneho poriadku síce ustanovuje povinnosť nepríslušnému orgánu postúpiť podanie príslušnému orgánu bez meškania, avšak riziko spojené s prípadným márnym uplynutím lehoty, v ktorej malo byť podanie uskutočnené, znáša jeho podávateľ.“
+
 ### § 21 — Ústne pojednávanie
 
 **Znenie predpisu:**
@@ -270,6 +279,19 @@ Verejnou vyhláškou sa môže oznamovať aj začatie konania (§ 18 ods. 3). V 
 
 Príklad: Písomnosť vyvesená na úradnej tabuli 1. júna sa považuje za doručenú 16. júna, teda posledným dňom pätnásťdňovej lehoty počítanej podľa § 27 ods. 2.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžk/8/2018](https://obcan.justice.sk/content/public/item/a780c9ed-713d-4e6a-bf30-2b5defc7a358) — 5. 11. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Sžk-8-2018.md)
+  > „Najvyšší súd Slovenskej republiky považoval za dôležité v tejto súvislosti zdôrazniť, že správny poriadok ustanovuje pre prípad doručovania verejnou vyhláškou povinnosť kumulatívneho vyvesenia predmetnej písomnosti na úradnej tabuli správneho orgánu, ktorý má danú písomnosť doručiť a jej súčasné zverejnenie iným spôsobom v mieste obvyklým, pričom v ustanovení § 26 ods. 2 správny poriadok exemplifikatívne uvádza, čo možno pod pojem „zverejnenie iným spôsobom v mieste obvyklým“ subsumovať.“
+  >
+  > „Nesplnenie si povinnosti žalovaného informovať o rozhodnutí súčasne s tým, ako ho vyvesil na svojej úradnej tabuli, nemôže byť interpretované v neprospech účastníkov konania.“
+- *NS SR* [1Sžk/10/2018](https://obcan.justice.sk/content/public/item/c34dc4bf-f00a-4cee-a679-7c66f17e8a06) — 21. 5. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžk-10-2018.md)
+  > „V prípade, že sú v konaní podľa zákona o lesoch splnené zákonné podmienky pre doručovanie verejnou vyhláškou, je takýto postup obligatórny a iný spôsob doručovania, napríklad poštou do vlastných rúk, nemožno použiť, resp. vychádzať z neho pri počítaní lehôt (porovnaj napr. rozhodnutie Najvyššieho súdu vo veci sp. zn. 3Sžo/195/2015 zo dňa 19.10.2016).“
+  >
+  > „Povinnosťou správneho orgánu je najprv zistiť počet subjektov, ktorých právna sféra môže byť rozhodnutím priamo dotknutá a až keď dospeje k tomu, že ich počet je väčší ako 50, prípadne ak ich identitu nie je možné zistiť, alebo je neznámy ich pobyt, potom môže pristúpiť k doručovaniu verejnou vyhláškou (m.m. rozhodnutie Ústavného súdu SR sp. zn. II.ÚS 69/2012 zo dňa 18.10.2012).“
+- *NSS SR* [4Svk/14/2023](https://obcan.justice.sk/content/public/item/dc64792d-a5fa-4f14-b73d-1936a66094d1) — 1. 12. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-14-2023.md)
+  > „Doručenie verejnou vyhláškou sa uskutočňuje tak, že písomnosť sa vyvesí na úradnej tabuli správneho orgánu, ktorý má písomnosť doručiť. Po uplynutí lehoty určenej na vyvesenie správny orgán verejnú vyhlášku uloží do spisu. Z formálneho hľadiska verejná vyhláška opatrená úradným záznamom o dni, kedy bola vyvesená a sňatá, sa stáva súčasťou spisu o príslušnom konaní obdobne ako doručenka. Osobitné právne predpisy môžu upraviť dĺžku lehoty na vyvesenie verejnej vyhlášky odlišne.“
+
 #### Lehoty
 
 ### § 27
@@ -295,6 +317,13 @@ Odsek 3 upravuje **zachovanie lehoty**: lehota je zachovaná, ak sa podanie v po
 Odsek 4 zakladá **vyvrátiteľnú domnienku** zachovania lehoty v pochybnostiach. Dôkazné bremeno o zmeškaní nesie správny orgán. Ak bola lehota zmeškaná, prichádza do úvahy jej odpustenie (§ 28).
 
 Príklad: Rozhodnutie bolo doručené v piatok 14. marca. Pätnásťdňová lehota na odvolanie (§ 54 ods. 2) začína 15. marca a končí 29. marca; keďže ide o sobotu, posledným dňom je pondelok 31. marca. Odvolanie odovzdané na poštu v tento deň je včasné.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [10Sžsk/4/2019](https://obcan.justice.sk/content/public/item/cf0fa3cb-fb4d-493a-a14d-321afedc0c08) — 27. 10. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-10Sžsk-4-2019.md)
+  > „K námietke sťažovateľky, že z ustanovenia § 27 ods. 3 Správneho poriadku vyplýva, že lehota je zachovaná, ak sa podanie posledný deň lehoty podá na správnom orgáne alebo ak sa odovzdá na poštovú prepravu, vychádzajúc z vyššie uvedeného, kasačný súd uvádza, že v zmysle ustanovenia § 27 ods. 3 Správneho poriadku platí, že ak sa podanie neurobilo na príslušnom orgáne, alebo nebolo adresované príslušnému orgánu, lehota sa bude považovať za zachovanú len vtedy, ak nepríslušný orgán podanie najneskôr do konca tejto lehoty doručí príslušnému správnemu orgánu. V opačnom prípade nastávajú také účinky, aké sú spojené s márnym uplynutím lehoty.“
+- *NSS SR* [1Svk/25/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 29. 1. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-25-2025.md)
+  > „Nie je teda dôvod ani subsidiárne aplikovať ustanovenie § 27 ods. 2 Správneho poriadku (v spojení s ustanovením § 64 Zákona o posudzovaní vplyvov na životné prostredie), keďže ustanovenie § 24 ods. 4 Zákona o posudzovaní vplyvov na životné prostredie je osobitnou a teda špeciálnou úpravou, ktorej obsah je zrejmý a nepochybný.“
 
 ### § 28
 
@@ -426,6 +455,11 @@ Odsek 4 ukladá orgánu uhradiť náklady **nezúčastnených osôb** spojené s
 
 Príklad: Účastník sa bez ospravedlnenia nedostaví na ústne pojednávanie, ktoré sa musí zopakovať, a ostatným účastníkom tým vzniknú cestovné náklady. Správny orgán mu môže podľa odseku 2 uložiť, aby ich nahradil.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/45/2022](https://obcan.justice.sk/content/public/item/347733c1-c73d-4719-b080-5f52c80f25a0) — 24. 8. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-45-2022.md)
+  > „Trovy dokazovania (znalca ustanoveného správnym orgánom) podľa § 31 ods. 1 a 5 správneho poriadku bude platiť správny orgán (t. j. úrad práce, sociálnych vecí a rodiny), nie sťažovateľka.“
+
 #### Oddiel 2 — Zisťovanie podkladov pre rozhodnutie
 
 #### Podklad rozhodnutia
@@ -550,6 +584,15 @@ Odsek 4 ukladá orgánu **poučiť svedka** pred výsluchom o možnosti odoprie�
 
 Príklad: Svedkom je brat účastníka, ktorý by odpoveďou na otázku o pôvode stavebného materiálu mohol vystaviť účastníka riziku trestného stíhania. Na túto otázku môže výpoveď odoprieť, na ostatné musí vypovedať.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Stk/4/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 28. 4. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Stk-4-2021.md)
+  > „Skutočnosť, že svedok je v priestupkovom konaní poučený o povinnosti vypovedať pravdivo a nič nezamlčať podľa § 35 ods. 1 správneho poriadku, nie je predpokladom na to, aby len výpoveď takto poučeného svedka bola základom pre ustálenie skutočného stavu veci, keď v konaní existuje aj protichodná verzia opisu skutku, v tomto prípade poskytnutá žalobkyňou. Aj výpoveď svedka je správny orgán povinný hodnotiť voľne vo svetle iných dôkazov a výpovedí zistených v konaní (hodnotenie dôkazov v ich vzájomnej súvislosti). Ak v konaní existuje ďalšia výpoveď, ktorá je v rozpore so svedeckou výpoveďou, je správny orgán povinný sa s ňou rovnako vysporiadať a v odôvodnení rozhodnutia jasne a zrozumiteľne uviesť a vysvetliť, akými úvahami bol vedený pri hodnotení dôkazov a prečo nevzal za pravdivý opis skutku, ako ho predostrela žalobkyňa.“
+- *NSS SR* [2Asan/3/2020](https://obcan.justice.sk/content/public/item/b8f05c38-8d58-4fbe-9468-662e51908977) — 16. 12. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Asan-3-2020.md)
+  > „V tejto súvislosti súčasne kasačný súd dodáva, že daná výpoveď nemá kvalitatívnu povahu svedeckej výpovede podľa § 35 zákona č. 71/1967 Zb. o správnom konaní (správny poriadok). Na konanie vo veciach služobného pomeru príslušníkov Policajného zboru sa totiž ustanovenia správneho poriadku nevzťahujú (§ 247a zákona č. 73/1998 Z.z.). To súčasne znamená, že vypočúvaná osoba nemá normatívne ustanovenú povinnosť vypovedať pravdivo a nič zamlčať, ako je tomu pri svedeckej výpovedi podľa § 35 ods. 1 správneho poriadku.“
+- *NS SR* [1Sžd/38/2012](https://obcan.justice.sk/content/public/item/10bbcdc3-d109-4b9d-9ca1-e3575db28762) — 10. 12. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžd-38-2012.md)
+  > „Zákonodarca pre vykonanie výsluchu svedka stanovil prostredníctvom ustanovenia § 35 Správneho poriadku prísne podmienky. Splnenie uvedených podmienok sa v zmysle § 22 Správneho poriadku verifikuje v zápisnici.“
+
 ### § 36 — Znalci
 
 **Znenie predpisu:**
@@ -561,6 +604,17 @@ Ustanovenie § 36 upravuje **ustanovenie znalca**. Znalecký posudok je dôkazom
 Podmienkou je, že odborné posúdenie sa týka **skutočností dôležitých pre rozhodnutie**. Znalec neposudzuje právne otázky; tie rieši výlučne správny orgán. Znalca ustanovuje orgán rozhodnutím. Na rozdiel od iných procesných rozhodnutí (napr. § 12 ods. 2, § 29 ods. 3) sa proti **rozhodnutiu o ustanovení znalca možno odvolať**, pretože znalecké dokazovanie môže vyvolať trovy a jeho výber významne ovplyvňuje výsledok konania.
 
 Znalecký posudok hodnotí orgán ako každý iný dôkaz (§ 34 ods. 5); nie je ním viazaný, ale odklon od záverov posudku musí riadne odôvodniť. Znalecký posudok nemožno nahradiť čestným vyhlásením (§ 39 ods. 2). Odmeny a náhrady znalcov sa spravujú osobitnými predpismi (§ 31 ods. 5). Účastník má právo klásť znalcovi otázky pri ústnom pojednávaní (§ 33 ods. 1).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Sžo/108/2015](https://obcan.justice.sk/content/public/item/f4896410-65d0-4e6e-8a09-9d585e9810f0) — 12. 7. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sžo-108-2015.md)
+  > „Odvolací súd v tejto súvislosti uvádza, že je pravdou, že v správnom konaní sa za znalecký posudok stricto sensu označuje iba taký posudok, ktorý podal znalec ustanovený správnym orgánom v zmysle § 36 správneho poriadku. Správna prax však bežne používa tento pojem aj pre posudky vyhotovené súdnym znalcom, ktoré sú predložené účastníkom konania a nakladá s nimi obdobne.“
+  >
+  > „Žalovaný správny orgán v administratívnom konaní posudzuje všetky dôkazy rovnako v súlade so zásadou voľného hodnotenia dôkazov v zmysle § 34 ods. 5 správneho poriadku.“
+- *NS SR* [1Asan/17/2018](https://www.nsud.sk/data/att/c65/518386.b0e5a6.pdf) — 19. 11. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Asan-17-2018.md)
+  > „Kasačný súd v tejto súvislosti iba odkazuje na stanovisko Správneho kolégia Najvyššieho súdu, ktoré bolo v nasledujúcom znení uverejnené pod označením R 16/2013 v zbierke rozhodnutí: Ak medzi dôkazy hodnotené správnym orgánom patrí aj znalecký posudok, ktorého vypracovanie bolo potrebné na účely odborného posúdenia skutočností nežitých pre rozhodnutie správneho orgánu, potom zásada voľného hodnotenia dôkazov sa uplatní obmedzene. Správny orgán preto nemôže znalecký posudok označiť za nesprávny a nahradiť ho vlastným posúdením skutočnosti z odbornej stránky.“
+- *NSS SR* [6Sžk/33/2020](https://obcan.justice.sk/content/public/item/ea884218-2d99-478f-b106-15cf12d1db8f) — 3. 4. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sžk-33-2020.md)
+  > „Z obsahu spisu je zrejmé, že znalec zložil sľub predtým, ako bol za znalca právoplatne ustanovený, t.j. pred právoplatnosťou rozkladom napadnutého prvostupňového správneho rozhodnutia, avšak táto skutočnosť sama o sebe nemôže mať vplyv na zákonnosť preskúmavaného rozhodnutia žalovaného.“
 
 ### § 37 — Listiny
 
@@ -597,6 +651,15 @@ Odsek 2 vylučuje ohliadku alebo umožňuje ju odoprieť z **tých istých dôvo
 Odsek 3 ukladá na **miestnu ohliadku prizvať účastníka** a toho, kto je oprávnený s predmetom ohliadky nakladať. Prizvanie umožňuje uplatniť právo klásť otázky (§ 33 ods. 1). Ohliadka sa často spája s ústnym pojednávaním na mieste (§ 21 ods. 1) a o jej priebehu sa spisuje zápisnica (§ 22).
 
 Príklad: V konaní o odstránení stavby orgán nariadi miestnu ohliadku. Vlastník pozemku ju musí strpieť; ak orgánu bez závažného dôvodu znemožní vstup, môže mu byť uložená poriadková pokuta.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [1Svk/43/2022](https://obcan.justice.sk/content/public/item/ec32a899-446c-4db4-a141-104ed26adb7b) — 27. 2. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-43-2022.md)
+  > „Ak sa však stavebný úrad napriek tomu rozhodol pred vydaním prvostupňového rozhodnutia pristúpiť k miestnej ohliadke, a to postupom podľa § 38 správneho poriadku s poukazom na § 140 stavebného zákona, bol povinný dodržať právny režim stanovený v § 38 ods. 3 správneho poriadku, podľa ktorého na miestnu ohliadku správny orgán prizve účastníka konania. Neprizvaním sťažovateľa na miestnu ohliadku vykonanú dňa 12.01.2018 došlo síce k porušeniu práv sťažovateľa vyplývajúcich z ustanovenia § 38 ods. 3 správneho poriadku, avšak napriek tomu kasačný súd z pohľadu závažnosti tohto porušenia nevidí túto vadu ako samostatne existujúci dôvod zrušenia rozhodnutia žalovaného, a to so zreteľom na ustálenú judikatúru kasačného súdu, podľa ktorého rozhodnutie sa nezrušuje preto, aby sa zopakoval proces a odstránili formálne vady, ktoré nemôžu privodiť iné či výhodnejšie rozhodnutie pre účastníka (R122/2003).“
+- *NS SR* [7Sžo/11/2017](https://obcan.justice.sk/content/public/item/f31812e9-23e2-4b2c-9abd-8695afbc9a2f) — 8. 11. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžo-11-2017.md)
+  > „Na účely § 38 ods. 3 Správneho poriadku pôjde predovšetkým o osoby, ktoré sú oprávnené nakladať s predmetom ohliadky, a to nielen na základe vlastníckeho vzťahu k predmetu ohliadky, ale aj z iného titulu oprávňujúceho určitým spôsobom nakladať s predmetom ohliadky (napríklad nájomca, čo je práve uvedený prípad).“
+- *NS SR* [4Asan/27/2019](https://obcan.justice.sk/content/public/item/5a2fc696-c35c-4d9f-be9f-168ad228d7eb) — 13. 1. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Asan-27-2019.md)
+  > „Na námietku sťažovateľa, že žalovaný pred začatím kontroly a pred správnym konaním vykonal obhliadku predmetu, ktorej sa vec týka, a sťažovateľovi nebolo umožnené sa tejto obhliadky zúčastniť, čím bol podľa sťažovateľa porušený § 38 ods. 3 správneho poriadku najvyšší súd uvádza, že v tomto prípade nedošlo k porušeniu uvedeného ustanovenia, pretože nešlo o miestnu obhliadku, ale o zisťovanie skutočného stavu veci podľa § 32 správneho poriadku. Za týmto účelom si správny orgán obstaral podklady potrebné pre rozhodnutie.“
 
 ### § 39 — Čestné vyhlásenie
 
@@ -844,6 +907,17 @@ Nedodržanie lehoty nemá za následok fikciu rozhodnutia ani nezákonnosť nesk
 
 Príklad: Konanie sa začalo 2. februára. Ak nejde o jednoduchú vec ani zvlášť zložitý prípad, orgán má rozhodnúť do 4. marca (pri neprestupnom roku). Ak to nestihne, musí účastníka upovedomiť o dôvodoch.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Stk/15/2025](https://obcan.justice.sk/content/public/item/8d564d92-7bf3-43a5-a4fa-3096cba7204d) — 31. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Stk-15-2025.md)
+  > „Najvyšší súd SR ako kasačný súd sa vo svojej judikatúre vyjadril k otázke následkov nedodržania lehôt podľa § 49 Správneho poriadku. V rozhodnutí sp. zn. 5Sžo/47/2011 z 31. mája 2012 obiter dictum uviedol, že „lehoty stanovené v § 49 Správneho poriadku sú lehotami inštruktívnymi bez sankčných mechanizmov pre správny orgán a ich nedodržanie samé osebe nemôže spôsobiť nezákonnosť rozhodnutia správneho orgánu a ani účastník nemôže z nich vyvodzovať vo vzťahu k rozhodnutiu vo veci nejaké práva, mohol by však uplatniť napr. návrh proti nečinnosti orgánu verejnej správy". Procesnej povahe lehôt stanovených v § 49 Správneho poriadku venoval v judikatúre pozornosť aj Najvyšší správny súd SR, keď skonštatoval, že ich nedodržanie bez ďalšieho nemôže mať za následok nezákonnosť a vecnú nesprávnosť rozhodnutia“
+- *NSS SR* [1Stk/2/2022](https://obcan.justice.sk/content/public/item/0c559fa1-d5f4-4e1e-9d8c-69a751171737) — 31. 1. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Stk-2-2022.md)
+  > „Krajský súd nepochybil, keď uviedol, že z doslovného znenia § 49 ods. 2 Správneho poriadku nevyplýva, že správny orgán musí v upovedomení účastníka o predĺžení lehoty na rozhodnutie uviesť aj lehotu, v ktorej rozhodne. Zneniu zákona sa urobí za dosť, ak správny orgán uvedie skutočnosť, že sa lehota predlžuje, a dôvody k tomu vedúce.“
+- *NSS SR* [4Svk/20/2023](https://obcan.justice.sk/content/public/item/78f30a2c-2eb0-4f35-afaa-41bab03dc64c) — 23. 10. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-4Svk-20-2023.md)
+  > „Nečinnosť je v podstate pasivita správneho orgánu vo veciach, ktoré mu boli predložené na rozhodnutie, aj keď niet žiadnej zákonnej alebo faktickej prekážky na to, aby správny orgán konal a rozhodol.“
+  >
+  > „Kasačný súd súhlasí, že pokiaľ je konanie prerušené z dôvodu, že sa má začať konanie o dodatočnom povolení zmeny stavby - skutočnosti rozhodujúcej pre vydanie rozhodnutia, lehota podľa § 49 ods. 1, 2 Správneho poriadku neplynie.“
+
 ### § 50 — Opatrenia proti nečinnosti
 
 **Znenie predpisu:**
@@ -879,6 +953,11 @@ Odsek 3 nadväzuje na § 47 ods. 7: ak sa namiesto písomného vyhotovenia vydá
 Rozhodnutie, ktoré nebolo účastníkovi oznámené, voči nemu nenadobúda účinky a lehota na odvolanie mu neplynie.
 
 Príklad: Na ústnom pojednávaní orgán vyhlási rozhodnutie a účastník do zápisnice vyhlási, že sa vzdáva doručenia písomného vyhotovenia. Rozhodnutie je mu oznámené dňom vyhlásenia.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžo/40/2016](https://obcan.justice.sk/content/public/item/568ae0c3-8d32-489d-bc47-85e3af7f8ec9) — 13. 9. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Sžo-40-2016.md)
+  > „Najvyšší súd Slovenskej republiky súhlasí s právnym názorom žalovaného, že Disciplinárny poriadok môže upravovať deň doručenia inak ako správny poriadok. Ale v Disciplinárnom poriadku žalovaného nie je ohľadom doručenia rozhodnutia o odvolaní, prípadne vzdaní sa nároku na doručenie upravené nič. Z tohto dôvodu je potom potrebné aplikovať § 51 ods. 2 správneho poriadku.“
 
 ### § 52 — Právoplatnosť a vykonateľnosť rozhodnutia
 

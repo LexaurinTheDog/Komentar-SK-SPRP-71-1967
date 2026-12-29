@@ -54,6 +54,13 @@ Oneskorené odvolanie sa nezamieta bez ďalšieho; odvolací orgán ho preskúma
 
 Príklad: V poučení rozhodnutia bola chybne uvedená lehota 8 dní namiesto 15. Účastník podal odvolanie 40 dní po oznámení, keď zistil, že poučenie je nesprávne. Keďže to urobil do 3 mesiacov, odvolanie sa považuje za včasné.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [10Sžsk/4/2019](https://obcan.justice.sk/content/public/item/cf0fa3cb-fb4d-493a-a14d-321afedc0c08) — 27. 10. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-10Sžsk-4-2019.md)
+  > „V súvislosti s uvedeným poukazuje kasačný súd na rozsudok Najvyššieho súdu Slovenskej republiky sp. zn. 6Sž 111/98 zo dňa 26.02.1999 (R 13/2000), z ktorého vyplýva, že pre zachovanie lehoty na podanie odvolania stačí, ak sa odvolanie odovzdalo na poštovú prepravu posledný deň lehoty, avšak len vtedy, ak sa v súlade s ustanovením § 54 ods. 1 zákona č. 71/1967 Zb. adresovalo orgánu, ktorý napadnuté rozhodnutie vydal.“
+- *NSS SR* [1Stk/3/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 18. 8. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Stk-3-2022.md)
+  > „Vzhľadom na to, že žalobca nebol o možnosti podania odvolania vôbec poučený, pričom súčasťou poučenia je vždy aj miesto podania odvolania, bolo by možné pochopiť jeho podanie na zjavne nepríslušný správny orgán, ktorým bolo ministerstvo vnútra. Žalobca však bol pri podaní odvolania zastúpený advokátom, ktorý mal vedieť, že odvolanie sa podáva na prvostupňovom správnom orgáne (§ 54 ods. 1 správneho poriadku), tak aby tento orgán mal možnosť autoremedúry (§ 57 ods. 1 správneho poriadku), resp. aby ho predložil odvolaciemu správnemu orgánu s výsledkami doplneného konania a so spisovým materiálom (§ 57 ods. 2 správneho poriadku).“
+
 ### § 55
 
 **Znenie predpisu:**
@@ -89,6 +96,11 @@ Správny orgán, ktorý rozhodnutie vydal, musí **upovedomiť ostatných účas
 Úkony podľa § 56 predchádzajú rozhodnutiu o tom, či orgán odvolaniu sám vyhovie podľa § 57 ods. 1. Ak sa vyjadrenia ostatných účastníkov alebo doplnené dôkazy v spise neobjavia, odvolacie konanie je zaťažené vadou, ktorú môže odvolací orgán napraviť doplnením konania podľa § 59 ods. 1.
 
 Príklad: Sused ako účastník podá odvolanie proti povoleniu. Úrad zašle odvolanie stavebníkovi, ktorý sa k nemu vyjadrí, a navrhnutý dôkaz (fotodokumentáciu) zaradí do spisu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžk/24/2018](https://obcan.justice.sk/content/public/item/0cd5574e-f252-478f-b4ae-381939bfaa8f) — 26. 2. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžk-24-2018.md)
+  > „Z ustálenej judikatúry správnych súdov teda vyplýva, že konanie prvostupňového a odvolacieho orgánu tvorí jeden celok. Odvolací orgán je oprávnený a povinný preskúmať napadnuté rozhodnutie v celom rozsahu, a teda nie je viazaný len skutkovým stavom zisteným prvostupňovým orgánom. Z ustanovenia § 56 Správneho poriadku je nepochybné, že účastníci konania môžu až do vydania rozhodnutia o odvolaní uvádzať nové skutočnosti a navrhovať dôkazy a odvolací orgán je oprávnený resp. povinný vykonať dokazovanie, ak sa domnieva, že stav veci nie je spoľahlivo zistený, a to aj na základe novo navrhnutých dôkazov.“
 
 ### § 57
 
@@ -194,6 +206,15 @@ Zákon však ukladá odvolaciemu orgánu **povinnosť preskúmať aj oneskorené
 
 Ustanovenie odráža zásadu, že nezákonnosť rozhodnutia nemá zostať bez povšimnutia len preto, že účastník zmeškal lehotu. Pred použitím § 60 treba posúdiť, či nejde o včasné odvolanie podľa § 54 ods. 3 alebo či neprichádza do úvahy odpustenie zmeškania lehoty (§ 28).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžfk/9/2019](https://obcan.justice.sk/content/public/item/9573d81d-68e7-4994-abe2-8712fa8a0f8a) — 5. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžfk-9-2019.md)
+  > „Toto opatrenie žalovaného tak bolo krajským súdom v súlade s ustálenou judikatúrou Najvyššieho súdu Slovenskej republiky preskúmané iba z hľadiska toho, či išlo skutočne o oneskorené odvolanie. K uvedenej otázke sa už vyjadril Najvyšší súd Slovenskej republiky v rozsudku sp.zn. 8Sžo/116/2015 z 25.01.2018, v ktorom uviedol, že „Rozhodnutie správneho orgánu podľa § 60 Správneho poriadku je podľa názoru odvolacieho súdu rozhodnutím v zmysle § 247 Občianskeho súdneho poriadku len z toho hľadiska, či išlo skutočne o oneskorené alebo o neprístupné odvolanie, a či bol žalobca ukrátený na svojich právach nevykonaním odvolacieho prieskumu v správnom konaní“.“
+- *NS SR* [2Sžk/21/2017](https://obcan.justice.sk/content/public/item/46ec3e06-6e3d-417f-9b04-77ecc83f4f0f) — 28. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžk-21-2017.md)
+  > „Kasačný súd preto konštatuje, že ak žalovaný posúdil odvolanie žalobkyne proti prvostupňovému rozhodnutiu stavebného úradu ako oneskorené a jeho dôvodmi sa preto nezaoberal, pričom túto skutočnosť žalobkyni oznámil len v rámci odôvodnenia napadnutého rozhodnutia, ktorým rozhodoval o odvolaní ďalšej účastníčky správneho konania“
+  >
+  > „bez toho, aby žalobkyni osobitne napr. neformálnym listom oznámil, že jej odvolanie je oneskorené a nie sú ani splnené podmienky na postup podľa § 60 správneho poriadku, žalobkyňa ako účastníčka správneho konania mala jedinú možnosť domáhať sa súdneho prieskumu napadnutého rozhodnutia žalovaného ako celku, nakoľko domáhať sa zrušenia časti odôvodnenia rozhodnutia správneho orgánu v správnom súdnictve nie je možné.“
+
 ### § 60a
 
 **Znenie predpisu:**
@@ -203,6 +224,15 @@ Ustanovenie odráža zásadu, že nezákonnosť rozhodnutia nemá zostať bez po
 Ustanovenie § 60a obsahuje **odkazovacie pravidlo**: ustanovenia prvej až tretej časti zákona sa **primerane** vzťahujú aj na konanie o odvolaní.
 
 V odvolacom konaní sa teda uplatnia základné pravidlá konania (§ 3, § 4), úprava príslušnosti a vylúčenia zamestnancov (§ 5 až § 13), účastníkov a zastúpenia (§ 14 až § 17), doručovania (§ 24 až § 26), lehôt (§ 27, § 28), prerušenia a zastavenia konania (§ 29, § 30), dokazovania (§ 32 až § 40), lehôt na rozhodnutie (§ 49) a náležitostí rozhodnutia (§ 46, § 47). Primeranosť znamená, že sa použijú s prihliadnutím na osobitosti odvolacieho konania; napríklad pri zastavení odvolacieho konania pre späťvzatie odvolania sa uplatní § 54 ods. 4. Pre konanie o rozklade platí obdobné pravidlo podľa § 61 ods. 3.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Svk/9/2025](https://obcan.justice.sk/content/public/item/5d6de4bc-9bbc-4e58-b895-042f67c4a46f) — 25. 11. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Svk-9-2025.md)
+  > „Podľa kasačného súdu z ust. § 49 ods. 2 Správneho poriadku je možné vyvodiť, že predĺženie lehoty na rozhodnutie je možné aj v odvolacom konaní, a to aj v prípadoch konania o rozklade.“
+  >
+  > „Kasačný súd zastáva názor, že existuje prípustnosť predĺženia lehoty samotným odvolacím orgánom a túto je možné vyvodiť z § 60a a § 61 ods. 3 Správneho poriadku. Preto v takom prípade o predĺžení lehoty na rozhodnutie vo veci v odvolacom konaní rozhoduje sám orgán, ktorý vo veci rozhoduje.“
+- *NSS SR* [2Svk/2/2021](https://obcan.justice.sk/content/public/item/214893aa-c040-48ee-988c-f8499dcc33df) — 27. 6. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Svk-2-2021.md)
+  > „Správny súd v napadnutom rozsudku správne konštatoval, že primárnou povinnosťou odvolacieho orgánu je vysporiadať sa s odvolacími námietkami účastníka konania, jasne a zrozumiteľne vysvetliť, prečo a na základe akých skutočností, tú ktorú námietku považoval za dôvodnú alebo nedôvodnú. Kasačný súd tiež súhlasí s bodom 25. napadnutého rozsudku, v ktorom správny súd konštatoval, že žalovaný tým, že sa nevysporiadal s námietkou účastníka konania majúcou z hľadiska naplnenia podmienok zastavenia konania popri iných námietkach zásadný význam, porušil žalobcove právo na odôvodnenie rozhodnutia v zmysle § 47 ods. 3 v spojení s § 60a správneho poriadku.“
 
 ### § 61
 
@@ -306,6 +336,15 @@ Odsek 5 pripúšťa **odvolanie (rozklad)** proti rozhodnutiu o obnove. Rozhodnu
 
 Príklad: Účastník sa 10. januára dozvie o novom dôkaze k rozhodnutiu, ktoré je právoplatné dva roky. Návrh na obnovu musí podať do 10. apríla; ak by sa o dôkaze dozvedel až po troch rokoch od právoplatnosti, obnova by už nebola možná.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Sžk/25/2020](https://obcan.justice.sk/content/public/item/5fdf5fb2-e903-41fe-85a2-1e823693f924) — 17. 2. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Sžk-25-2020.md)
+  > „Predpokladom povolenia obnovy konania je okrem iného aj podanie návrhu v lehotách ustanovených § 63 ods. 3 správneho poriadku. Tento upravuje trojmesačnú subjektívnu a trojročnú objektívnu lehotu, pričom z logiky veci vyplýva, že subjektívna lehota musí uplynúť v rámci lehoty objektívnej. Subjektívna lehota sa pritom viaže na moment, kedy sa účastník konania dozvedel o dôvode alebo dôvodoch obnovy, zatiaľ čo objektívna lehota sa počíta od právoplatnosti rozhodnutia, vo vzťahu ku ktorému sa navrhuje obnova konania. Ak je namietaným dôvodom obnovy konania nekonanie s určitou osobou ako účastníkom konania v zmysle § 62 ods. 1 písm. c) správneho poriadku, potom momentom zistenia tohto dôvodu obnovy je v zásade deň, kedy daná osoba zistila, že prebieha správne konanie, v ktorom jej má patriť postavenie účastníka konania.“
+- *NS SR* [7Asan/1/2018](https://obcan.justice.sk/content/public/item/197a7040-9376-4fd7-bcde-28a1f8da90ef) — 29. 5. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Asan-1-2018.md)
+  > „Žalobca už tým, že v návrhu na obnovu konania neuviedol skutočnosti preukazujúce včasnosť podania návrhu, nesplnil zákonnú podmienku pre podanie návrhu na obnovu konania v zmysle § 63 ods. 2 správneho poriadku.“
+  >
+  > „Pokiaľ žalobca ako dôvod obnovy pôvodného konania označil dôvody ustanovené v § 62 ods. 1 písm. c/, e/ správneho poriadku, bolo jeho povinnosťou tieto dôvody konkrétne uviesť v návrhu, čo však v návrhu na obnovu konania žalobca neuviedol.“
+
 ### § 64
 
 **Znenie predpisu:**
@@ -387,6 +426,13 @@ Ide o rozhodnutia, ktorými sa účastníkovi **dal súhlas na občianskoprávny
 Rovnaké obmedzenie platí pre obnovu konania (§ 62 ods. 3). Ak účastník dobromyseľný nebol, napríklad rozhodnutie dosiahol klamom, zákaz sa neuplatní.
 
 Príklad: Na základe správneho súhlasu účastník uzavrel zmluvu. Ak neskôr vyjde najavo, že súhlas bol udelený nezákonne, ale účastník o tom nevedel ani vedieť nemohol, súhlas nemožno mimo odvolacieho konania zrušiť.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžk/26/2017](https://obcan.justice.sk/content/public/item/b2aa66b0-960b-4e04-83b4-b514d41dfb0b) — 28. 3. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžk-26-2017.md)
+  > „Vo vzťahu ku kasačnej námietke dobromyseľnosti nadobudnutých práv zo strany žalobkyne poukazom na § 67 Správneho poriadku kasačný súd udáva, že v danom prípade nejde o prípad kedy bol pôvodne“
+  >
+  > „daný súhlas na občianskoprávny alebo pracovnoprávny úkon, alebo ktorým sa rozhodlo vo veci osobného stavu a preto aj táto námietka je bezpredmetná.“
 
 ### § 68
 

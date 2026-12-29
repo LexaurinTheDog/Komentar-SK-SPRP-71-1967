@@ -97,6 +97,13 @@ Odsek 2 vyjadruje **zásadu rovnosti účastníkov**: všetci majú rovnaké pro
 
 Príklad: Osobitný zákon priznáva určitej osobe postavenie účastníka len v časti konania o povolení, ktorá sa týka podmienok ochrany životného prostredia. Táto osoba sa môže vyjadriť k podkladom k tejto časti a odvolať sa proti výroku, ktorý sa jej týka, nemôže však uplatňovať práva v ostatných častiach konania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžhuv/4/2012](https://obcan.justice.sk/content/public/item/2c652879-815f-4075-a43f-785575917440) — 30. 9. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžhuv-4-2012.md)
+  > „V súvislosti s namietnutým porušením zásady rovnosti vyjadrenej v § 4 ods. 2 správneho poriadku a s následným záverom krajského súdu o jej neporušení, najvyšší súd dáva do pozornosti, že všeobecná procesná rovnosť zakotvená v čl. 47 Ústavy Slovenskej republiky (ďalej len „ústava“), obdobne aj v čl. 37 Listiny základných práv a slobôd, v zmysle ktorej právnej úpravy ľudia sú slobodní a rovní v dôstojnosti i v právach, sa prejavuje vytváraním rovnakých procesných podmienok a rovnakého procesného postavenia subjektov.“
+- *NSS SR* [1Svk/30/2022](https://obcan.justice.sk/content/public/item/4565d7ad-9245-4abb-bd74-7dbe07bdf57e) — 23. 6. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-30-2022.md)
+  > „Doručovanie oznámení o začatí územného konania zúčastneným osobám inak ako ostatným účastníkom by bolo v rozpore s § 4 ods. 2 Správneho poriadku, tak ako to uviedol krajský súd a kasačný súd sa s uvedeným záverom stotožňuje.“
+
 #### Druhá časť — SPRÁVNE ORGÁNY, ÚČASTNÍCI KONANIA A ZÚČASTNENÉ OSOBY
 
 #### Oddiel 1 — Príslušnosť
@@ -112,6 +119,13 @@ Ustanovenie § 5 upravuje **vecnú príslušnosť**, teda určenie druhu správn
 Druhá časť vety obsahuje **zbytkové pravidlo**: ak osobitný zákon neurčuje, ktorý orgán je vecne príslušný, rozhoduje obec. Ide o subsidiárnu príslušnosť, ktorá má zabrániť tomu, aby vec zostala bez príslušného orgánu. Uplatní sa len vtedy, ak je zrejmé, že ide o rozhodovanie v oblasti verejnej správy podľa § 1, no osobitný zákon nešpecifikuje rozhodujúci orgán.
 
 Vecnú príslušnosť skúma správny orgán z úradnej povinnosti počas celého konania. Ak nie je príslušný, podanie bezodkladne postúpi príslušnému orgánu podľa § 20. Rozhodnutie vydané vecne nepríslušným orgánom je vadné a môže byť zrušené v odvolacom konaní (§ 59) alebo mimo neho (§ 65). Vnútornú príslušnosť v rámci členeného orgánu upravuje § 6 a miestnu príslušnosť § 7.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžo/26/2014](https://www.nsud.sk/data/att/f06/615941.cdb9c5.pdf) — 25. 5. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-26-2014.md)
+  > „Výnimky z pravidiel pre určenie príslušnosti správneho orgánu môže ustanoviť iba správny poriadok (napr. § 8 alebo 50 správneho poriadku) alebo osobitný zákon (napr. § 123 stavebného zákona).“
+  >
+  > „Z uvedeného vyplýva, že vecná príslušnosť určuje, ktorý typ (kategória) správneho orgánu koná a rozhoduje vo veci v prvom stupni. Správny poriadok nemá konkrétne ustanovenie o určení vecnej príslušnosti, ale odkazuje iba na osobitné zákony upravujúce jednotlivé úseky štátnej správy. Najvyšší súd Slovenskej republiky zdôrazňuje, že rozhodnutie v zmysle § 46 správneho poriadku môže vydať iba orgán, ktorý je na to príslušný.“
 
 ### § 6
 
@@ -191,6 +205,19 @@ Postup pri vylúčení upravujú § 10 až § 12; pre členov komisie sa dôvody
 
 Príklad: Referentka stavebného úradu má rozhodnúť o žiadosti svojho švagra. Bez ohľadu na to, či by rozhodla objektívne, je daná pochybnosť o jej nepredpojatosti a musí sa postupovať podľa § 11.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžk/8/2017](https://obcan.justice.sk/content/public/item/ad33d1bd-4566-447c-9eb9-c8996d4fe36b) — 30. 5. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžk-8-2017.md)
+  > „Záujem na objektivite a nestrannosti počas konania aj pri rozhodovaní vyžaduje, aby sa na týchto procesoch nezúčastňovali zamestnanci alebo členovia správneho orgánu, u ktorých možno predpokladať zaujatosť. Pojem zaujatosť správny poriadok nedefinuje. Na riešenie situácií, keď možno predpokladať zaujatosť zamestnancov správneho orgánu, sa vzťahuje inštitút vylúčenia.“
+  >
+  > „Správny orgán tu existenciu dôvodov zaujatosti skúma. Môže dospieť k záveru, že tieto dôvody neexistujú a námietku zaujatosti zamietne. Ak však takýto dôvod zistí, je povinný rozhodnúť o vylúčení zamestnanca. Namietať zaujatosť zamestnanca správneho orgánu majú povinnosť účastníci správneho konania (§ 10 Správneho poriadku), ako aj zamestnanec správneho orgánu sám (§ 11 ods. 1 správneho poriadku), len čo sa o skutočnostiach nasvedčujúcich jeho vylúčenie dozvedia.“
+- *NSS SR* [5Sžk/27/2020](https://obcan.justice.sk/content/public/item/30795cf6-1fc7-479e-9ec9-ac25dac262e7) — 9. 2. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-5Sžk-27-2020.md)
+  > „Podstata inštitútu vylúčenia zamestnanca spočíva v naplnení požiadavky dosiahnuť v rámci prejednávania a rozhodovania konkrétnej veci konkrétnym zamestnancom čo najvyššiu mieru objektivity pri naplnení zásady rozhodovania výlučne iba vo verejnom záujme.“
+  >
+  > „Na základe uvedeného je možné konštatovať, že takéto dôvody nemusia byť jednoznačne preukázané a dokázané, ale stačí, ak nastanú pochybnosti. Za daných okolností je preto existenciu pochybností vždy potrebné vykladať tak, aby to bolo v prospech účastníka konania, resp. ochrany jeho práv a právom chránených záujmov.“
+- *NS SR* [5Sžo/63/2016](https://obcan.justice.sk/content/public/item/34b34fd3-fd0c-4391-b5e2-2870454a8fd3) — 29. 1. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-63-2016.md)
+  > „Výklad tohto ust. tak, aby zodpovedal účelu a zmyslu správneho konania, kedy je potrebné skúmať, či rozhodnutie vydané vylúčeným orgánom mohlo mať podstatný vplyv sa opätovne môže týkať len prípadu fakultatívneho vylúčenia zamestnanca, keďže v prípade dôvodu v zmysle § 9 ods. 2 správneho poriadku a to, že v prvom, ako aj druhom stupni rozhodol ten istý zamestnanec a teda nebola zachovaná dvojinštančnosť konania, je tento dôvod daný a rovnako je splnená aj podmienka, že náprava nemohla byť uskutočnená v odvolacom konaní.“
+
 ### § 10
 
 **Znenie predpisu:**
@@ -230,6 +257,19 @@ Ustanovenie § 12 upravuje **rozhodovanie o vylúčení** zamestnanca správneho
 Podľa odseku 1 rozhoduje orgán, ktorému boli dôvody vylúčenia oznámené podľa § 11 ods. 1, teda najbližšie nadriadený vedúci, a pri vedúcom správneho orgánu vedúci nadriadeného orgánu. Ak rozhodne, že zamestnanec je vylúčený, musí zároveň urobiť opatrenie na zabezpečenie riadneho pokračovania konania, typicky pridelením veci inému zamestnancovi. Ak by v celom orgáne nebol nikto, kto by mohol nestranne konať, prichádza do úvahy riešenie na úrovni nadriadeného orgánu.
 
 Odsek 2 vylučuje **samostatné odvolanie** proti rozhodnutiu o vylúčeniu. Ide o procesné rozhodnutie, ktoré nemá samostatne podliehať opravnému prostriedku, aby sa konanie nepredlžovalo. Účastník však nie je bez ochrany: vadu spočívajúcu v tom, že vo veci rozhodoval vylúčený zamestnanec, alebo v nesprávnom vylúčení môže namietať v odvolaní proti rozhodnutiu vo veci samej (§ 53, § 59). Odsek 2 sa podľa § 13 ods. 3 použije obdobne aj pre členov komisie.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Svk/5/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 25. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-3Svk-5-2025.md)
+  > „Rozhodnutie o nevylúčení zamestnanca orgánu verejnej správy na podklade vznesenej námietky zaujatosti podľa § 12 ods. 1 Správneho poriadku je nesporne rozhodnutím procesným.“
+  >
+  > „V rámci správneho súdnictva sa preto skutočnosť, či vo veci bolo rozhodované nezaujatým a nestranným zamestnancom orgánu verejnej správy preskúmava (až) v rámci prieskumu zákonnosti meritórneho, resp. konečného rozhodnutia.“
+- *NSS SR* [1Sžk/36/2021](https://obcan.justice.sk/content/public/item/38fd13b4-5643-4bbb-b0a6-8b1b717dfe54) — 30. 3. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-1Sžk-36-2021.md)
+  > „Rozhodnutie o námietke zaujatosti priamo v meritórnom rozhodnutí alebo nerozhodnutie o tejto námietke môže predstavovať vadu procesného postupu správneho orgánu s dopadom na zákonnosť rozhodnutia vo veci samej (rozhodnutia Najvyššieho správneho súdu Českej republiky sp. zn. 7As 281/2016 zo dňa 16. októbra 2017, sp. zn. 7 As 158/2014 zo dňa 13. februára 2015).“
+  >
+  > „Na druhej strane treba zohľadniť, že § 12 ods. 2 Správneho poriadku predpokladá, že námietky proti postupu a rozhodnutiu o (ne)vylúčení zamestnanca môže účastník konania predložiť len spolu s odvolaním proti rozhodnutiu vo veci samej, resp. nemôže ich predložiť samostatne.“
+- *NSS SR* [6Svk/39/2022](https://obcan.justice.sk/content/public/item/8ee291e1-23fa-4c38-8127-3f31a1f0c6da) — 29. 10. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Svk-39-2022.md)
+  > „Kasačný súd tiež súhlasí so sťažovateľom, že mu podľa zákona nepatrilo rozhodnúť o námietke zaujatosti, ako ho viazal správny súd, ale v zmysle § 12 ods. 1 správneho poriadku je úlohou príslušného správneho orgánu riadne sa vysporiadať s námietkou predpojatosti, tu išlo o Mesto Martin ako prvostupňový orgán.“
 
 ### § 13
 
@@ -350,3 +390,12 @@ Odsek 3 upravuje **formu plnomocenstva**: písomné plnomocenstvo alebo plnomoce
 Odsek 4 rieši **spoločné podanie** viacerých účastníkov. Títo si zvolia spoločného splnomocnenca pre doručovanie; ak tak neurobia, určí ho správny orgán. Proti určeniu spoločného splnomocnenca nemožno podať odvolanie. Ide o procesné zjednodušenie, ktoré nebráni jednotlivým účastníkom vykonávať ostatné procesné práva samostatne.
 
 Príklad: Desať vlastníkov bytov podá spoločne návrh. Ak si nezvolia spoločného splnomocnenca, správny orgán určí jedného z nich a písomnosti doručuje jemu; ostatní sa nemôžu proti tomuto určeniu odvolať.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [10Sžr/152/2016](https://www.nsud.sk/data/att/d1c/568058.6025f8.pdf) — 23. 8. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Sžr-152-2016.md)
+  > „Ustanovenie § 17 ods. 3 zákona č. 71/1967 Zb. nespája vznik oprávnenia na zastupovanie s udelením písomného plnomocenstva, určuje iba to, že splnomocnenie treba „preukázať“ písomným plnomocenstvom alebo plnomocenstvom vyhláseným do zápisnice.“
+  >
+  > „Plnomocenstvo má iba deklaratórnu povahu. To, že neexistuje v písomnej podobe, neznamená, že vzťah zastúpenia neexistuje. Preukázané až následne neznamená, že zastupovanie v rozhodnej dobe neexistovalo. Správny poriadok neurčuje ani to, že písomné plnomocenstvo je potrebné „vopred“ predložiť správnemu orgánu.“
+- *NSS SR* [8Sžhk/2/2021](https://www.nssud.sk/rozhodovacia-cinnost/) — 28. 2. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Sžhk-2-2021.md)
+  > „Kasačný súd zastáva názor, stotožňujúc sa so sťažovateľom, že je potrebné rozlišovať medzi dohodou o plnomocenstve (§ 23 a § 31 a nasl. Občianskeho zákonníka) a preukazovaním tejto dohody (§ 17 ods. 3 Správneho poriadku).“
