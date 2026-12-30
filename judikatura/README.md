@@ -1,6 +1,6 @@
 # Judikatúra citovaná v komentári (SPRP-71-1967)
 
-Tento priečinok obsahuje rozhodnutia citované v komentári — 106 rozhodnutí, 112 citácií pri 62 z 85 komentovaných ustanovení.
+Tento priečinok obsahuje rozhodnutia citované v komentári — 106 rozhodnutí, 114 citácií pri 64 z 85 komentovaných ustanovení.
 
 **Metóda:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
 
@@ -16,7 +16,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 106 rozhodnutí
 | NS SR | [1Sžk/24/2018](NS-SR-1Sžk-24-2018.md) | 26. 2. 2019 | rozsudok | § 56 | [NS-SR-1Sžk-24-2018.md](NS-SR-1Sžk-24-2018.md) |
 | NS SR | [2Sžk/21/2017](NS-SR-2Sžk-21-2017.md) | 28. 5. 2020 | rozsudok | § 60 | [NS-SR-2Sžk-21-2017.md](NS-SR-2Sžk-21-2017.md) |
 | NS SR | [3Sžk/8/2017](NS-SR-3Sžk-8-2017.md) | 30. 5. 2018 | rozsudok | § 9 | [NS-SR-3Sžk-8-2017.md](NS-SR-3Sžk-8-2017.md) |
-| NS SR | [3Sžo/303/2015](NS-SR-3Sžo-303-2015.md) | 24. 5. 2017 | rozsudok | § 72 | [NS-SR-3Sžo-303-2015.md](NS-SR-3Sžo-303-2015.md) |
+| NS SR | [3Sžo/303/2015](NS-SR-3Sžo-303-2015.md) | 24. 5. 2017 | rozsudok | § 72; § 77 | [NS-SR-3Sžo-303-2015.md](NS-SR-3Sžo-303-2015.md) |
 | NS SR | [3Sžo/6/2014](NS-SR-3Sžo-6-2014.md) | 23. 11. 2015 | rozsudok | § 16 | [NS-SR-3Sžo-6-2014.md](NS-SR-3Sžo-6-2014.md) |
 | NS SR | [3Sžo/99/2014](NS-SR-3Sžo-99-2014.md) | 6. 10. 2015 | rozsudok | § 39 | [NS-SR-3Sžo-99-2014.md](NS-SR-3Sžo-99-2014.md) |
 | NS SR | [4Asan/27/2019](NS-SR-4Asan-27-2019.md) | 13. 1. 2021 | rozsudok | § 38 | [NS-SR-4Asan-27-2019.md](NS-SR-4Asan-27-2019.md) |
@@ -26,7 +26,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 106 rozhodnutí
 | NS SR | [5MCdo/2/2013](NS-SR-5MCdo-2-2013.md) | 10. 6. 2014 | uznesenie | § 71 | [NS-SR-5MCdo-2-2013.md](NS-SR-5MCdo-2-2013.md) |
 | NS SR | [5Sžfk/9/2019](NS-SR-5Sžfk-9-2019.md) | 5. 5. 2020 | rozsudok | § 60 | [NS-SR-5Sžfk-9-2019.md](NS-SR-5Sžfk-9-2019.md) |
 | NS SR | [5Sžhuv/4/2012](NS-SR-5Sžhuv-4-2012.md) | 30. 9. 2013 | rozsudok | § 4 | [NS-SR-5Sžhuv-4-2012.md](NS-SR-5Sžhuv-4-2012.md) |
-| NS SR | [5Sžo/26/2014](NS-SR-5Sžo-26-2014.md) | 25. 5. 2015 | rozsudok | § 5 | [NS-SR-5Sžo-26-2014.md](NS-SR-5Sžo-26-2014.md) |
+| NS SR | [5Sžo/26/2014](NS-SR-5Sžo-26-2014.md) | 25. 5. 2015 | rozsudok | § 5; § 8 | [NS-SR-5Sžo-26-2014.md](NS-SR-5Sžo-26-2014.md) |
 | NS SR | [5Sžo/40/2016](NS-SR-5Sžo-40-2016.md) | 13. 9. 2016 | uznesenie | § 51 | [NS-SR-5Sžo-40-2016.md](NS-SR-5Sžo-40-2016.md) |
 | NS SR | [5Sžo/63/2016](NS-SR-5Sžo-63-2016.md) | 29. 1. 2018 | rozsudok | § 9 | [NS-SR-5Sžo-63-2016.md](NS-SR-5Sžo-63-2016.md) |
 | NS SR | [6Asan/2/2016](NS-SR-6Asan-2-2016.md) | 13. 12. 2017 | rozsudok | § 21 | [NS-SR-6Asan-2-2016.md](NS-SR-6Asan-2-2016.md) |
@@ -113,6 +113,4 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 106 rozhodnutí
 | NSS SR | [8Svk/25/2025](NSS-SR-8Svk-25-2025.md) | 18. 12. 2025 | rozsudok | § 3 | [NSS-SR-8Svk-25-2025.md](NSS-SR-8Svk-25-2025.md) |
 | NSS SR | [8Sžhk/2/2021](NSS-SR-8Sžhk-2-2021.md) | 28. 2. 2023 | rozsudok | § 17 | [NSS-SR-8Sžhk-2-2021.md](NSS-SR-8Sžhk-2-2021.md) |
 
-**Ustanovenia bez judikatúry z miestnych zdrojov (15):** § 7, § 10, § 13, § 15, § 37, § 42, § 44, § 52, § 55, § 66, § 68, § 73, § 74, § 83, § 85
-
-Ďalších 8 ustanovení s kandidátmi v miestnom indexe bude preskúmaných v ďalšom kole.
+**Ustanovenia bez judikatúry z miestnych zdrojov (21):** § 7, § 10, § 13, § 15, § 37, § 42, § 44, § 52, § 55, § 66, § 68, § 73, § 74, § 75, § 79, § 80, § 81, § 82, § 83, § 84, § 85

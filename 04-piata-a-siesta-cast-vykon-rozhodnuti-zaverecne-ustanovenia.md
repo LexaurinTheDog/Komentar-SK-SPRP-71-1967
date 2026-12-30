@@ -170,6 +170,13 @@ Odsek 2 ustanovuje, že výkon sa uskutočňuje **na základe exekučného prík
 
 Príklad: Povinný dlhuje 200 eur a má stály príjem. Predaj jeho nehnuteľnosti by bol neprimeraný; orgán zvolí zrážky zo mzdy alebo prikázanie pohľadávky z účtu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžo/303/2015](https://obcan.justice.sk/content/public/item/dfd2aaf7-bc6d-4f11-876b-c7305b9ca61c) — 24. 5. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžo-303-2015.md)
+  > „Na priestupkové konanie, ako osobitný druh správneho konania, sa subsidiárne vzťahuje správny poriadok. To znamená, že na výkon rozhodnutia o uložení pokuty za priestupok v priestupkovom konaní, o náhrade trov priestupkového konania a o spôsobe vymáhania plnení sa vzťahujú ustanovenia v § 71 až 80 správneho poriadku, nakoľko zákon o priestupkoch v § 88 a nasl. upravuje iba niekoľko špecifických ustanovení.“
+  >
+  > „Preto tvrdenie, ktorým v úvode svojho odvolania žalobca namietal postup orgánov Policajného zboru Slovenskej republiky, ktoré sa nesnažili vymáhať pokutu na základe zákona o cestnej premávke vlastnými prostriedkami nemá pre rozhodovanie význam, keďže jedinými spôsobmi umožňujúcimi správny výkon rozhodnutia sú možnosti podľa správneho poriadku.“
+
 #### Oddiel 2 — Vymáhanie peňažných plnení
 
 ### § 78

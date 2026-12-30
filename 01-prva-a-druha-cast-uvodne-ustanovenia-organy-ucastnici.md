@@ -190,6 +190,11 @@ Ustanovenie je formulované ako možnosť („môže"), správny orgán teda nie
 
 Príklad: Účastník s trvalým pobytom v Prešove dlhodobo pracuje v Nitre a požiada, aby jeho vec vybavil orgán v Nitre. Ak súhlasí aj nitriansky orgán a v konaní nie sú ďalší účastníci, prešovský orgán môže vec postúpiť.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžo/26/2014](https://www.nsud.sk/data/att/f06/615941.cdb9c5.pdf) — 25. 5. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-26-2014.md)
+  > „Právne pravidlá, pomocou ktorých možno určiť, ktorý orgán z množiny správnych orgánov je príslušný vo veci konať a rozhodovať, ustanovuje správny poriadok, prípadne aj osobitné zákony. Takéto postavenie má iba orgán, u ktorého je splnená podmienka vecnej, miestnej a funkčnej príslušnosti. Uvedené pravidlá majú kogentný charakter. To znamená, že sú záväzné tak pre správne orgány, ako aj pre účastníkov konania. Vecne príslušný správny orgán nemôže postúpiť vec na konanie alebo rozhodnutie správnemu orgánu iného druhu, alebo nižšieho či vyššieho stupňa. Výnimky z pravidiel pre určenie príslušnosti správneho orgánu môže ustanoviť iba správny poriadok (napr. § 8 alebo 50 správneho poriadku) alebo osobitný zákon (napr. § 123 stavebného zákona).“
+
 #### Oddiel 2 — Vylúčenie zamestnancov alebo členov správneho orgánu
 
 ### § 9

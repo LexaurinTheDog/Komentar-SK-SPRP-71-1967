@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [71/1967 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/1967/71/)
 
-Vyťažených bolo 112 judikatúrnych téz z 106 miestnych rozhodnutí.
+Vyťažených bolo 114 judikatúrnych téz z 106 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -50,6 +50,11 @@ Vyťažených bolo 112 judikatúrnych téz z 106 miestnych rozhodnutí.
 
 - *NSS SR* [1Stk/2/2024](judikatura/NSS-SR-1Stk-2-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/1e63e082-11e4-4aaa-a5fe-914acabc246f)) — 25. 4. 2025, rozsudok, citovaná pasáž
   > „Súčasne nemohlo dôjsť ani k porušeniu § 6 správneho poriadku, ako sa mylne domnieva sťažovateľ, pretože týmto je normovaná so súdenou vecou nesúvisiaca funkčná príslušnosť správneho orgánu v rámci jeho organizačnej štruktúry.“
+
+### [§ 8](01-prva-a-druha-cast-uvodne-ustanovenia-organy-ucastnici.md)
+
+- *NS SR* [5Sžo/26/2014](judikatura/NS-SR-5Sžo-26-2014.md) ([plný text](https://www.nsud.sk/data/att/f06/615941.cdb9c5.pdf)) — 25. 5. 2015, rozsudok, citovaná pasáž
+  > „Právne pravidlá, pomocou ktorých možno určiť, ktorý orgán z množiny správnych orgánov je príslušný vo veci konať a rozhodovať, ustanovuje správny poriadok, prípadne aj osobitné zákony. Takéto postavenie má iba orgán, u ktorého je splnená podmienka vecnej, miestnej a funkčnej príslušnosti. Uvedené pravidlá majú kogentný charakter. To znamená, že sú záväzné tak pre správne orgány, ako aj pre účastníkov konania. Vecne príslušný správny orgán nemôže postúpiť vec na konanie alebo rozhodnutie správnemu orgánu iného druhu, alebo nižšieho či vyššieho stupňa. Výnimky z pravidiel pre určenie príslušnosti správneho orgánu môže ustanoviť iba správny poriadok (napr. § 8 alebo 50 správneho poriadku) alebo osobitný zákon (napr. § 123 stavebného zákona).“
 
 ### [§ 9](01-prva-a-druha-cast-uvodne-ustanovenia-organy-ucastnici.md)
 
@@ -512,6 +517,13 @@ Vyťažených bolo 112 judikatúrnych téz z 106 miestnych rozhodnutí.
   > „Kasačný súd upozorňuje, že proti exekučnému príkazu možno podať námietky podľa § 76 ods. 1 Správneho poriadku, ktoré treba považovať za riadny opravný prostriedok v zmysle § 7 písm. a) SSP, preto pri nevyužití námietok je treba považovať exekučný príkaz za vylúčený zo súdneho prieskumu.“
   >
   > „Keďže námietky sú osobitným opravným prostriedkom odlišným od odvolania, neaplikuje sa pri rozhodovaní o nich ani ustanovenie § 59 ods. 1 Správneho poriadku o prieskume napadnutého rozhodnutia v celom rozsahu. Preto žalovaný 1/ nemal pri rozhodovaní o námietkach povinnosť preskúmavať celé konanie a napadnuté rozhodnutie, bol viazaný námietkami a súdny prieskum preskúmavaného rozhodnutia sa tak má obmedziť iba na to, či sa riadne a zákonne žalovaný 1/ vysporiadal s podanými námietkami.“
+
+### [§ 77](04-piata-a-siesta-cast-vykon-rozhodnuti-zaverecne-ustanovenia.md)
+
+- *NS SR* [3Sžo/303/2015](judikatura/NS-SR-3Sžo-303-2015.md) ([plný text](https://obcan.justice.sk/content/public/item/dfd2aaf7-bc6d-4f11-876b-c7305b9ca61c)) — 24. 5. 2017, rozsudok, citovaná pasáž
+  > „Na priestupkové konanie, ako osobitný druh správneho konania, sa subsidiárne vzťahuje správny poriadok. To znamená, že na výkon rozhodnutia o uložení pokuty za priestupok v priestupkovom konaní, o náhrade trov priestupkového konania a o spôsobe vymáhania plnení sa vzťahujú ustanovenia v § 71 až 80 správneho poriadku, nakoľko zákon o priestupkoch v § 88 a nasl. upravuje iba niekoľko špecifických ustanovení.“
+  >
+  > „Preto tvrdenie, ktorým v úvode svojho odvolania žalobca namietal postup orgánov Policajného zboru Slovenskej republiky, ktoré sa nesnažili vymáhať pokutu na základe zákona o cestnej premávke vlastnými prostriedkami nemá pre rozhodovanie význam, keďže jedinými spôsobmi umožňujúcimi správny výkon rozhodnutia sú možnosti podľa správneho poriadku.“
 
 ### [§ 78](04-piata-a-siesta-cast-vykon-rozhodnuti-zaverecne-ustanovenia.md)
 
