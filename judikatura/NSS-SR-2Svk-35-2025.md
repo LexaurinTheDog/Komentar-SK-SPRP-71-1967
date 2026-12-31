@@ -26,3 +26,7 @@
 ## Citované v komentári
 
 - § 14 — [01-prva-a-druha-cast-uvodne-ustanovenia-organy-ucastnici.md](../01-prva-a-druha-cast-uvodne-ustanovenia-organy-ucastnici.md)
+
+## Význam pre [§ 14](../01-prva-a-druha-cast-uvodne-ustanovenia-organy-ucastnici.md#jud-sk-14-4608402)
+
+**Predčasné vylúčenie susediek.** Žiadosť o vstup do konania podľa kasačného súdu sama nezaložila prezumpciu účastníctva podľa § 14 ods. 1. Napriek tomu kasačnú sťažnosť zamietol. Úrad vylúčil žalobkyne z konania o zmene v užívaní stavby skôr, ako ustálil, ktoré stavebné úpravy si vyžadujú dodatočné povolenie. Účasť mal znovu posúdiť podľa § 59 vtedajšieho stavebného zákona so zreteľom na rozsah úprav, budúci účel objektu a námietky žalobkýň. Súd tým nerozhodol, že žalobkyne musia byť účastníčkami (body 23 až 29).

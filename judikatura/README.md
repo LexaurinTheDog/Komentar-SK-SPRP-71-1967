@@ -1,11 +1,13 @@
 # Judikatúra citovaná v komentári (SPRP-71-1967)
 
-Tento priečinok obsahuje rozhodnutia citované v komentári — 106 rozhodnutí, 114 citácií pri 64 z 85 komentovaných ustanovení.
+Tento priečinok obsahuje rozhodnutia citované v komentári — 108 rozhodnutí, 116 citácií pri 64 z 85 komentovaných ustanovení.
 
 **Metóda:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
 
 | Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
 |---|---|---|---|---|---|
+| NS SR | [8Sžp/20/2012](NS-SR-8Sžp-20-2012.md) | 13. 12. 2012 | uznesenie | § 14 | [NS-SR-8Sžp-20-2012.md](NS-SR-8Sžp-20-2012.md) |
+| NS SR | [10Sžo/57/2016](NS-SR-10Sžo-57-2016.md) | 31. 5. 2017 | rozsudok | § 14 | [NS-SR-10Sžo-57-2016.md](NS-SR-10Sžo-57-2016.md) |
 | NS SR | [10SZa/11/2015](NS-SR-10SZa-11-2015.md) | 18. 9. 2015 | rozsudok | § 16 | [NS-SR-10SZa-11-2015.md](NS-SR-10SZa-11-2015.md) |
 | NS SR | [10Sžr/152/2016](NS-SR-10Sžr-152-2016.md) | 23. 8. 2017 | rozsudok | § 17 | [NS-SR-10Sžr-152-2016.md](NS-SR-10Sžr-152-2016.md) |
 | NS SR | [10Sžsk/4/2019](NS-SR-10Sžsk-4-2019.md) | 27. 10. 2020 | uznesenie | § 54; § 27 | [NS-SR-10Sžsk-4-2019.md](NS-SR-10Sžsk-4-2019.md) |

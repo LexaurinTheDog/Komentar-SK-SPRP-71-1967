@@ -33,6 +33,10 @@ Príklad: Profesijná komora rozhoduje o zápise žiadateľa do zoznamu svojich 
 
 #### Oddiel 2 — Základné pravidlá konania
 
+**Vnútorné pravidlá programu pomoci a pôsobnosť správneho poriadku.** Najvyšší súd pri preskúmaní oznámenia o nezaradení do programu podpory a ochrany obetí obchodovania s ľuďmi odlíšil interné nariadenie ministra od osobitného zákona podľa ods. 1. Výpočet subjektov zabezpečujúcich program upravoval ich úlohy. Voči osobám mimo organizačnej pôsobnosti nariadenia nevylučoval uplatnenie správneho poriadku.
+
+*NS SR, uznesenie zo dňa 25. 5. 2016, [10Sža/4/2016](https://obcan.justice.sk/content/public/item/c5d14a30-a5c5-4929-84bf-cf7c375c4c06), ECLI:SK:NSSR:2016:1014201277.1.*
+
 ### § 3
 
 **Znenie predpisu:**
@@ -80,6 +84,10 @@ Príklad: Stavebný úrad v dvoch susedných a skutkovo zhodných veciach rozhod
   >
   > „Naopak, išlo o postup procesne predčasný. Bolo povinnosťou sťažovateľa identifikovať predmetné nezrovnalosti v jemu dostupných informáciách, v rámci ktorých vykonáva svoju právomoc.“
   *Poznámka:* Vec sa týkala zápisu zmeny údajov v registri neziskových organizácií (§ 11 ods. 6 zákona o neziskových organizáciách v znení účinnom do 31. októbra 2021).
+
+**Súčinnosť pri inšpekcii práce.** V bode 60 súd odmietol námietku založenú na tom, že inšpektorát neposkytol návod na vedenie evidencie pracovného času. Voľba konkrétneho spôsobu nápravy patrila zamestnávateľovi, ktorý navyše mohol využiť bezplatné poradenstvo.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 3. 2. 2022, [24S/57/2020](https://obcan.justice.sk/content/public/item/ab94c648-5fa4-4adf-9f4a-31077d69d4f0), ECLI:SK:KSBB:2022:6020200155.2.*
 
 ### § 4
 
@@ -333,6 +341,34 @@ Príklad: V konaní o povolení prevádzky je hlavným účastníkom žiadateľ.
   >
   > „Kasačnému súdu na tomto mieste prináleží korigovať záver správneho súdu o tom, že žiadosťou o vstup žalobkýň do predmetného konania došlo k prezumpcii ich účastníctva v konaní v zmysle § 14 ods. 1 Správneho poriadku. Takýto čiastkový záver je z vyššie opísaných dôvodov nesprávny.“
   *Poznámka:* Rozhodnutie sa týka okruhu účastníkov podľa zákona č. 50/1976 Zb. (stavebný zákon), ktorý bol od 1. apríla 2025 nahradený zákonom č. 25/2025 Z. z.
+
+**Účastníctvo suseda podľa osobitného predpisu (§ 14 ods. 2).** V konaniach podľa zákona č. 50/1976 Zb. súdy odlišovali dve otázky. Ktorý okruh účastníkov zodpovedá skutočnému predmetu konania? Ako môže povolená stavba zasiahnuť do práv konkrétneho suseda?
+
+<a name="jud-sk-14-528636"></a>
+
+**Prístup cez pozemky žalobkyne.** Na pozemok budúceho ubytovacieho zariadenia sa dalo vstúpiť len cez pozemky v bezpodielovom spoluvlastníctve žalobkyne. Súd prihliadol aj na očakávaný pohyb osôb a potrebu parkovania. Možnosť zásahu do vlastníckeho práva tak mala konkrétny podklad. Najvyšší súd zrušil uznesenie krajského súdu a vec mu vrátil. Krajský súd mal uložiť žalovanému, aby žalobkyni doručil napadnuté rozhodnutie. Ide o výklad osobitnej úpravy, na ktorý nadviazali obe nasledujúce rozhodnutia.
+
+*NS SR, uznesenie [8Sžp/20/2012](https://obcan.justice.sk/content/public/item/0ad74de0-fdf4-4a84-9d95-824c63d5565c) z 13. 12. 2012, ECLI:SK:NSSR:2012:5011200445.1.* · [Karta rozhodnutia](judikatura/NS-SR-8Sžp-20-2012.md)
+
+> „Odvolací súd poznamenáva, že pre posúdenie či určitá fyzická alebo právnická osoba mala respektíve nemala byť účastníkom stavebného konania je potrebné skúmať, či uskutočnením stavby podľa podmienok stavebného povolenia existuje možnosť ovplyvnenia vlastníckych alebo iných práv k pozemkom a stavbám, nie je potrebné skúmať reálny faktický zásah do týchto práv.“
+
+<a name="jud-sk-14-2480255"></a>
+
+**Obmedzenia pri výstavbe.** Najvyšší súd výslovne spojil § 14 ods. 2 s § 59 ods. 1 písm. b) vtedajšieho stavebného zákona. Žalobkyňa opísala problémy s prístupom k obydliu počas prác. Z jej námietok však súd nevedel vyvodiť, ako by samotná stavba uskutočnená podľa povolenia mohla zasiahnuť do jej práv. Ani očakávané vyššie nároky na komunikácie a parkovanie samy osebe nestačili. Najvyšší súd zmenil rozsudok krajského súdu a žalobu zamietol.
+
+*NS SR, rozsudok [10Sžo/57/2016](https://obcan.justice.sk/content/public/item/4f4cfcfe-1c20-4363-9679-1962baf08f49) z 31. 5. 2017, ECLI:SK:NSSR:2017:6015201041.1.* · [Karta rozhodnutia](judikatura/NS-SR-10Sžo-57-2016.md)
+
+> „Účastníkom správneho konania (§ 14 ods. 2 Správneho poriadku) je aj ten, komu osobitný predpis takéto postavenie priznáva, napr. podľa § 59 ods. 1 písm. b/ stavebného zákona účastníkmi stavebného konania sú: osoby, ktoré majú vlastnícke a iné práva k pozemkom a stavbám na nich, vrátane susedných pozemkov a stavieb, ak vlastnícke alebo iné práva k týmto môžu byť stavebným povolením dotknuté.“
+
+<a name="jud-sk-14-4608402"></a>
+
+**Predčasné vylúčenie susediek.** Žiadosť o vstup do konania podľa kasačného súdu sama nezaložila prezumpciu účastníctva podľa § 14 ods. 1. Napriek tomu kasačnú sťažnosť zamietol. Úrad vylúčil žalobkyne z konania o zmene v užívaní stavby skôr, ako ustálil, ktoré stavebné úpravy si vyžadujú dodatočné povolenie. Účasť mal znovu posúdiť podľa § 59 vtedajšieho stavebného zákona so zreteľom na rozsah úprav, budúci účel objektu a námietky žalobkýň. Súd tým nerozhodol, že žalobkyne musia byť účastníčkami (body 23 až 29).
+
+*NSS SR, rozsudok [2Svk/35/2025](https://obcan.justice.sk/content/public/item/58124b29-b0b0-4072-b721-9255ac866a24) z 30. 1. 2026, ECLI:SK:NSSSR:2026:7020200090.1.* · [Karta rozhodnutia](judikatura/NSS-SR-2Svk-35-2025.md)
+
+**Účasť osoby, o ktorej zaradení do programu sa rozhodovalo.** Najvyšší súd vyvodil postavenie žalobkyne ako účastníčky zo subsidiárneho použitia ods. 1. Za rozhodujúci nepovažoval zoznam subjektov zabezpečujúcich program. Po overení tvrdenia o nedoručení mal krajský súd podľa vtedajšieho procesného predpisu uložiť správnemu orgánu povinnosť doručiť jej oznámenie o nezaradení.
+
+*NS SR, uznesenie zo dňa 25. 5. 2016, [10Sža/4/2016](https://obcan.justice.sk/content/public/item/c5d14a30-a5c5-4929-84bf-cf7c375c4c06), ECLI:SK:NSSR:2016:1014201277.1.*
 
 ### § 15
 

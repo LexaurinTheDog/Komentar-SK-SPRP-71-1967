@@ -159,6 +159,10 @@ Príklad: Ak rozhodnutie vydala inštitúcia, ktorej zákon zveril rozhodovanie 
 - *NSS SR* [7Sžsk/36/2021](https://obcan.justice.sk/content/public/item/6137970a-480b-417f-8bad-7be35d6f719b) — 25. 10. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Sžsk-36-2021.md)
   > „Kasačný súd sa teda v celom rozsahu stotožnil s právnym názorom správneho súdu, že lex specialis, ktorým je zákon č. 328/2002 Z. z. osobitným spôsobom určuje orgán, ktorý rozhoduje o odvolaniach v prípade, ak prvým stupňom bol Útvar sociálneho zabezpečenia ZVJS. Toto určenie v zákone č. 328/2002 Z. z. je potrebné aplikovať prednostne pred všeobecnou úpravou Správneho poriadku, v zmysle zásady „lex specialis derogat legi generali“.“
 
+**Určenie nadriadeného orgánu podľa vydaného rozhodnutia.** Pri preskúmaní mimo odvolacieho konania krajský súd vychádzal z toho, že rozhodnutie o trvalom vyňatí pozemkov vydal samotný obvodný lesný úrad. Za jeho priameho nadriadeného považoval ministerstvo. Od tejto otázky odlíšil, ktorý útvar mal pôvodne rozhodnúť v prvom stupni.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 22. 1. 2015, [1S/172/2014](https://obcan.justice.sk/content/public/item/f4aec5d6-61a5-4ad3-aea7-1ff6fab7ee40), ECLI:SK:KSBA:2015:1014201384.2.*
+
 ### § 59
 
 **Znenie predpisu:**
@@ -193,6 +197,10 @@ Príklad: Odvolací orgán zistí, že prvostupňový orgán nevypočul kľúčo
   > „Reformačný výrok odvolacieho orgánu sa stáva nezávislým od výroku rozhodnutia orgánu prvého stupňa, je novým vyriešením predmetu sporu, a to spôsobom, ako vo výroku svojho rozhodnutia uvedie odvolací orgán (konajúci vo vlastnom mene). Odvolací orgán teda zmenou rozhodnutia nahradzuje rozhodnutie prvostupňového správneho orgánu.“
   >
   > „I keď z gramatického výkladu § 59 ods. 2 Správneho poriadku priamo nevyplýva povinnosť odvolacieho správneho orgánu rozhodnúť osobitne o každom jednotlivom výroku prvostupňového rozhodnutia, logickým výkladom tohto ustanovenia je možné vyvodiť, že ak orgán rozhodujúci o rozklade napadnuté rozhodnutie nezmení ani nezruší, rozhodne o odvolaní tak, že ho zamietne a rozhodnutie potvrdí, pričom tento výklad je potrebný, v záujme jasnosti a zrozumiteľnosti výroku, použiť aj vo vzťahu k jednotlivým častiam výroku rozhodnutia napadnutého odvolania.“
+
+**Zrušenie bez náhrady pri rozhodovaní o rozklade.** V bodoch 54 až 57 kasačný súd porovnal výrok ministra s dôvodmi, ktoré minister vytýkal prvostupňovému rozhodnutiu. Z odôvodnenia nevyplývala nulita rozhodnutia. Vytýkané nedostatky podľa súdu mohli viesť k zrušeniu rozhodnutia a vráteniu veci ministerstvu na ďalšie konanie. Súd preto neakceptoval postup, ktorým minister rozhodnutie zrušil bez náhrady a zároveň vec čiastočne posúdil s konečnou platnosťou.
+
+*NS SR, rozsudok zo dňa 23. 11. 2017, [7Sžk/9/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=142082), ECLI:SK:NSSR:2017:1015200961.2.*
 
 ### § 60
 
@@ -410,6 +418,18 @@ Príklad: Nadriadený orgán zistí, že obec vydala povolenie, hoci zákon plat
   > „Pri hodnotení žalovaným namietaného nesprávneho výkladu ustanovenia § 4 ods. 3 písm. b/ zákona č. 180/2003 Z. z., ktoré ustanovenie sa podľa názoru správneho súdu vzťahuje aj na rozhodnutia vydané obcami na úseku stavebného poriadku, v dôsledku čoho okresný úrad v sídle kraja nie je oprávnený tieto rozhodnutia obcí preskúmavať mimo odvolacieho konania postupom podľa § 65 správneho poriadku, kasačný súd nezistil žiaden dôvod na to, aby sa odchýlil od logických argumentov a relevantných právnych záverov obsiahnutých v odôvodnení napadnutého rozsudku správneho súdu.“
   *Poznámka:* Záver sa viaže na § 4 ods. 3 zákona č. 180/2003 Z. z. a na úpravu stavebného poriadku v znení účinnom v rozhodnom období.
 
+**Nezákonnosť rozhodnutia a ochrana nadobudnutých práv.** Najvyšší súd uznal, že o vyňatí lesného pozemku rozhodol vecne nepríslušný orgán. Správne orgány však mali vysvetliť aj posúdenie dobrej viery účastníkov. Samotná snaha získať hospodársky prospech ju nevyvracala. Ďalšie dôvody uvedené až v súdnom konaní nemohli nahradiť odôvodnenie správneho rozhodnutia. Účastníci mali dostať možnosť reagovať na ne už v správnom konaní.
+
+*NS SR, rozsudok zo dňa 27. 7. 2016, [10Sžo/79/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=156325), ECLI:SK:NSSR:2016:1014201384.1.*
+
+**Nedostatočné odôvodnenie zásahu do práv z vyňatia pozemku.** V obdobnej veci najvyšší súd výslovne nadviazal na rozsudok 10Sžo/79/2015. Na rozdiel od krajského súdu považoval vysvetlenie dobrej viery pri nadobudnutí práv aj dôvodov ich odňatia za nedostatočné. Už táto vada odôvodňovala zrušenie správneho rozhodnutia. Najvyšší súd zmenil rozsudok krajského súdu bez posudzovania ďalších námietok, ktoré už nemohli ovplyvniť výsledok.
+
+*NS SR, rozsudok zo dňa 28. 3. 2018, [2Sžo/257/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=138628), ECLI:SK:NSSR:2018:1014201383.1.*
+
+**Voľba medzi zmenou a zrušením rozhodnutia.** V bodoch 50 a 51 kasačný súd pri preskúmaní rozhodnutia stavebného úradu rozlíšil prípady, keď rozhodnutie vôbec nemalo byť vydané a konanie treba zastaviť, a prípady, keď ďalšie dokazovanie účelnejšie vykoná nižší orgán. V oboch situáciách počítal so zrušením rozhodnutia. V ostatných prípadoch vychádzal zo zmeny rozhodnutia samotným preskúmavajúcim orgánom.
+
+*NS SR, rozsudok zo dňa 23. 11. 2017, [7Sžk/9/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=142082), ECLI:SK:NSSR:2017:1015200961.2.*
+
 ### § 66
 
 **Znenie predpisu:**
@@ -456,3 +476,7 @@ Odsek 1 ustanovuje **objektívnu prekluzívnu lehotu**: mimo odvolacieho konania
 Odsek 2 pripúšťa **odvolanie (rozklad)** proti rozhodnutiu, ktorým sa rozhodnutie mimo odvolacieho konania **zrušuje alebo mení**. Účastníci tak majú proti zásahu do právoplatného rozhodnutia plnú ochranu. Druhá veta ustanovuje, že ak orgán **oznámil začatie preskúmavania**, na preskúmanie a rozhodnutie o odvolaní sa trojročná lehota **nevzťahuje**. Rozhodujúce je teda, aby orgán začal preskúmavanie a oznámil to pred uplynutím troch rokov; samotné rozhodnutie môže byť vydané aj neskôr.
 
 Príklad: Rozhodnutie nadobudlo právoplatnosť 1. júna pred necelými tromi rokmi. Ak nadriadený orgán do 1. júna oznámi účastníkom začatie preskúmavania, môže rozhodnutie zrušiť aj po tomto dni a o odvolaní proti zrušeniu možno rozhodnúť bez ohľadu na trojročnú lehotu.
+
+**Rozklad proti zrušujúcemu rozhodnutiu ministerstva.** V bode 52 kasačný súd spojil prípustnosť rozkladu podľa ods. 2 s tým, že ministerstvo mimo odvolacieho konania zrušilo právoplatné rozhodnutie krajského stavebného úradu. Pri následnom rozhodovaní ministra vychádzal z primeraného použitia ustanovení o odvolaní vrátane pravidiel o spôsobe rozhodnutia.
+
+*NS SR, rozsudok zo dňa 23. 11. 2017, [7Sžk/9/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=142082), ECLI:SK:NSSR:2017:1015200961.2.*
