@@ -215,6 +215,10 @@ Príklad: Doručovateľ nezastihne adresáta, nechá mu oznámenie, pri druhom p
   >
   > „V súvislosti s poukazom na novšie ustálený právny názor kasačného súdu, podľa ktorého k aplikácii ustanovení náhradného doručenia môže dôjsť iba v prípade, že nedošlo k reálnemu doručeniu, považuje najvyšší správny súd právny názor vyslovený krajským súdom v napadnutom rozsudku za ústavne nekonformný.“
 
+**Historická úprava doručovania vo februári 2010.** Pri posudzovaní vykonateľnosti zákazu vedenia vozidiel Najvyšší súd preveril opakovaný pokus o doručenie, uloženie zásielky aj to, či sa adresát zdržiaval v mieste doručovania. Podľa vtedajšieho znenia odseku 2 citovaného v uznesení súd pri uložení 15. februára považoval za deň doručenia 18. február. Tento výpočet vychádza z trojdňovej lehoty. Znenie uvedené vyššie v komentári viaže účinok neprevzatia na deň vrátenia nedoručenej zásielky správnemu orgánu.
+
+*NS SR, uznesenie zo dňa 30. 5. 2017, [2Tdo/17/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=146239), ECLI:SK:NSSR:2017:3212010145.1.*
+
 ### § 25
 
 **Znenie predpisu:**
@@ -302,6 +306,10 @@ Príklad: Písomnosť vyvesená na úradnej tabuli 1. júna sa považuje za doru
   > „Doručenie verejnou vyhláškou sa uskutočňuje tak, že písomnosť sa vyvesí na úradnej tabuli správneho orgánu, ktorý má písomnosť doručiť. Po uplynutí lehoty určenej na vyvesenie správny orgán verejnú vyhlášku uloží do spisu. Z formálneho hľadiska verejná vyhláška opatrená úradným záznamom o dni, kedy bola vyvesená a sňatá, sa stáva súčasťou spisu o príslušnom konaní obdobne ako doručenka. Osobitné právne predpisy môžu upraviť dĺžku lehoty na vyvesenie verejnej vyhlášky odlišne.“
 
 #### Lehoty
+
+**Oznámenie pri pozemkových úpravách.** V bode 14 krajský súd spojil všeobecnú úpravu verejnej vyhlášky s osobitným spôsobom oznámenia rozhodnutia o schválení vykonania projektu. Námietku nedoručenia bližšie neurčeného rozhodnutia neuznal.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 30. 3. 2017, [12Co/206/2014](https://obcan.justice.sk/content/public/item/6c7d6054-48b8-4168-b7b8-a8affdb4697f), ECLI:SK:KSBB:2017:6311206194.1.*
 
 ### § 27
 
@@ -394,6 +402,10 @@ Príklad: V konaní o povolení je sporné vlastnícke právo žiadateľa, o kto
   > „Akceptovaním uvedeného postupu by v okolnostiach preskúmavaného prípadu dochádzalo priamo k nedôvodnému obchádzaniu povinnosti prerušenia konania podľa § 29 správneho poriadku.“
 - *NS SR* [7Sžk/6/2018](https://obcan.justice.sk/content/public/item/1fe12731-63ce-40f6-b115-cd0e21aac33a) — 20. 2. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžk-6-2018.md)
   > „V zmysle § 29 ods. 3 správneho poriadku proti tomuto rozhodnutiu nie je prípustný opravný prostriedok, o čom žalovaný správne v rozhodnutí žalobkyňu aj poučil. Preskúmavané rozhodnutie je procesnej povahy, ktoré nemohlo mať za následok ujmu na subjektívnych právach žalobkyne, a preto v zmysle § 7 písm. e/ SSP toto rozhodnutie je vylúčene zo súdneho prieskumu správnym súdom.“
+
+**Požiadavka prerušiť colné konanie.** Krajský súd odmietol názor, že pri posudzovaní lehoty na oznámenie dlhu bolo potrebné vyčkať na výsledok trestného konania. Za rozhodujúcu považoval preukázanú súvislosť medzi vznikom dlhu a konaním, ktoré mohlo viesť k trestnému konaniu (body 13 a 14).
+
+*Krajský súd v Žiline, rozsudok zo dňa 16. 4. 2019, [30S/128/2018](https://obcan.justice.sk/content/public/item/64ec6ca8-8762-4746-b376-45b23ad362a7), ECLI:SK:KSZA:2019:5018200377.1.*
 
 ### § 30 — Zastavenie konania
 
@@ -508,6 +520,14 @@ Príklad: Úrad požaduje od žiadateľa výpis z obchodného registra. Keďže 
   >
   > „Najvyšší súd nemohol súhlasiť z tvrdením žalovaného, že v preskúmavanom prípade bolo vykonané dokazovanie v dostatočnom rozsahu a spáchanie skutku bolo dostatočne preukázané.“
 
+**Dostatočnosť podkladov pri popretí skutku.** Najvyšší súd pri preskúmaní rozhodnutia o priestupku skúmal, či správne orgány správne zistili rozhodujúce skutočnosti. Ich záver podporovali zhodné výpovede svedkov v podstatných otázkach aj odborné a lekárske vyjadrenia. Tieto podklady podľa súdu vyvrátili výpoveď žalobcu a neostali pochybnosti, ktoré by vyžadovali rozhodnutie v jeho prospech.
+
+*NS SR, rozsudok zo dňa 25. 10. 2017, [10Sžo/77/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=72491), ECLI:SK:NSSR:2017:5016200108.1.*
+
+**Rozsah potrebných podkladov.** Preukazovanou skutočnosťou bolo začatie trestného stíhania vo veci dotknutých colných vyhlásení. Krajský súd považoval upovedomenie vyšetrovateľa za postačujúce a nevidel dôvod vyžiadať celý vyšetrovací spis (bod 14).
+
+*Krajský súd v Žiline, rozsudok zo dňa 16. 4. 2019, [30S/128/2018](https://obcan.justice.sk/content/public/item/64ec6ca8-8762-4746-b376-45b23ad362a7), ECLI:SK:KSZA:2019:5018200377.1.*
+
 ### § 33
 
 **Znenie predpisu:**
@@ -532,6 +552,10 @@ Príklad: Správny orgán po zhromaždení podkladov vydá rozhodnutie bez toho,
   > „Optikou vyššie uvedeného nemožno konštatovať, že obsah predmetnej zápisnice dokazuje, že žalobcovi nebol daný priestor pred vydaním napadnutého rozhodnutia na uplatnenie procesných práv v zmysle § 33 ods. 2 správneho poriadku. Obsah zápisnice skôr dokumentuje, že žalobca svoje právo nevyužil.“
   >
   > „kasačný súd konštatuje, že správnym súdom vytýkaný nedostatok nie je takej intenzity, že by ho bolo možné kvalifikovať ako podstatné porušenie ustanovení o konaní pred orgánom verejnej správy, ktoré by malo potenciál spôsobovať nezákonnosť rozhodnutia vo veci samej.“
+
+**Prístup k správe a nesúhlas so zisteniami.** Krajský súd odlíšil spor o zistenia úradu OLAF od výhrady, že účastník nemal prístup k podkladom. Relevantná časť správy s prílohami bola v spise v angličtine aj v preklade a žalobca sa k nej mohol vyjadriť (body 24 a 25).
+
+*Krajský súd v Žiline, rozsudok zo dňa 16. 4. 2019, [30S/128/2018](https://obcan.justice.sk/content/public/item/64ec6ca8-8762-4746-b376-45b23ad362a7), ECLI:SK:KSZA:2019:5018200377.1.*
 
 ### § 34 — Dokazovanie
 
@@ -576,6 +600,14 @@ Príklad: Účastník tvrdí, že stavba stojí na pozemku od roku 2000, a navrh
   >
   > „Tento výpočet však nie je uzatvorený, a preto ako dôkaz môže slúžiť všetko, čo prispeje k náležitému objasneniu skutočnému stavu veci.“
   *Poznámka:* Súd tu odkazuje na demonštratívny výpočet dôkazov, ktorý je v aktuálnom znení obsiahnutý v § 34 ods. 2.
+
+**Hodnotenie výpovedí vo vzájomných súvislostiach.** Najvyšší súd považoval za významné, že správne orgány skúmali vierohodnosť každej výpovede osobitne aj vo vzťahu k ostatným výpovediam. Svedkovia sa v podstatných skutočnostiach zhodovali. Správne orgány sa opreli aj o listinné dôkazy, ktorých pravdivosť nebola spochybnená. Pri preskúmaní tohto postupu súd nezistil právne ani logické pochybenie.
+
+*NS SR, rozsudok zo dňa 25. 10. 2017, [10Sžo/77/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=72491), ECLI:SK:NSSR:2017:5016200108.1.*
+
+**Preverenie osvedčení o pôvode tovaru.** Podľa krajského súdu bolo pri určení cla rozhodujúce zistenie skutočného pôvodu tovaru. Správa úradu OLAF a príloha opisujúca pohyb tovaru vyvrátili údaje v osvedčeniach. Súd na tento účel nepovažoval za rozhodujúce, či deklarant uviedol nesprávny údaj úmyselne (bod 21).
+
+*Krajský súd v Žiline, rozsudok zo dňa 16. 4. 2019, [30S/128/2018](https://obcan.justice.sk/content/public/item/64ec6ca8-8762-4746-b376-45b23ad362a7), ECLI:SK:KSZA:2019:5018200377.1.*
 
 ### § 35 — Svedkovia
 
@@ -919,6 +951,10 @@ Príklad: Rozhodnutie o zamietnutí žiadosti obsahuje v odôvodnení len vetu, 
   > „Jedným zo základných atribútov zákonnosti rozhodnutia je jeho preskúmateľnosť, pretože len ak je rozhodnutie náležite a v súlade s procesnými normami odôvodnené, možno preskúmať a posúdiť, či bolo vydané v súlade so zákonom.“
   >
   > „Účelom odôvodnenia je zhrnúť a zhodnotiť všetky skutočnosti, ktoré sú podkladom pre výrok rozhodnutia. Preto správny orgán v odôvodnení rozhodnutia musí uviesť nielen hodnotenie dôkazov, ktoré vykonal, ale reagovať aj na pripomienky, návrhy a vyjadrenia účastníkov konania, i keď ich pri svojom rozhodovaní nebral do úvahy, lebo odôvodnenie má poskytnúť skutkovú a právnu oporu výroku rozhodnutia.“
+
+**Preskúmateľnosť rozhodnutia o colnom dlhu.** Krajský súd vyzdvihol samostatné posúdenie odvolacích námietok. Odvolací orgán vysvetlil význam začatia trestného stíhania, dôvody pokračovania v správnom konaní aj hodnotenie osvedčení o pôvode vo svetle výsledkov vyšetrovania úradu OLAF (bod 19).
+
+*Krajský súd v Žiline, rozsudok zo dňa 16. 4. 2019, [30S/128/2018](https://obcan.justice.sk/content/public/item/64ec6ca8-8762-4746-b376-45b23ad362a7), ECLI:SK:KSZA:2019:5018200377.1.*
 
 ### § 48 — Zmier
 
